@@ -22,10 +22,8 @@
   <body>
     <div id="content">
       <header class="site-header">
-        <h5>jfo</h5> &mdash;
-        <a href="https://blog.jfo.click">archive</a> &mdash;
-        <a href="https://blog.jfo.click/feed.xml">feed</a> &mdash;
-        <a href="mailto:jfo@jfo.click">contact</a>
+        <h5><a href="https://blog.jfo.click">jfo</a></h5> &mdash;
+        <a href="https://blog.jfo.click/about">about</a>
       </header>
 
       <article>
@@ -40,7 +38,7 @@
 <p>I&#39;ve since helped quite a few of my fellow batchlings with the same process, so I thought it would be worthwhile to write a post about it. As of now, all this information is accurate. If you&#39;re reasonably comfortable on the command line, then in 20 or so minutes you too can have access to a virtual linux box up in the &quot;cloud&quot; for basically nothing (caveats ahead though!). This is going to be pretty step by step, but let me know if I miss anything or if anything is slightly unclear.</p>
 <h4>Step one: get an account.</h4>
 
-<p>This one is pretty easy, but has a couple gotchas. Go <a href="http://aws.amazon.com/">here</a> and click on &quot;sign up.&quot; Yes, I know you have an Amazon account already probably. Isn&#39;t it the same account then? Why do I need to put in my credit card info right now? I signed in with the other account... uh...? Yeah it&#39;s fine. It is the same/new account.</p>
+<p>This one is pretty easy, but has a couple gotchas. Go <a href="http://aws.amazon.com/" target="_blank" rel="noopener">here</a> and click on &quot;sign up.&quot; Yes, I know you have an Amazon account already probably. Isn&#39;t it the same account then? Why do I need to put in my credit card info right now? I signed in with the other account... uh...? Yeah it&#39;s fine. It is the same/new account.</p>
 <p>Now for the main reason AWS scared me off so many times. You give them your credit card right now at the beginning, and they can charge you if you go over their free usage tier. Yikes! This makes AWS <strong>not ideal</strong> for any project that you are expecting to receive a moderate amount of non-commercial traffic for. If you&#39;re just playing around with the process and trying to learn about how to do some sysadmin-y things, great! Also: great! if you have a project which will generate some income via its traffic. But there is a large use case in between those that does kind of give me the creeps. What about the slim chance that I accidentally write a hit blog post? Am I going to get slammed with a huge bill? Or make a little app that goes viral or something... these possibilities exists, and if you  are worried about them you should look into Heroku, or Github pages, or even something like Linode that has a fixed fee (more on that later.)</p>
 <p>But if you want to fiddle and have the freedom to spin up and destroy VM&#39;s on a whim while learning about the process, AWS fits the bill. As long as you don&#39;t keep more than one instance running at a time and are judicious about what you host and how you share it, you won&#39;t get blasted. Tom showed me his account history, and most months were less than 25 cents. The largest bill he ever got was for 100 dollars, and that was a month that he was hosting a Minecraft server, which is most likely not something you can easily do accidentally.</p>
 <p>But do take care to select the &quot;free tier.&quot; They will try to upsell you: my favorite is the page that says that the free tier has &quot;very poor&quot; transfer rates. Ok I get it, it&#39;s free after all, but it&#39;s totally adequate for pooping around with, so don&#39;t sweat it.</p>

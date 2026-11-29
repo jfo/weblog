@@ -22,10 +22,8 @@
   <body>
     <div id="content">
       <header class="site-header">
-        <h5>jfo</h5> &mdash;
-        <a href="https://blog.jfo.click">archive</a> &mdash;
-        <a href="https://blog.jfo.click/feed.xml">feed</a> &mdash;
-        <a href="mailto:jfo@jfo.click">contact</a>
+        <h5><a href="https://blog.jfo.click">jfo</a></h5> &mdash;
+        <a href="https://blog.jfo.click/about">about</a>
       </header>
 
       <article>
@@ -34,12 +32,12 @@
         <sub>Oct 16, 2016</sub>
         <p></p>
         <div><blockquote>
-<p>Note: I&#39;ve updated the <a href="https://github.com/jfo/rav/blob/3e5db5f9cdbd1a3458ad166175b9c64626bc7e8c/src/main.rs">source code</a>
+<p>Note: I&#39;ve updated the <a href="https://github.com/jfo/rav/blob/3e5db5f9cdbd1a3458ad166175b9c64626bc7e8c/src/main.rs" target="_blank" rel="noopener">source code</a>
 for this post to run on 1.62.0 and be suitable for linking from <a href="/makin'-wavs">Makin&#39; wavs</a></p>
 </blockquote>
-<p>Hey how does <a href="https://www.rust-lang.org/en-US/">Rust</a> do?</p>
-<p>I&#39;ve been kind of interested in Rust since my <a href="https://www.recurse.com">Recurse
-Center</a> batch in 2014. A <a href="http://src.codes/">batchmate of mine was
+<p>Hey how does <a href="https://www.rust-lang.org/en-US/" target="_blank" rel="noopener">Rust</a> do?</p>
+<p>I&#39;ve been kind of interested in Rust since my <a href="https://www.recurse.com" target="_blank" rel="noopener">Recurse
+Center</a> batch in 2014. A <a href="http://src.codes/" target="_blank" rel="noopener">batchmate of mine was
 getting interested in it</a>, and it sounded hella neat.</p>
 <p>But alas, it wasn&#39;t to be. I was new to programming, having only written
 Ruby for a few months, and Rust was still a long ways from 1.0 stable,
@@ -54,7 +52,7 @@ excited about it so far.</p>
 again, I&#39;m no expert, but I learned a lot doing it, and maybe someone will find
 this account useful- I start from nothing and build a thing that does a thing.
 Feel free to lmk if anything is borked. I would be happy to know.</p>
-<p>The code for this is <a href="https://github.com/urthbound/rav">here</a></p>
+<p>The code for this is <a href="https://github.com/urthbound/rav" target="_blank" rel="noopener">here</a></p>
 <div id="toc"></div>
 
 <h2>Table of Contents</h2>
@@ -89,15 +87,15 @@ Feel free to lmk if anything is borked. I would be happy to know.</p>
 
 <h2>getting Rust</h2>
 <p>Ok, first I have to get Rust on my machine. I could download a binary from that
-website, or I could use <a href="http://brewformulas.org/Rust">homebrew</a> on my mac, or
-I could use <a href="https://rustup.rs/">this thing called rustup</a>.</p>
-<p>That last site looks a little spartan, but it&#39;s an <a href="https://github.com/rust-lang-nursery/rustup.rs">officially supported
+website, or I could use <a href="http://brewformulas.org/Rust" target="_blank" rel="noopener">homebrew</a> on my mac, or
+I could use <a href="https://rustup.rs/" target="_blank" rel="noopener">this thing called rustup</a>.</p>
+<p>That last site looks a little spartan, but it&#39;s an <a href="https://github.com/rust-lang-nursery/rustup.rs" target="_blank" rel="noopener">officially supported
 project.</a>, so I&#39;m going to trust it.</p>
 <pre><code>curl https://sh.rustup.rs -sSf | sh
 </code></pre><p>If you have a healthy scepticism of running arbitrary shell scripts on your
 machine (insider tip, you should totally have that!) you can check out what
 that&#39;s doing
-<a href="https://github.com/rust-lang-nursery/rustup.rs/blob/master/rustup-init.sh">here</a>.</p>
+<a href="https://github.com/rust-lang-nursery/rustup.rs/blob/master/rustup-init.sh" target="_blank" rel="noopener">here</a>.</p>
 <p>Or alternately, you could just curl it into less or something to read it first...</p>
 <pre><code>curl https://sh.rustup.rs -sSl | less
 </code></pre><p>This should figure out what system you&#39;re on and download the correct
@@ -121,7 +119,7 @@ directory and populate it with some stuff.</p>
 
 5 directories, 7 files
 </code></pre><p>That bin directory is what we&#39;re interested in.  It will need to be on your
-<a href="https://www.cs.purdue.edu/homes/bb/cs348/www-S08/unix_path.html">path</a>... the
+<a href="https://www.cs.purdue.edu/homes/bb/cs348/www-S08/unix_path.html" target="_blank" rel="noopener">path</a>... the
 installer might be able to add this for you, but it might not have. Or you
 might have to start a new shell or something to get access to these commands.</p>
 <p><code>rustup</code> is the version manager we&#39;re using! If the path is configured correctly,</p>
@@ -133,7 +131,7 @@ args to get a help menu. That was relatively easy...</p>
 <li><p><code>cargo</code> is the built in package manager / task runner. I&#39;ll come back to this
 in detail. It&#39;s pretty great though.</p>
 </li>
-<li><p><code>rust-gdb</code> and <code>rust-lldb</code> are <a href="https://michaelwoerister.github.io/2015/03/27/rust-xxdb.html">wrappers around
+<li><p><code>rust-gdb</code> and <code>rust-lldb</code> are <a href="https://michaelwoerister.github.io/2015/03/27/rust-xxdb.html" target="_blank" rel="noopener">wrappers around
 debuggers</a>
 <code>gdb</code> and <code>lldb</code> respectively.</p>
 </li>
@@ -153,7 +151,7 @@ file that&#39;s going to sound really good I promise.</p>
 <pre><code>mkdir rav
 </code></pre><p>Rust is a compiled language, like C. A C program needs a <code>main</code> function, so
 that it knows where to start when you run it, and Rust does too.</p>
-<p><a href="https://www.youtube.com/watch?v=yNi0bukYRnA">In C</a>, err... I mean, <a href="https://en.wikipedia.org/wiki/%22Hello,_World!%22_program#History">In
+<p><a href="https://www.youtube.com/watch?v=yNi0bukYRnA" target="_blank" rel="noopener">In C</a>, err... I mean, <a href="https://en.wikipedia.org/wiki/%22Hello,_World!%22_program#History" target="_blank" rel="noopener">In
 C</a>, the
 classic <code>Hello World!</code> looks like this:</p>
 <pre><code class="hljs language-c"><span class="hljs-meta">#<span class="hljs-keyword">include</span> <span class="hljs-string">&lt;stdio.h&gt;</span></span>
@@ -168,7 +166,7 @@ main( )
 }
 </code></pre><p>A couple of things here!</p>
 <p>First, there is no <code>stdio.h</code> equivalent import! The compiler automatically
-inserts a <a href="https://doc.rust-lang.org/std/prelude/">prelude</a> that imports a lot
+inserts a <a href="https://doc.rust-lang.org/std/prelude/" target="_blank" rel="noopener">prelude</a> that imports a lot
 of useful things right off the bat.</p>
 <p>Second, though I won&#39;t go into the differences just yet, <code>println!</code> is a
 <em>macro</em>, not a function. This distinction is very important, but for now you
@@ -188,13 +186,13 @@ head that it is a macro. It does act look a function, anyway. Anything with a
 
 <h1>Cargo</h1>
 <p>Cargo is rust&#39;s package manager. It feels a lot like ruby&#39;s
-<a href="http://bundler.io/">bundler</a> or python&#39;s
-<a href="https://pypi.python.org/pypi/pip">pip</a> or javascript&#39;s
-<a href="https://www.npmjs.com/"><strike>npm</strike></a>
-<a href="https://code.facebook.com/posts/1840075619545360/yarn-a-new-package-manager-for-javascript/">yarn</a>.</p>
+<a href="http://bundler.io/" target="_blank" rel="noopener">bundler</a> or python&#39;s
+<a href="https://pypi.python.org/pypi/pip" target="_blank" rel="noopener">pip</a> or javascript&#39;s
+<a href="https://www.npmjs.com/" target="_blank" rel="noopener"><strike>npm</strike></a>
+<a href="https://code.facebook.com/posts/1840075619545360/yarn-a-new-package-manager-for-javascript/" target="_blank" rel="noopener">yarn</a>.</p>
 <p>That is to say, it is very easy to use, and declarative. You have a
-<a href="http://doc.crates.io/manifest.html">manifest</a> file written in
-<a href="https://users.rust-lang.org/t/why-does-cargo-use-toml/3577/4">toml</a> and
+<a href="http://doc.crates.io/manifest.html" target="_blank" rel="noopener">manifest</a> file written in
+<a href="https://users.rust-lang.org/t/why-does-cargo-use-toml/3577/4" target="_blank" rel="noopener">toml</a> and
 running cargo will keep all the dependencies installed and up to date.</p>
 <p>But <code>cargo</code> isn&#39;t <em>just</em> dependency management... it&#39;s also a taskrunner.
 running <code>rustc</code> directly is more granular than is usually necessary, in fact!
@@ -211,7 +209,7 @@ build directory is ignored by default.</p>
 <pre><code>cargo run
 </code></pre><p>This will compile the source and run the binary. It feels really smooth! I&#39;ve
 already added that command to my
-<a href="https://github.com/urthbound/vim-runners/blob/master/plugin/runners.vim#L41-L49">vim-runners</a>
+<a href="https://github.com/urthbound/vim-runners/blob/master/plugin/runners.vim#L41-L49" target="_blank" rel="noopener">vim-runners</a>
 plugin that I use all the time.</p>
 <p><sub><a href='#toc'>toc</a></sub></p>
 <div id="stdout"></div>
@@ -370,13 +368,13 @@ all!</p>
 <h2>did something happen?</h2>
 <p>When you run this one, it doesn&#39;t seem to do anything. But it does! Let&#39;s run
 the binary directly, it gets compiled into <code>target/debug/rav</code>. We&#39;ll pipe it
-into <a href="http://linuxcommand.org/man_pages/xxd1.html"><code>xxd</code></a>, which makes a stream
+into <a href="http://linuxcommand.org/man_pages/xxd1.html" target="_blank" rel="noopener"><code>xxd</code></a>, which makes a stream
 into a hexdump.</p>
 <pre><code>./target/debug/rav | xxd
 </code></pre><pre><code>0000000: 01
 </code></pre><p>There it is, that&#39;s the <code>1</code> we wrote to stdout!</p>
 <p><code>write()</code> was expecting a variably sized
-<a href="https://doc.rust-lang.org/beta/std/slice/">slice</a> of <code>u8</code>s, so we could write
+<a href="https://doc.rust-lang.org/beta/std/slice/" target="_blank" rel="noopener">slice</a> of <code>u8</code>s, so we could write
 as many as we want.</p>
 <pre><code class="hljs language-rust"><span class="hljs-title function_ invoke__">stdout</span>().<span class="hljs-title function_ invoke__">write</span>(&amp;[<span class="hljs-number">1</span>, <span class="hljs-number">2</span>, <span class="hljs-number">3</span>, <span class="hljs-number">4</span>, <span class="hljs-number">5</span>, <span class="hljs-number">6</span>, <span class="hljs-number">7</span>, <span class="hljs-number">8</span>]);
 </code></pre><pre><code>0000000: 0102 0304 0506 0708                      ........
@@ -396,7 +394,7 @@ to textual out and input. But it&#39;s not, really! It can be <em>any type</em> 
 want to make a sound file. For simplicity&#39;s sake, it should be uncompressed.
 I&#39;ll make a .wav file!</p>
 <p><img src="http://soundfile.sapp.org/doc/WaveFormat/wav-sound-format.gif" alt="img"></p>
-<p><a href="http://soundfile.sapp.org/doc/WaveFormat/">A wave file consists of a header
+<p><a href="http://soundfile.sapp.org/doc/WaveFormat/" target="_blank" rel="noopener">A wave file consists of a header
 chunk</a>, containing metadata about
 the data contained int he rest of the file, and a data chunk, which contains
 the, uh, data.</p>
@@ -429,18 +427,18 @@ instead of</p>
 <pre><code class="hljs language-rust"><span class="hljs-title function_ invoke__">stdout</span>().<span class="hljs-title function_ invoke__">write</span>(&amp;[ <span class="hljs-number">0</span>, <span class="hljs-number">0</span>, <span class="hljs-number">0</span>, <span class="hljs-number">16</span> ]);
 </code></pre><p>We write 16 like this:</p>
 <pre><code class="hljs language-rust"><span class="hljs-title function_ invoke__">stdout</span>().<span class="hljs-title function_ invoke__">write</span>(&amp;[ <span class="hljs-number">16</span>, <span class="hljs-number">0</span>, <span class="hljs-number">0</span>, <span class="hljs-number">0</span> ]);
-</code></pre><p><a href="https://www.youtube.com/watch?v=MEyV7moej-k">Here&#39;s a spoopy video describing endianess in more
+</code></pre><p><a href="https://www.youtube.com/watch?v=MEyV7moej-k" target="_blank" rel="noopener">Here&#39;s a spoopy video describing endianess in more
 detail.</a> (Happy Halloween
 errybody.)</p>
 <p>Ok, little endian everywhere! The next two bytes denote the &quot;Audio Format&quot;. For
-uncompressed <a href="https://en.wikipedia.org/wiki/Pulse-code_modulation">PCM</a>, this
+uncompressed <a href="https://en.wikipedia.org/wiki/Pulse-code_modulation" target="_blank" rel="noopener">PCM</a>, this
 value is always <code>1</code> (Again, in little endian!)</p>
 <pre><code class="hljs language-rust"><span class="hljs-title function_ invoke__">stdout</span>().<span class="hljs-title function_ invoke__">write</span>(&amp;[ <span class="hljs-number">1</span>, <span class="hljs-number">0</span> ]);
 </code></pre><p>The next two bits are the number of channels. Let&#39;s go easy on ourselves with mono!</p>
 <pre><code class="hljs language-rust"><span class="hljs-title function_ invoke__">stdout</span>().<span class="hljs-title function_ invoke__">write</span>(&amp;[ <span class="hljs-number">1</span>, <span class="hljs-number">0</span> ]);
 </code></pre><p>(That&#39;s one channel.)</p>
 <p>The next one is a tad different! It&#39;s 4 bytes that represent that <em>sample rate</em>
-of the file. We&#39;re going to go with 44.1kHz, which is the <a href="http://www.soundonsound.com/sound-advice/q-it-worth-recording-higher-sample-rate">&quot;red book
+of the file. We&#39;re going to go with 44.1kHz, which is the <a href="http://www.soundonsound.com/sound-advice/q-it-worth-recording-higher-sample-rate" target="_blank" rel="noopener">&quot;red book
 standard&quot;</a>
 for digital audio.</p>
 <p>Now, we can&#39;t do this:</p>
@@ -538,7 +536,7 @@ chunk! That&#39;s the whole header!</p>
 
 <h2>Make some noise</h2>
 <p>We need some actual data to fill this wav file with! What is it going to be? We
-could start with the simplest to make noise there is- <a href="https://www.youtube.com/watch?v=EY5OQ2iVA50">white
+could start with the simplest to make noise there is- <a href="https://www.youtube.com/watch?v=EY5OQ2iVA50" target="_blank" rel="noopener">white
 noise</a>.</p>
 <p>Sampled white noise is simply random values. Each sample is going to be some
 random value between 0 and 255. No computation necessary!</p>
@@ -547,7 +545,7 @@ random value between 0 and 255. No computation necessary!</p>
     <span class="hljs-title function_ invoke__">stdout</span>().<span class="hljs-title function_ invoke__">write</span>(&amp;[ <span class="hljs-title function_ invoke__">random</span>() ]);
 }
 </code></pre><p>But rust isn&#39;t going to let us get away with a call like <code>random()</code>! We&#39;ll need
-a crate <a href="https://crates.io/crates/rand">library</a> for it!</p>
+a crate <a href="https://crates.io/crates/rand" target="_blank" rel="noopener">library</a> for it!</p>
 <p>Using a crate is pretty easy! We just need to add it to our <code>Cargo.toml</code> file
 under <code>[dependencies]</code>, along with a version annotation. This glob means I
 don&#39;t care which version I get.</p>
@@ -563,7 +561,7 @@ don&#39;t care which version I get.</p>
 you&#39;re connected to the internet- the dependency will be downloaded and
 resolved and made available to you to be linked and compiled into the resulting
 binary.</p>
-<p><a href="https://github.com/urthbound/rav/commit/cf20c195d94a01b0edf70ef21d10118d39e977a2">We&#39;re just about right here, by the
+<p><a href="https://github.com/urthbound/rav/commit/cf20c195d94a01b0edf70ef21d10118d39e977a2" target="_blank" rel="noopener">We&#39;re just about right here, by the
 way.</a></p>
 <p><sub><a href='#toc'>toc</a></sub></p>
 <div id="runit"></div>
@@ -660,11 +658,11 @@ abstract the header writing out into a function called something clever, like
 }
 </code></pre><p>Notice that we have to add the <code>#[allow(unused_must_use)]</code> annotation over
 <em>every</em> function that we want it to apply to. Explicit! (There is a way to have
-it apply to the <a href="http://stackoverflow.com/a/25877389/2727670">whole project</a>,
+it apply to the <a href="http://stackoverflow.com/a/25877389/2727670" target="_blank" rel="noopener">whole project</a>,
 but that&#39;s overkill right now.)</p>
 <blockquote>
 <p>Also, I&#39;ve commented out the noise generation so that I can <code>cargo run</code> with
-impunity <a href="https://www.youtube.com/watch?v=D_XI_290cfw">because I want to</a>.</p>
+impunity <a href="https://www.youtube.com/watch?v=D_XI_290cfw" target="_blank" rel="noopener">because I want to</a>.</p>
 </blockquote>
 <p><sub><a href='#toc'>toc</a></sub></p>
 <div id="stdoutlock"></div>
@@ -731,7 +729,7 @@ Press ENTER or type command to continue
 <p>This is just to say that I need a mechanism for <em>locking stdout</em> to a
 particular handle before I write to it. This is implicit in the <code>stdout()</code>
 calls, as the lock persists only as long as the scope of that call, but I&#39;d
-prefer to be more explicit, as rust <a href="https://doc.rust-lang.org/beta/std/io/fn.stdout.html">seems to want me to want to
+prefer to be more explicit, as rust <a href="https://doc.rust-lang.org/beta/std/io/fn.stdout.html" target="_blank" rel="noopener">seems to want me to want to
 be.</a></p>
 <p>So I will!</p>
 <pre><code class="hljs language-rust"><span class="hljs-keyword">let</span> <span class="hljs-variable">stdout</span> = <span class="hljs-title function_ invoke__">stdout</span>();
@@ -757,7 +755,7 @@ should be it&#39;s own documentation? That might be bumpkis, writ generalis, but
 can&#39;t argue with the idea that I should try to write code that clearly
 expresses my intent.</p>
 <p>The fine folks over in <code>#rust-beginners</code> pointed me to the perfect library to
-solve this problem... <a href="https://crates.io/crates/byteorder">Byteorder</a>.</p>
+solve this problem... <a href="https://crates.io/crates/byteorder" target="_blank" rel="noopener">Byteorder</a>.</p>
 <p>I pull in the crate in my Cargo.toml:</p>
 <pre><code class="hljs language-toml"><span class="hljs-section">[dependencies]</span>
 <span class="hljs-attr">rand</span> = <span class="hljs-string">&quot;*&quot;</span>
@@ -856,7 +854,7 @@ that I&#39;m passing in!</p>
 <span class="hljs-title function_ invoke__">write_header</span>(duration, stdoutvar.<span class="hljs-title function_ invoke__">lock</span>());
 </code></pre><p>So, check out that typing! <code>seconds</code> has to be a <code>u32</code> but the <code>handle</code> var
 must be a <code>StdoutLock</code>.
-<a href="https://doc.rust-lang.org/std/io/struct.StdoutLock.html">StdoutLock</a> is the
+<a href="https://doc.rust-lang.org/std/io/struct.StdoutLock.html" target="_blank" rel="noopener">StdoutLock</a> is the
 struct that is returned by a call to <code>.lock()</code>. Also, it <em>must</em> be mutable,
 because we&#39;re writing to it! You can&#39;t write to an immutable value, because
 that would be changing it, which means it&#39;s not immutable.</p>
@@ -884,8 +882,8 @@ made:</p>
 }
 </code></pre><p>Is great, cause I can pass in a lock, but what if I want to write that output
 to something else? Say a file? Or a
-<a href="https://doc.rust-lang.org/std/vec/struct.Vec.html">vector</a>?</p>
-<p>Let&#39;s start with a vector! Vectors <a href="https://doc.rust-lang.org/src/std/up/src/libstd/io/impls.rs.html#211-226">do implement the write
+<a href="https://doc.rust-lang.org/std/vec/struct.Vec.html" target="_blank" rel="noopener">vector</a>?</p>
+<p>Let&#39;s start with a vector! Vectors <a href="https://doc.rust-lang.org/src/std/up/src/libstd/io/impls.rs.html#211-226" target="_blank" rel="noopener">do implement the write
 trait</a>,
 so all those writes should work on them the same way! (of course, it will need to be a vector of <code>u8</code>s, but that&#39;s ok!)</p>
 <p>I can&#39;t pass a vector in under the current type annotation, though, I&#39;ll get this:</p>
@@ -925,7 +923,7 @@ part of the function declaration.</p>
 <div id="borrowchecker"></div>
 
 <h2>The Borrow Checker</h2>
-<p><a href="https://doc.rust-lang.org/beta/book/ownership.html">The official docs</a> do a
+<p><a href="https://doc.rust-lang.org/beta/book/ownership.html" target="_blank" rel="noopener">The official docs</a> do a
 much better job of explaining this concept than I could hope to in a subsection
 of an introductory blog post, so I&#39;d suggest you go skim a little bit of that
 to get a feel for <em>what</em> the borrow checker is, <em>why</em> it is, and <em>how</em> it
@@ -1001,10 +999,10 @@ that.</p>
      }
  }
 </code></pre><blockquote>
-<p>The period of this <a href="https://en.wikipedia.org/wiki/Sawtooth_wave">waveform</a> is
-SAMPLE_RATE / <a href="https://doc.rust-lang.org/std/u8/constant.MAX.html">u8::MAX</a>.
+<p>The period of this <a href="https://en.wikipedia.org/wiki/Sawtooth_wave" target="_blank" rel="noopener">waveform</a> is
+SAMPLE_RATE / <a href="https://doc.rust-lang.org/std/u8/constant.MAX.html" target="_blank" rel="noopener">u8::MAX</a>.
 That&#39;s 44100 / 255 = 172.94, which is just a hair under
-<a href="http://www.phy.mtu.edu/~suits/notefreqs.html">F3</a>. Give it a try!</p>
+<a href="http://www.phy.mtu.edu/~suits/notefreqs.html" target="_blank" rel="noopener">F3</a>. Give it a try!</p>
 </blockquote>
 <p><sub><a href='#toc'>toc</a></sub></p>
 <div id="comebacktowarnings"></div>
@@ -1047,18 +1045,18 @@ expression, so I&#39;ll assign it to a thing and then <code>println!</code> it..
 </code></pre><p>yields:</p>
 <pre><code>hi mom
 Ok(7)
-</code></pre><p>OOOOOOH, the result is a <a href="https://doc.rust-lang.org/beta/std/result/"><em>Result</em>, with a capital
+</code></pre><p>OOOOOOH, the result is a <a href="https://doc.rust-lang.org/beta/std/result/" target="_blank" rel="noopener"><em>Result</em>, with a capital
 <code>R</code></a>!</p>
 <p><sub><a href='#toc'>toc</a></sub></p>
 <div id="resultsvsexceptions"></div>
 
 <h2>result returns vs exceptions</h2>
 <p>So, Rust doesn&#39;t have exceptions. There is no concept of a <code>try</code>/<code>catch</code> block
-like there is in many other languages. Instead, Rust uses <a href="https://doc.rust-lang.org/book/error-handling.html">return
+like there is in many other languages. Instead, Rust uses <a href="https://doc.rust-lang.org/book/error-handling.html" target="_blank" rel="noopener">return
 values</a> to communicate
 success and failure.</p>
 <p>For every call that can fail, like <code>write()</code>, the expression evaluates to a
-Return type, that can either be <code>Ok</code> or <code>Err</code>. <a href="https://doc.rust-lang.org/beta/std/result/enum.Result.html">That&#39;s this bit</a>:</p>
+Return type, that can either be <code>Ok</code> or <code>Err</code>. <a href="https://doc.rust-lang.org/beta/std/result/enum.Result.html" target="_blank" rel="noopener">That&#39;s this bit</a>:</p>
 <pre><code class="hljs language-rust"><span class="hljs-meta">#[must_use]</span>
 <span class="hljs-keyword">pub</span> <span class="hljs-keyword">enum</span> <span class="hljs-title class_">Result</span>&lt;T, E&gt; {
    <span class="hljs-title function_ invoke__">Ok</span>(T),
@@ -1069,9 +1067,9 @@ Result. If it&#39;s an Error, it return an <code>E</code> type wrapped in a Resu
 way, the return value of a potentially failable function call is a <em>something</em>
 wrapped in a Result.</p>
 <blockquote>
-<p>This has something to do / a lot in common with the <a href="https://hackage.haskell.org/package/category-extras-0.52.0/docs/Control-Monad-Either.html">Either monad in Haskell</a>, and
-the <a href="http://danielwestheide.com/blog/2012/12/19/the-neophytes-guide-to-scala-part-5-the-option-type.html">Option type in Scala</a>
-and the <a href="http://sml-family.org/Basis/option.html">option datatype</a> in ML. I
+<p>This has something to do / a lot in common with the <a href="https://hackage.haskell.org/package/category-extras-0.52.0/docs/Control-Monad-Either.html" target="_blank" rel="noopener">Either monad in Haskell</a>, and
+the <a href="http://danielwestheide.com/blog/2012/12/19/the-neophytes-guide-to-scala-part-5-the-option-type.html" target="_blank" rel="noopener">Option type in Scala</a>
+and the <a href="http://sml-family.org/Basis/option.html" target="_blank" rel="noopener">option datatype</a> in ML. I
 don&#39;t really know about how those things work other than to mention them as
 probably pertinent here! Rust is my first encounter with this concept in a
 language I&#39;m actively trying to learn, but it&#39;s not new in the world at large!</p>
@@ -1090,7 +1088,7 @@ fail, the program will do weird things!</p>
 </code></pre><p>That&#39;s a potential error case that I need to address in my code! This is what
 the warning was warning about.</p>
 <p>There are a few ways to do this! The simplest way is to call
-<a href="https://doc.rust-lang.org/1.7.0/std/option/enum.Option.html#method.unwrap"><code>.unwrap()</code></a>
+<a href="https://doc.rust-lang.org/1.7.0/std/option/enum.Option.html#method.unwrap" target="_blank" rel="noopener"><code>.unwrap()</code></a>
 on the expression that returns a result. This will &quot;unwrap&quot; the option, and if
 it&#39;s <code>Ok()</code> it will return whatever the result has wrapped. If it&#39;s an <code>Err()</code>,
 it will simply panic, killing the process. This is a rudimentary way of
@@ -1115,9 +1113,9 @@ result to a local var and handle each case explicitly using a match statement...
     }
     <span class="hljs-built_in">println!</span>(<span class="hljs-string">&quot;the above doesn&#x27;t exit the thread though, so this is still printed.&quot;</span>);
 }
-</code></pre><p><a href="https://doc.rust-lang.org/stable/book/patterns.html">Pattern matching is super common and useful in
+</code></pre><p><a href="https://doc.rust-lang.org/stable/book/patterns.html" target="_blank" rel="noopener">Pattern matching is super common and useful in
 rust!</a> The <code>match</code>
-statement is like a superpowered <code>switch</code> from C. <a href="http://blog.jfo.click/sild-named-enums/">Just like in
+statement is like a superpowered <code>switch</code> from C. <a href="http://blog.jfo.click/sild-named-enums/" target="_blank" rel="noopener">Just like in
 C</a> the compiler will warn you if you
 haven&#39;t handled all the possible cases for a typed match! If I try to do this,
 for example:</p>
@@ -1150,7 +1148,7 @@ that result type for anything else:</p>
 results. You can imagine how tedious, and ugly, and verbose this would get in a
 function like <code>write_header()</code>, especially when all the handlers basically do
 the same thing. Rust provides a macro that does this for me,
-<a href="https://doc.rust-lang.org/src/core/up/src/libcore/macros.rs.html#223-230"><code>try!</code></a>.
+<a href="https://doc.rust-lang.org/src/core/up/src/libcore/macros.rs.html#223-230" target="_blank" rel="noopener"><code>try!</code></a>.
 Unfortunately, there is a catch! ... this won&#39;t work...</p>
 <pre><code class="hljs language-rust"><span class="hljs-keyword">use</span> std::fs::{ File };
 
@@ -1169,9 +1167,9 @@ thing.rs:4:5: 4:52 note: in this expansion of try! (defined in &lt;std macros&gt
   = note:    found type `std::result::Result&lt;_, _&gt;`
 </code></pre><p>This was was a head scratcher for me for a bit. Why would this fail? And what
 was expecting
-<a href="http://stackoverflow.com/questions/31107614/what-does-an-empty-set-of-parens-mean-when-used-in-a-generic-type-declaration"><code>()</code></a>?</p>
+<a href="http://stackoverflow.com/questions/31107614/what-does-an-empty-set-of-parens-mean-when-used-in-a-generic-type-declaration" target="_blank" rel="noopener"><code>()</code></a>?</p>
 <p>The answer is perfectly reasonable but very sneaky! Check again the
-<a href="https://doc.rust-lang.org/src/core/up/src/libcore/macros.rs.html#227"><code>try!</code></a>.
+<a href="https://doc.rust-lang.org/src/core/up/src/libcore/macros.rs.html#227" target="_blank" rel="noopener"><code>try!</code></a>.
 macro&#39;s source... you&#39;ll notice there is a hidden <code>return</code> statement in there!</p>
 <p>In this case the compiler error is referencing <em>main itself</em>. It was expected
 to return nothing, but a branch of that code (expanded from <code>try!</code>) could
@@ -1203,7 +1201,7 @@ further, or handle it more gracefully, but this is ok for now.</p>
     <span class="hljs-title function_ invoke__">write_header</span>(duration, &amp;<span class="hljs-keyword">mut</span> fp).<span class="hljs-title function_ invoke__">unwrap</span>();
     <span class="hljs-title function_ invoke__">make_some_noise</span>(duration, &amp;<span class="hljs-keyword">mut</span> fp).<span class="hljs-title function_ invoke__">unwrap</span>();
 }
-</code></pre><p><a href="https://github.com/urthbound/rav/commit/8994c8e0163a7a0d67bcac9f043745dd3327421f">I also wrap all the <code>write</code> calls in <code>write_header()</code> in <code>try!</code> macros!</a></p>
+</code></pre><p><a href="https://github.com/urthbound/rav/commit/8994c8e0163a7a0d67bcac9f043745dd3327421f" target="_blank" rel="noopener">I also wrap all the <code>write</code> calls in <code>write_header()</code> in <code>try!</code> macros!</a></p>
 <p>And now I don&#39;t have to suppress those warnings, because I&#39;ve addressed them,
 and they don&#39;t show up!</p>
 <p><sub><a href='#toc'>toc</a></sub></p>
@@ -1225,7 +1223,7 @@ given a frequency:</p>
 </code></pre><p>I debated whether or not to explain everything in that function right now. I&#39;m
 not going to! I&#39;ll come back to it in another post, because it&#39;s fascinating,
 but it&#39;s not about rust, really..</p>
-<p>I used it to write a <a href="https://www.youtube.com/watch?v=-jO-sIrjTq://www.youtube.com/watch?v=-jO-sIrjTqg">Barry Harris
+<p>I used it to write a <a href="https://www.youtube.com/watch?v=-jO-sIrjTq://www.youtube.com/watch?v=-jO-sIrjTqg" target="_blank" rel="noopener">Barry Harris
 scale</a></p>
 <pre><code class="hljs language-rust"><span class="hljs-keyword">fn</span> <span class="hljs-title function_">main</span>() {
     <span class="hljs-keyword">let</span> <span class="hljs-variable">duration</span> = <span class="hljs-number">1</span>;
@@ -1243,7 +1241,7 @@ scale</a></p>
     <span class="hljs-title function_ invoke__">sine_wave</span>(duration, &amp;<span class="hljs-keyword">mut</span> fp, <span class="hljs-number">293.66_f64</span>).<span class="hljs-title function_ invoke__">unwrap</span>();
     <span class="hljs-title function_ invoke__">sine_wave</span>(duration, &amp;<span class="hljs-keyword">mut</span> fp, <span class="hljs-number">261.63_f64</span>).<span class="hljs-title function_ invoke__">unwrap</span>();
 }
-</code></pre><p><a href="https://github.com/urthbound/rav/commit/f291ae4d50573c0591ef8496cbadce1e6c111cd2">Try compiling
+</code></pre><p><a href="https://github.com/urthbound/rav/commit/f291ae4d50573c0591ef8496cbadce1e6c111cd2" target="_blank" rel="noopener">Try compiling
 it!</a></p>
 <img src="/images/sinusoidal.png" />
 
@@ -1271,8 +1269,8 @@ but I thought it was pretty neat!</p>
 <h2>Coda</h2>
 <p>Thanks to #rust-beginners, that channel was friendly and does what it says on
 the tin.  And also
-<a href="https://users.rust-lang.org/t/some-questions-on-idioms-in-a-small-program/7607/4">users.rust-lang.org/</a>.
-And also <a href="https://twitter.com/steveklabnik">Steve Klabnik</a>, who seems to be
+<a href="https://users.rust-lang.org/t/some-questions-on-idioms-in-a-small-program/7607/4" target="_blank" rel="noopener">users.rust-lang.org/</a>.
+And also <a href="https://twitter.com/steveklabnik" target="_blank" rel="noopener">Steve Klabnik</a>, who seems to be
 everywhere and is very helpful.</p>
 <p>The Rust community has a pretty welcoming reputation, and so far so good on
 that front! I&#39;m excited to do low level stuff with a modern ecosystem, and Rust

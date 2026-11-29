@@ -22,10 +22,8 @@
   <body>
     <div id="content">
       <header class="site-header">
-        <h5>jfo</h5> &mdash;
-        <a href="https://blog.jfo.click">archive</a> &mdash;
-        <a href="https://blog.jfo.click/feed.xml">feed</a> &mdash;
-        <a href="mailto:jfo@jfo.click">contact</a>
+        <h5><a href="https://blog.jfo.click">jfo</a></h5> &mdash;
+        <a href="https://blog.jfo.click/about">about</a>
       </header>
 
       <article>
@@ -34,7 +32,7 @@
         <sub>Jul 20, 2022</sub>
         <p></p>
         <div><blockquote>
-<p>Update: Felix Queißner has written a <a href="https://zig.news/xq/re-makin-wavs-with-zig-1jjd">response to this post on zig.news</a> that shows how to
+<p>Update: Felix Queißner has written a <a href="https://zig.news/xq/re-makin-wavs-with-zig-1jjd" target="_blank" rel="noopener">response to this post on zig.news</a> that shows how to
 make the zig code cleaner and more idiomatic. Thanks Felix!</p>
 </blockquote>
 <p>I&#39;ve been gearing up to do some audio programming and more generally learn
@@ -106,7 +104,7 @@ with no compression or interpolation.</p>
 }
 </code></pre><p>I&#39;ve implemented a simple little set of helper functions to write <code>u32</code> and
 <code>u64</code> to the output. I believe there are better ways to do that, but this works
-fine. Much of this is really pretty close to the <a href="https://github.com/jfo/rav/blob/3e5db5f9cdbd1a3458ad166175b9c64626bc7e8c/src/main.rs">rust
+fine. Much of this is really pretty close to the <a href="https://github.com/jfo/rav/blob/3e5db5f9cdbd1a3458ad166175b9c64626bc7e8c/src/main.rs" target="_blank" rel="noopener">rust
 source</a>,
 maybe surprisingly so.</p>
 <h2>A bug story</h2>
@@ -144,9 +142,9 @@ the other two problems.</p>
 there was a lot of headscratcing about that, maybe my write functions were
 wrong, or writing big endian or something? No, tested in isolation they were
 doing as I expected.</p>
-<p>Ah, I&#39;m not using the <em>exact</em> same PI as <a href="https://github.com/jfo/rav/blob/3e5db5f9cdbd1a3458ad166175b9c64626bc7e8c/src/main.rs#L6">rust was though!</a></p>
+<p>Ah, I&#39;m not using the <em>exact</em> same PI as <a href="https://github.com/jfo/rav/blob/3e5db5f9cdbd1a3458ad166175b9c64626bc7e8c/src/main.rs#L6" target="_blank" rel="noopener">rust was though!</a></p>
 <pre><code class="hljs language-rust"><span class="hljs-keyword">use</span> std::<span class="hljs-type">f64</span>::consts::PI;
-</code></pre><p>What is that <a href="https://github.com/rust-lang/rust/blob/af7ab3447079fddc51c6c7749b160d24769f7c16/library/core/src/num/f32.rs#L272"><em>exactly</em></a>?</p>
+</code></pre><p>What is that <a href="https://github.com/rust-lang/rust/blob/af7ab3447079fddc51c6c7749b160d24769f7c16/library/core/src/num/f32.rs#L272" target="_blank" rel="noopener"><em>exactly</em></a>?</p>
 <pre><code class="hljs language-rust"><span class="hljs-keyword">pub</span> <span class="hljs-keyword">const</span> PI: <span class="hljs-type">f32</span> = <span class="hljs-number">3.14159265358979323846264338327950288_f32</span>;
 </code></pre><p>So, replacing my weak, sad 4 digits of PI PI with that beefy boi solved problem
 number 2, but the resulting <code>.wav</code> file <em>still</em> wouldn&#39;t play, despite being

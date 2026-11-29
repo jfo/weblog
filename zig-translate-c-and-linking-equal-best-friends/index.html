@@ -22,10 +22,8 @@
   <body>
     <div id="content">
       <header class="site-header">
-        <h5>jfo</h5> &mdash;
-        <a href="https://blog.jfo.click">archive</a> &mdash;
-        <a href="https://blog.jfo.click/feed.xml">feed</a> &mdash;
-        <a href="mailto:jfo@jfo.click">contact</a>
+        <h5><a href="https://blog.jfo.click">jfo</a></h5> &mdash;
+        <a href="https://blog.jfo.click/about">about</a>
       </header>
 
       <article>
@@ -76,7 +74,7 @@ thought I&#39;d write about it here.</p>
 <li>Build an object file &quot;<code>lib.o</code>&quot; from <code>lib.c</code></li>
 <li>Build an executable from <code>main.c</code> which is linked with <code>lib.o</code></li>
 </ol>
-<p>A makefile for this process might look like this (using <a href="https://zig.news/kristoff/compile-a-c-c-project-with-zig-368j">zig as a c
+<p>A makefile for this process might look like this (using <a href="https://zig.news/kristoff/compile-a-c-c-project-with-zig-368j" target="_blank" rel="noopener">zig as a c
 compiler</a>):</p>
 <pre><code class="hljs language-make"><span class="hljs-section">default: lib</span>
     zig cc main.c lib.o
@@ -235,14 +233,14 @@ the definitions unless you specify them in the linking step.</p>
 <p>Also, though I&#39;m using the <code>translate-c</code> command in the makefile target, I
 really don&#39;t think it&#39;s intended to be integrated into a build process like
 that, and is more designed for one time use and fine-tuning as I suggest above.
-This is in fact the plan for maintaining the C++ <a href="https://github.com/ziglang/zig/issues/853#issue-307371155">stage 1
+This is in fact the plan for maintaining the C++ <a href="https://github.com/ziglang/zig/issues/853#issue-307371155" target="_blank" rel="noopener">stage 1
 compiler</a> in
 perpetuity post bootstrapping!</p>
-<p>You can see some of these examples <a href="https://github.com/jfo/translate-c-ex">here</a>.</p>
+<p>You can see some of these examples <a href="https://github.com/jfo/translate-c-ex" target="_blank" rel="noopener">here</a>.</p>
 <h2>Addenda</h2>
 <ol>
 <li><p>I forgot all about this but I basically wrote this whole post before realizing
-I had <a href="https://blog.jfo.click/sild-header-files/">kind of already written it
+I had <a href="https://blog.jfo.click/sild-header-files/" target="_blank" rel="noopener">kind of already written it
 before</a>. Double content.</p>
 </li>
 <li><p>The next step here would be to use the zig build system directly instead of

@@ -22,10 +22,8 @@
   <body>
     <div id="content">
       <header class="site-header">
-        <h5>jfo</h5> &mdash;
-        <a href="https://blog.jfo.click">archive</a> &mdash;
-        <a href="https://blog.jfo.click/feed.xml">feed</a> &mdash;
-        <a href="mailto:jfo@jfo.click">contact</a>
+        <h5><a href="https://blog.jfo.click">jfo</a></h5> &mdash;
+        <a href="https://blog.jfo.click/about">about</a>
       </header>
 
       <article>
@@ -33,7 +31,7 @@
         <h1 class="post-title">Sild is a lisp dialect</h1>
         <sub>Jun 05, 2016</sub>
         <p></p>
-        <div><p>Today, I&#39;m releasing <a href="https://github.com/urthbound/sild"><strong>Sild</strong></a>, a tiny
+        <div><p>Today, I&#39;m releasing <a href="https://github.com/urthbound/sild" target="_blank" rel="noopener"><strong>Sild</strong></a>, a tiny
 little intepreted lisp that I wrote in C.</p>
 <p>I&#39;ve been interested in trying to learn about language design and
 implementation for a while now. I&#39;ve also been interested in Lisp as a concept,
@@ -60,14 +58,14 @@ reinvented some wheel or another.</p>
 
 <p>I was inspired to try this project by a variety of things.</p>
 <ul>
-<li>Mary Rose Cook&#39;s <a href="https://www.recurse.com/blog/21-little-lisp-interpreter"><em>Little Lisp Interpreter</em></a></li>
+<li>Mary Rose Cook&#39;s <a href="https://www.recurse.com/blog/21-little-lisp-interpreter" target="_blank" rel="noopener"><em>Little Lisp Interpreter</em></a></li>
 </ul>
 <p>At some point during a long flight I tried coding most of this post in Ruby. I don&#39;t
 remember what I did with that repo, and I don&#39;t think it even really worked all
 the way, but it gave me the idea that a lisp might be a lot easier to
 implement than I thought.</p>
 <ul>
-<li>Paul Graham&#39;s <a href="http://www.paulgraham.com/rootsoflisp.html"><em>The Roots of Lisp</em></a></li>
+<li>Paul Graham&#39;s <a href="http://www.paulgraham.com/rootsoflisp.html" target="_blank" rel="noopener"><em>The Roots of Lisp</em></a></li>
 </ul>
 <p>This is a very sticky essay. Graham&#39;s proceduralness possesses a certain kind
 of clarity that left me with the impression that it might be worth trying to
@@ -77,11 +75,11 @@ has no I/O save a basic <code>display</code> that prints to <code>stdout</code>.
 standard library to speak of, either, but it <em>does</em> have the basic operations
 that Graham describes as necessary to implement <code>eval</code>.</p>
 <ul>
-<li>Daniel Holden&#39;s <a href="http://www.buildyourownlisp.com/"><em>Build Your Own Lisp</em></a></li>
+<li>Daniel Holden&#39;s <a href="http://www.buildyourownlisp.com/" target="_blank" rel="noopener"><em>Build Your Own Lisp</em></a></li>
 </ul>
-<p>Google &quot;<a href="https://www.google.com/search?q=build+your+own+lisp&oq=build+your+own+lisp&aqs=chrome..69i57j69i60l2.2691j0j7&sourceid=chrome&ie=UTF-8">build your own
+<p>Google &quot;<a href="https://www.google.com/search?q=build+your+own+lisp&oq=build+your+own+lisp&aqs=chrome..69i57j69i60l2.2691j0j7&sourceid=chrome&ie=UTF-8" target="_blank" rel="noopener">build your own
 lisp</a>&quot;,
-and you&#39;ll get an entire first page of results referencing this site. I <a href="https://github.com/urthbound/buildyourownlisp">gave
+and you&#39;ll get an entire first page of results referencing this site. I <a href="https://github.com/urthbound/buildyourownlisp" target="_blank" rel="noopener">gave
 it a good go</a>, making it to
 chapter 9 or so, and I have to say that it is incredibly well thought out and
 well expressed and I totally learned a lot from it! But somewhere along the way I started
@@ -97,7 +95,7 @@ there, I circled back to the Paul Graham essay and used it as a guide.</p>
 that I read parts of, with the intention of revisiting them with a more context
 after I was done with the project.</p>
 <ul>
-<li>John McCarthy&#39;s original 1960 paper <a href="http://www-formal.stanford.edu/jmc/recursive.html"><em>Recursive Functions of Symbolic
+<li>John McCarthy&#39;s original 1960 paper <a href="http://www-formal.stanford.edu/jmc/recursive.html" target="_blank" rel="noopener"><em>Recursive Functions of Symbolic
 Expressions and Their Computation by Machine (Part
 I)</em></a></li>
 </ul>
@@ -106,7 +104,7 @@ getting it. Implementing what amounts to the lisp described in this paper
 (via the Paul Graham essay), has made this seminal work a lot easier to
 comprehend!</p>
 <ul>
-<li>Sussman and Abelson&#39;s <a href="http://repository.readscheme.org/ftp/papers/ai-lab-pubs/AIM-453.pdf"><em>The Art of the Interpreter</em></a></li>
+<li>Sussman and Abelson&#39;s <a href="http://repository.readscheme.org/ftp/papers/ai-lab-pubs/AIM-453.pdf" target="_blank" rel="noopener"><em>The Art of the Interpreter</em></a></li>
 </ul>
 <p>I consulted this a few times when I ran into specific questions, but again, I
 didn&#39;t really grok it until after I had finished the whole thing. The finer
@@ -115,19 +113,19 @@ until I banged my own head against them all for a while. The first time I read
 this paper it was a &quot;I know these words&quot; sort of situation. Now, it&#39;s more of a
 &quot;YES OMG YES SO TRUE&quot; kind of deal.</p>
 <ul>
-<li>Sussman and Abelson&#39;s <a href="https://mitpress.mit.edu/sicp/full-text/book/book.html">Structure and Interpretation of Computer Programs</a></li>
+<li>Sussman and Abelson&#39;s <a href="https://mitpress.mit.edu/sicp/full-text/book/book.html" target="_blank" rel="noopener">Structure and Interpretation of Computer Programs</a></li>
 </ul>
 <p>Again, I had read a lot of this before, and had gotten real value out of it. But
 now when I go back, it just reads a lot richer and more nuanced, and I find
 myself considering intricacies that simply wouldn&#39;t have occured to me before.</p>
 <h2>Thanks</h2>
-<p>Big thanks to <a href="https://github.com/andrewrk">Andrew Kelley</a>, whose brilliant
-code reviews levelled up my C on multiple occasions. Also to <a href="https://github.com/darius">Darius
+<p>Big thanks to <a href="https://github.com/andrewrk" target="_blank" rel="noopener">Andrew Kelley</a>, whose brilliant
+code reviews levelled up my C on multiple occasions. Also to <a href="https://github.com/darius" target="_blank" rel="noopener">Darius
 Bacon</a>, whose feedback had a fantastic twinge of &quot;I
 have trod where you tread&quot; that helped me appreciate all the things I must have
 missed. I look forward to finding them out in more detail!</p>
-<p>Also to <a href="http://thewebivore.com/">Pam Selle</a> and <a href="https://github.com/nickdrozd">Nick
-Drozd</a> for reading early posts, and <a href="https://github.com/stijlist">Bert
+<p>Also to <a href="http://thewebivore.com/" target="_blank" rel="noopener">Pam Selle</a> and <a href="https://github.com/nickdrozd" target="_blank" rel="noopener">Nick
+Drozd</a> for reading early posts, and <a href="https://github.com/stijlist" target="_blank" rel="noopener">Bert
 Muthalany</a> for his enthusiasm.</p>
 <hr>
 

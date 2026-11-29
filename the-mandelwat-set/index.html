@@ -22,10 +22,8 @@
   <body>
     <div id="content">
       <header class="site-header">
-        <h5>jfo</h5> &mdash;
-        <a href="https://blog.jfo.click">archive</a> &mdash;
-        <a href="https://blog.jfo.click/feed.xml">feed</a> &mdash;
-        <a href="mailto:jfo@jfo.click">contact</a>
+        <h5><a href="https://blog.jfo.click">jfo</a></h5> &mdash;
+        <a href="https://blog.jfo.click/about">about</a>
       </header>
 
       <article>
@@ -41,7 +39,7 @@
 
 <p><image src="https://blog.jfo.click/mb/mb01.jpg" /></p>
 <p>If you&#39;ve never seen the Mandelbrot set, do me and also yourself a favor and
-<a href="https://www.youtube.com/results?search_query=mandelbrot+zoom">watch some amount of time of one or two of these
+<a href="https://www.youtube.com/results?search_query=mandelbrot+zoom" target="_blank" rel="noopener">watch some amount of time of one or two of these
 videos</a> real
 quick.</p>
 <p>I know, right? <em>What is that thing.</em></p>
@@ -71,7 +69,7 @@ html5 land, that thing is a <code>&lt;canvas&gt;</code></p>
 pixels wide. This is a funny size, and I&#39;m not sure why it&#39;s the default, but
 in any case you&#39;re almost always going to want to set the width and height
 yourself. You can do this with either with CSS, programatically in JS land, or as
-attributes directly on the canvas element. Since there are <a href="https://en.wikipedia.org/wiki/Canvas_element#Canvas_element_size_versus_drawing_surface_size">issues with using
+attributes directly on the canvas element. Since there are <a href="https://en.wikipedia.org/wiki/Canvas_element#Canvas_element_size_versus_drawing_surface_size" target="_blank" rel="noopener">issues with using
 CSS for
 this</a>,
 and because I don&#39;t intend to resize the canvas dynamically in the JS code,
@@ -90,12 +88,12 @@ reference to the thing:</p>
 to stick with a basic <code>CanvasRenderingContext2D</code>, which can be fetched with a
 call like this:</p>
 <pre><code class="hljs language-js"><span class="hljs-keyword">var</span> context = canvas.<span class="hljs-title function_">getContext</span>(<span class="hljs-string">&quot;2d&quot;</span>);
-</code></pre><p>From there, there are a <a href="https://developer.mozilla.org/en-US/docs/Web/API/CanvasRenderingContext2D">lot of methods you can call on the
+</code></pre><p>From there, there are a <a href="https://developer.mozilla.org/en-US/docs/Web/API/CanvasRenderingContext2D" target="_blank" rel="noopener">lot of methods you can call on the
 context</a>
 to affect the canvas itself. In the following example, notice that we access
 the canvas&#39;s <code>width</code> and <code>height</code> attributes to know how big a rectangle to
 draw! This is a common pattern, and it will be important later on. Right now
-I&#39;m just drawing a rectangle to fill the whole canvas though. <a href="https://www.paulirish.com/2009/random-hex-color-code-snippets/">Also I&#39;m using a
+I&#39;m just drawing a rectangle to fill the whole canvas though. <a href="https://www.paulirish.com/2009/random-hex-color-code-snippets/" target="_blank" rel="noopener">Also I&#39;m using a
 random color
 function</a> I found for <a href="/how-react-do">another post</a>.
 To run this example, press this button labeled &quot;Run&quot;, right here: <span><button id="ex1button1">Run</button></span>.</p>
@@ -225,7 +223,7 @@ achieve a final result.</p>
 <p>I am interested in a lower lever api than these drawn lines and
 shapes, though. How can I achieve granular control over each pixel? We can
 interact directly with the pixels in a canvas by using a representation called
-<a href="https://developer.mozilla.org/en-US/docs/Web/API/ImageData"><code>ImageData</code></a>.</p>
+<a href="https://developer.mozilla.org/en-US/docs/Web/API/ImageData" target="_blank" rel="noopener"><code>ImageData</code></a>.</p>
 <p>Calling <code>createImageData(height, width)</code> on a <code>CanvasRenderingContext2d</code> will
 return an ImageData object that contains three things:</p>
 <pre><code class="hljs language-js">context.<span class="hljs-title function_">createImageData</span>(<span class="hljs-number">10</span>, <span class="hljs-number">10</span>)
@@ -235,11 +233,11 @@ thing? It&#39;s just a 1-dimensional array of bytes! 10 x 10 = 100, it seems lik
 10 x 10 ImageData should contain 100 items since it represents 100 pixels, but
 it contains 400, because each pixel is represented by 4 bytes, one each for
 red, green, blue, and alpha (transparency) channels.
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Uint8ClampedArray"><code>Uint8ClampedArray</code></a>
+<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Uint8ClampedArray" target="_blank" rel="noopener"><code>Uint8ClampedArray</code></a>
 ensures that any value inside of itself is an integer between 0 and 255,
 simulating the hard type of a single byte. This is important because javascript
 doesn&#39;t otherwise have any sense of integer types, and internally represents
-<a href="http://www.2ality.com/2012/04/number-encoding.html">all numerical values as 64 bit floats.</a></p>
+<a href="http://www.2ality.com/2012/04/number-encoding.html" target="_blank" rel="noopener">all numerical values as 64 bit floats.</a></p>
 <p>You might expect a 2d array here, like this:</p>
 <pre><code class="hljs language-js">[
     [p, p, p, p, p, p, p, p, p, p],
@@ -629,7 +627,7 @@ graph.<span class="hljs-title function_">render</span>(<span class="hljs-keyword
 on the line described by one of these equations, fill it in. If not, don&#39;t!&quot;</p>
 <p>You&#39;ll notice that some of the lines are not totally smooth, and instead are
 made up of dots or dashes. What you&#39;re seeing is kind of sort of a version of
-the &quot;<a href="https://en.wikipedia.org/wiki/Screen-door_effect">screen door effect</a>&quot;.
+the &quot;<a href="https://en.wikipedia.org/wiki/Screen-door_effect" target="_blank" rel="noopener">screen door effect</a>&quot;.
 For each individual pixel in, say, this equation:</p>
 <pre><code>x * 2 = y
 </code></pre><p>The pixel&#39;s coordinate must match <em>exactly</em> with the output of the equation in
@@ -645,7 +643,7 @@ now. Let&#39;s talk about sets!</p>
 about it, but maybe it&#39;s worth a mention? Wonder what would be a really good
 succinct but not wrong explanation of set theory...</p>
 </blockquote>
-<p>Let&#39;s say a <a href="https://en.wikipedia.org/wiki/Set_(mathematics)">set</a> is pretty
+<p>Let&#39;s say a <a href="https://en.wikipedia.org/wiki/Set_(mathematics)" target="_blank" rel="noopener">set</a> is pretty
 much what you think it is, then. How can we describe a set? We can have a set
 that is completely enumerated.</p>
 <pre><code>{ 1, 4, 397376, 89, 44 }
@@ -879,26 +877,26 @@ Infinity
 are not coordinates, they are integers. How do you make a 2 dimensional graph
 with one number?</p>
 <p>These two questions answer each other!</p>
-<p>The Mandelbrot set is not plotted on a <a href="http://dl.uncw.edu/digilib/mathematics/algebra/mat111hb/functions/coordinates/coordinates.html">Cartesian
+<p>The Mandelbrot set is not plotted on a <a href="http://dl.uncw.edu/digilib/mathematics/algebra/mat111hb/functions/coordinates/coordinates.html" target="_blank" rel="noopener">Cartesian
 plane</a>,
 where each point is represented as a pair of numbers <code>&lt;x, y&gt;</code>. It&#39;s plotted on
-the <a href="https://en.wikipedia.org/wiki/Complex_plane"><em>complex plane</em></a>. Where each
+the <a href="https://en.wikipedia.org/wiki/Complex_plane" target="_blank" rel="noopener"><em>complex plane</em></a>. Where each
 point is represented by a single <em>complex number.</em></p>
 <p>A <em>complex number</em> is an expression of the form <code>x + yi</code> where <code>x</code> and <code>y</code> are
-<a href="https://en.wikipedia.org/wiki/Real_number">real numbers</a> and <code>i</code> is the <a href="https://en.wikipedia.org/wiki/Imaginary_number"><em>unit
+<a href="https://en.wikipedia.org/wiki/Real_number" target="_blank" rel="noopener">real numbers</a> and <code>i</code> is the <a href="https://en.wikipedia.org/wiki/Imaginary_number" target="_blank" rel="noopener"><em>unit
 imaginary number</em></a>. Though <code>y</code> alone
 is a real number, it is here the coefficient of <code>i</code>, and so cannot be combined
 with <code>x</code>. On the complex plane, we plot <code>x</code> (the &quot;real&quot; part of the complex
 number) on the x axis and <code>y</code> (the &quot;imaginary&quot; part of the complex number) on
 the y axis. This took me a while to understand but it&#39;s pretty simple really!
-<a href="https://www.khanacademy.org/math/algebra2/introduction-to-complex-numbers-algebra-2/the-complex-numbers-algebra-2/v/complex-number-intro">Here&#39;s a Khan Academy
+<a href="https://www.khanacademy.org/math/algebra2/introduction-to-complex-numbers-algebra-2/the-complex-numbers-algebra-2/v/complex-number-intro" target="_blank" rel="noopener">Here&#39;s a Khan Academy
 video</a>
 that explains it in more detail.</p>
 <p>So the cartesian coordinate <code>(1, 2)</code> would be represented on the complex plane as the
 complex number <code>1 + 2i</code>.</p>
 <p>So, remember, we wanted to feed <em>complex numbers</em> into that function, but we
 can&#39;t because javascript doesn&#39;t have a <em>complex number</em> type. There are, of
-course, <a href="https://www.npmjs.com/search?q=complex%20number&page=2&ranking=optimal">36 packages on npm that probably can do
+course, <a href="https://www.npmjs.com/search?q=complex%20number&page=2&ranking=optimal" target="_blank" rel="noopener">36 packages on npm that probably can do
 this</a>,
 but I&#39;m not going to use any of them, because reasons!</p>
 <p>No but seriously. It&#39;s just one application and I can do it by hand and that&#39;s
@@ -1462,7 +1460,7 @@ mb.<span class="hljs-title function_">render</span>();
 <p>Way, way better.</p>
 <p>So, I&#39;ve made a little doodad that computes Mandelbrots on the gpu using WebGL.
 It lives here:</p>
-<p><a href="http://mandelbrot.jfo.click">http://mandelbrot.jfo.click</a></p>
+<p><a href="http://mandelbrot.jfo.click" target="_blank" rel="noopener">http://mandelbrot.jfo.click</a></p>
 <p>All of the illustrations above that aren&#39;t example canvases were made with
 this tool. I&#39;ve really enjoyed playing with it! You can even resize the canvas
 to download high resolution backgrounds as large as you want! Though of course
@@ -1476,16 +1474,16 @@ aren&#39;t substantially different from the code I&#39;ve shown in vanilla javas
 over the course of this post.</p>
 <p>I hacked together this widget using</p>
 <ul>
-<li><a href="https://webglfundamentals.org">https://webglfundamentals.org</a></li>
+<li><a href="https://webglfundamentals.org" target="_blank" rel="noopener">https://webglfundamentals.org</a></li>
 </ul>
-<p>The author <a href="https://github.com/greggman">Greggman</a> also maintains a library called
-<a href="http://twgljs.org/">twgl.js</a> for making the WebGL api less verbose and I am
+<p>The author <a href="https://github.com/greggman" target="_blank" rel="noopener">Greggman</a> also maintains a library called
+<a href="http://twgljs.org/" target="_blank" rel="noopener">twgl.js</a> for making the WebGL api less verbose and I am
 definitely going to use it next time.</p>
 <ul>
-<li><a href="https://www.shadertoy.com/view/4df3Rn">https://www.shadertoy.com/view/4df3Rn</a></li>
+<li><a href="https://www.shadertoy.com/view/4df3Rn" target="_blank" rel="noopener">https://www.shadertoy.com/view/4df3Rn</a></li>
 </ul>
-<p>Íñigo Quílez, who created <a href="https://www.shadertoy.com/">shadertoy</a>, also
-practically has the <a href="https://www.shadertoy.com/results?query=mandelbrot">market cornered on Mandelbrot
+<p>Íñigo Quílez, who created <a href="https://www.shadertoy.com/" target="_blank" rel="noopener">shadertoy</a>, also
+practically has the <a href="https://www.shadertoy.com/results?query=mandelbrot" target="_blank" rel="noopener">market cornered on Mandelbrot
 renders</a>. The link above
 served as both inspiration for this whole thing (wait... we can compute in
 realtime now?) and model while porting my js code over to webgl. I have that
@@ -1496,7 +1494,7 @@ not, but more importantly mobile platforms don&#39;t seem to have the same calib
 of graphics processing as a lap or desktop. This isn&#39;t really a huge surprise;
 you might be able to get it to render something, but no promises.</p>
 <p>Also, unfortunately, current
-<a href="https://en.wikipedia.org/wiki/OpenGL_Shading_Language">GLSL</a> only natively
+<a href="https://en.wikipedia.org/wiki/OpenGL_Shading_Language" target="_blank" rel="noopener">GLSL</a> only natively
 supports 32 bit floats for use on the gpu, so we run out of precision
 relatively quickly on the widget. You can barely see where the pixels become
 blockish at the highest zooms, but don&#39;t be mistaken- this is not the end of
@@ -1512,30 +1510,30 @@ sometime, or just put it off until 64 bit floats are native to the platform!</p>
 <h1>References</h1>
 <p>Here are some things I found really helpful while working on this project.</p>
 <ul>
-<li><p><a href="https://www.youtube.com/watch?v=NGMRB4O922I">Holly Krieger&#39;s explanation of the set on Numberphile</a></p>
+<li><p><a href="https://www.youtube.com/watch?v=NGMRB4O922I" target="_blank" rel="noopener">Holly Krieger&#39;s explanation of the set on Numberphile</a></p>
 </li>
-<li><p><a href="https://www.youtube.com/watch?v=56gzV0od6DU">This documentary excerpt featuring Benoit Mandelbrot</a></p>
+<li><p><a href="https://www.youtube.com/watch?v=56gzV0od6DU" target="_blank" rel="noopener">This documentary excerpt featuring Benoit Mandelbrot</a></p>
 </li>
-<li><p><a href="https://www.youtube.com/watch?v=56gzV0od6DU">Mandelbrot&#39;s Ted talk about roughness from 2010</a></p>
+<li><p><a href="https://www.youtube.com/watch?v=56gzV0od6DU" target="_blank" rel="noopener">Mandelbrot&#39;s Ted talk about roughness from 2010</a></p>
 </li>
-<li><p><a href="https://www.youtube.com/watch?v=ZDU40eUcTj0">This deep zoom video accompanied by Jonathan Coulton&#39;s song &quot;Mandelbrot Set&quot;</a></p>
+<li><p><a href="https://www.youtube.com/watch?v=ZDU40eUcTj0" target="_blank" rel="noopener">This deep zoom video accompanied by Jonathan Coulton&#39;s song &quot;Mandelbrot Set&quot;</a></p>
 </li>
-<li><p><a href="http://tilde.club/~david/m/#zoom=6.2260371959942775,3.4&lookAt=-0.6,0&iterations=85&superSamples=1&escapeRadius=10.0&colorScheme=pickColorGrayscale">This JavaScript Mandelbrot generator</a></p>
+<li><p><a href="http://tilde.club/~david/m/#zoom=6.2260371959942775,3.4&lookAt=-0.6,0&iterations=85&superSamples=1&escapeRadius=10.0&colorScheme=pickColorGrayscale" target="_blank" rel="noopener">This JavaScript Mandelbrot generator</a></p>
 </li>
-<li><p><a href="http://www.wikihow.com/Plot-the-Mandelbrot-Set-By-Hand">This wikihow.com page (I know right? But it was helpful early on!)</a></p>
+<li><p><a href="http://www.wikihow.com/Plot-the-Mandelbrot-Set-By-Hand" target="_blank" rel="noopener">This wikihow.com page (I know right? But it was helpful early on!)</a></p>
 </li>
-<li><p><a href="http://www.cuug.ab.ca/dewara/mandelbrot/Mandelbrowser.html">This collection of interesting coordinates I used for testing.</a></p>
+<li><p><a href="http://www.cuug.ab.ca/dewara/mandelbrot/Mandelbrowser.html" target="_blank" rel="noopener">This collection of interesting coordinates I used for testing.</a></p>
 </li>
-<li><p><a href="https://searchworks.stanford.edu/view/dd592sd0866">Fractals: an animated discussion</a></p>
+<li><p><a href="https://searchworks.stanford.edu/view/dd592sd0866" target="_blank" rel="noopener">Fractals: an animated discussion</a></p>
 </li>
 </ul>
 <p>Unfortunately the last one is probably the best but I haven&#39;t been able to find
 it online anywhere. The one I saw was loaned to me by fellow fractal enthusiast
-and Etsian <a href="http://paul-jean.github.io/">Paul-Jean Letourneau</a>. Thanks Paul-Jean!</p>
+and Etsian <a href="http://paul-jean.github.io/" target="_blank" rel="noopener">Paul-Jean Letourneau</a>. Thanks Paul-Jean!</p>
 <blockquote>
-<p>Update: <a href="https://fod.infobase.com/p_ViewPlaylist.aspx?AssignmentID=6U4LJA">someone found it!</a></p>
+<p>Update: <a href="https://fod.infobase.com/p_ViewPlaylist.aspx?AssignmentID=6U4LJA" target="_blank" rel="noopener">someone found it!</a></p>
 </blockquote>
-<p>Also thanks to <a href="https://jvns.ca/">Julia Evans</a> for talking me through some of
+<p>Also thanks to <a href="https://jvns.ca/" target="_blank" rel="noopener">Julia Evans</a> for talking me through some of
 the math early on and helping me with my complex number algebra that I kept
 messing up and which produced weird blobs on the canvas.</p>
 <p>I hope this was interesting. I&#39;m going to shut off my computer for the rest of
@@ -1549,9 +1547,9 @@ any screens, or at least not staring at the computer screen for the whole day.</
 <p>As part of my self hosting images
 <a href="/s3-hugo-and-static-asset-hosting/">initiative</a>, I&#39;ve updated all of the
 examples on this page to much more hi-res and web optimized images, and they
-look SO GOOD NOW despite being the same weight or lighter than the <a href="https://imgur.com/gallery/15NIE">images I
-used to have up here</a>. Special thanks to <a href="https://twitter.com/Lara_Hogan">Lara
-Hogan</a> from whose book <a href="http://shop.oreilly.com/product/0636920033578.do">Designing for
+look SO GOOD NOW despite being the same weight or lighter than the <a href="https://imgur.com/gallery/15NIE" target="_blank" rel="noopener">images I
+used to have up here</a>. Special thanks to <a href="https://twitter.com/Lara_Hogan" target="_blank" rel="noopener">Lara
+Hogan</a> from whose book <a href="http://shop.oreilly.com/product/0636920033578.do" target="_blank" rel="noopener">Designing for
 Performance</a> I was able to
 figure out how to make that quality / size balance work optimally!</p>
 </div>

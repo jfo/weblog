@@ -22,10 +22,8 @@
   <body>
     <div id="content">
       <header class="site-header">
-        <h5>jfo</h5> &mdash;
-        <a href="https://blog.jfo.click">archive</a> &mdash;
-        <a href="https://blog.jfo.click/feed.xml">feed</a> &mdash;
-        <a href="mailto:jfo@jfo.click">contact</a>
+        <h5><a href="https://blog.jfo.click">jfo</a></h5> &mdash;
+        <a href="https://blog.jfo.click/about">about</a>
       </header>
 
       <article>
@@ -33,7 +31,7 @@
         <h1 class="post-title">Hello &quot;Hello world!&quot;</h1>
         <sub>Aug 15, 2020</sub>
         <p></p>
-        <div><p>Languages are often judged initially on their &quot;<a href="https://en.wikipedia.org/wiki/%22Hello,_World!%22_program">Hello,
+        <div><p>Languages are often judged initially on their &quot;<a href="https://en.wikipedia.org/wiki/%22Hello,_World!%22_program" target="_blank" rel="noopener">Hello,
 world!</a>&quot; program.
 How easy is it to write? To run? How easy is it to understand? It&#39;s a very
 simple program, of course, one of the simplest, even... just produce a little
@@ -101,7 +99,7 @@ opposite actually, in that there is <em>always</em> necessarily more going on in
 &quot;Hello world!&quot; than <code>puts &quot;la de da&quot;</code> or similar would have you believe on its
 face. Speaking of Ruby&#39;s <code>puts</code>, what <em>is</em> the code that runs <code>puts</code> in the
 Ruby interpreter itself, which is written in C?</p>
-<p>Well it looks like <a href="https://github.com/ruby/ruby/blob/7c2bbd1c7d40a30583844d649045824161772e36/io.c#L7727-L7758">this</a></p>
+<p>Well it looks like <a href="https://github.com/ruby/ruby/blob/7c2bbd1c7d40a30583844d649045824161772e36/io.c#L7727-L7758" target="_blank" rel="noopener">this</a></p>
 <pre><code class="hljs language-c">VALUE
 <span class="hljs-title function_">rb_io_puts</span><span class="hljs-params">(<span class="hljs-type">int</span> argc, <span class="hljs-type">const</span> VALUE *argv, VALUE out)</span>
 {
@@ -151,7 +149,7 @@ eventually be run.  It isn&#39;t always necessary, in fact it is almost always _
 to have <em>that</em> much control over your program. Obviously, productivity matters,
 and if your business is <em><em>insert viable business</em></em>, well it&#39;s likely that your
 goals are not going to be optimally met by futzing with manual memory
-management all day (<a href="https://danluu.com/sounds-easy/">at least from the macro level, in the general
+management all day (<a href="https://danluu.com/sounds-easy/" target="_blank" rel="noopener">at least from the macro level, in the general
 sense</a>).</p>
 <p>But what if you <em>do</em> need that control? Well then, <em>you need it</em>. When every
 ounce of performance actually is necessary, or on embedded systems with hard
@@ -167,7 +165,7 @@ day. So what in the hello world is <em>actually</em> going on then?</p>
 <p>I&#39;ll be using the most current minor release version of Zig: 0.6.0.</p>
 </blockquote>
 <h2>Let&#39;s take a walk</h2>
-<p><a href="https://ziglang.org/">Zig</a>&#39;s hello world looks like this, from the docs.:</p>
+<p><a href="https://ziglang.org/" target="_blank" rel="noopener">Zig</a>&#39;s hello world looks like this, from the docs.:</p>
 <pre><code class="hljs language-zig"><span class="hljs-keyword">const</span> std = <span class="hljs-meta">@import</span>(<span class="hljs-string">&quot;std&quot;</span>);
 
 <span class="hljs-keyword">pub</span> <span class="hljs-function"><span class="hljs-keyword">fn</span> <span class="hljs-title">main</span></span>() !<span class="hljs-built_in">void</span> {
@@ -177,7 +175,7 @@ day. So what in the hello world is <em>actually</em> going on then?</p>
 </code></pre><p>If you are new to zig, a quick word on this syntax before I get into the gritty
 details.</p>
 <pre><code class="hljs language-zig"><span class="hljs-keyword">const</span> std = <span class="hljs-meta">@import</span>(<span class="hljs-string">&quot;std&quot;</span>);
-</code></pre><p><code>@import</code> is a <a href="https://ziglang.org/documentation/0.6.0/#Builtin-Functions"><em>compiler
+</code></pre><p><code>@import</code> is a <a href="https://ziglang.org/documentation/0.6.0/#Builtin-Functions" target="_blank" rel="noopener"><em>compiler
 builtin</em></a> function
 that assigns the namespace of the file it is referencing to the <code>const</code>
 variable on the left hand side.</p>
@@ -187,9 +185,9 @@ variable on the left hand side.</p>
 </code></pre><p>Just like in C, <code>main</code> is a special function that marks the entry point to a
 program after it has been compiled as an executable. Unlike in C, it accepts no
 arguments (C&#39;s main function has a variety of vagaries that make it a bit
-<a href="https://stackoverflow.com/a/4207223">unique</a>) and command line input is
+<a href="https://stackoverflow.com/a/4207223" target="_blank" rel="noopener">unique</a>) and command line input is
 available through utility functions to allow easier cross platform use.</p>
-<p>It is marked <a href="https://ziglang.org/documentation/0.6.0/#Keyword-pub"><code>pub</code></a> so
+<p>It is marked <a href="https://ziglang.org/documentation/0.6.0/#Keyword-pub" target="_blank" rel="noopener"><code>pub</code></a> so
 that it is accessible from outside of the immediate module (&#39;module&#39; here
 referring to nothing more than the top level scope of the current namespace...
 i.e., the file), this is a necessary step since, as the program&#39;s entry point,
@@ -205,16 +203,16 @@ will get you that.&quot;</p>
 function body. This also makes sense! It&#39;s the same in Rust and Go, and seems
 to be generally a more modern approach. The reason is actually pretty simple:
 doing it this way makes it possible to have a context-free grammar! C and C++
-put the parser in a position where it <a href="https://stackoverflow.com/questions/14589346/is-c-context-free-or-context-sensitive">has to understand semantics to even just
+put the parser in a position where it <a href="https://stackoverflow.com/questions/14589346/is-c-context-free-or-context-sensitive" target="_blank" rel="noopener">has to understand semantics to even just
 <em>parse</em> the source
 code.</a></p>
 <p>In Zig, <code>main</code> returns <code>void</code> (well, actually, it can return a variety of
 things, and if it returns void (which is just a way of saying it doesn&#39;t return
 anything at all)), it&#39;s actually returning
-<a href="https://github.com/jfo/zig/blob/7381aaf70e0cad92fc52b79f3aa2a0abb7c3ee04/lib/std/start.zig#L241-L244"><code>0</code></a>
+<a href="https://github.com/jfo/zig/blob/7381aaf70e0cad92fc52b79f3aa2a0abb7c3ee04/lib/std/start.zig#L241-L244" target="_blank" rel="noopener"><code>0</code></a>
 as a success code, but) there is a wrinkle!  <code>void</code> is preceded by an
 exclamation mark. This means: &quot;This function is supposed to return <code>void</code>, but
-it <em>could</em> fail and return an error.&quot; This is an <a href="https://ziglang.org/documentation/0.6.0/#Inferred-Error-Sets">inferred error
+it <em>could</em> fail and return an error.&quot; This is an <a href="https://ziglang.org/documentation/0.6.0/#Inferred-Error-Sets" target="_blank" rel="noopener">inferred error
 set</a>, and
 whenever a function that <em>could</em> fail is called, the compiler will enforce that
 you handle that error at the call site. More on Zig&#39;s error handling some other
@@ -348,7 +346,7 @@ conventions (and so the first one passes <code>self</code> implicitly!)</p>
   <span class="hljs-keyword">return</span> .{ .context = file };
 }
 </code></pre><p>This is returning an <code>OutStream</code> struct that is initialized with <code>self</code> of the
-<code>File</code> it was called on (here referred to as <code>file</code>). Zig supports <a href="https://ziglang.org/documentation/0.6.0/#Anonymous-Struct-Literals">anonymous
+<code>File</code> it was called on (here referred to as <code>file</code>). Zig supports <a href="https://ziglang.org/documentation/0.6.0/#Anonymous-Struct-Literals" target="_blank" rel="noopener">anonymous
 struct
 literals</a>
 and in this case is able to infer the type based on the return value of the
@@ -372,7 +370,7 @@ definition? That is then assigned to <code>OutStream</code> and used as a return
 }
 </code></pre><p>This is Zig&#39;s way of supporting generics! Given some compile time known values,
 you can create a struct definition <em>on the fly, at compile time</em>. Here is a
-more detailed post about that capability: <a href="https://kristoff.it/blog/what-is-zig-comptime/">What is Zig&#39;s
+more detailed post about that capability: <a href="https://kristoff.it/blog/what-is-zig-comptime/" target="_blank" rel="noopener">What is Zig&#39;s
 Comptime?</a>.</p>
 <p>For now, take careful note that <code>write</code> is being passed to <code>io.OutStream</code> as
 the <code>writeFn</code> argument, which will eventually be what is called to print to
@@ -399,7 +397,7 @@ look at that function</p>
 </code></pre><p>Ok, getting closer: <code>out_stream</code> is in this case, the <code>File</code> from way back
 at the beginning.</p>
 <blockquote>
-<p><a href="https://andrewkelley.me">Andy</a> said: &quot;Almost - it&#39;s the file.outStream()
+<p><a href="https://andrewkelley.me" target="_blank" rel="noopener">Andy</a> said: &quot;Almost - it&#39;s the file.outStream()
 return value. Which is just the &quot;Context&quot; with the write function as part of
 the type. The way streams work in zig right now is with &quot;duck typing&quot;. It
 optimizes well, the API is mostly good, but it can produce bloated code, and
@@ -407,11 +405,11 @@ in some cases the API is annoyingly too generic. Sometimes it would be nice
 to accept a non-&quot;var&quot; type as a stream parameter.&quot;</p>
 </blockquote>
 <p>The other two arguments are being passed in at the top level
-call site, a string constant and an <a href="https://ziglang.org/documentation/0.6.0/#Anonymous-List-Literals">anonymous list
+call site, a string constant and an <a href="https://ziglang.org/documentation/0.6.0/#Anonymous-List-Literals" target="_blank" rel="noopener">anonymous list
 literal</a>
 (whose behavior is unsurprisingly similar to the aforementioned anonymous struct
 literal) of positional arguments meant to be interpolated into the format
-string at points marked by <code>{}</code>. You can pass in <a href="https://ziglang.org/documentation/0.6.0/std/#std;fmt.format">formatting
+string at points marked by <code>{}</code>. You can pass in <a href="https://ziglang.org/documentation/0.6.0/std/#std;fmt.format" target="_blank" rel="noopener">formatting
 options</a> much like
 c&#39;s <code>printf</code>.</p>
 <p><code>format</code> is a long function, there is a lot of bookeeping going on, but the
@@ -438,7 +436,7 @@ method operates differently depending on the system it&#39;s being used on! At t
 top of this file <code>lib/std/fs/file.zig</code>,</p>
 <pre><code class="hljs language-zig"><span class="hljs-keyword">const</span> is_windows = std.Target.current.os.tag == .windows;
 </code></pre><p>I am not on windows, and I will for now ignore the second branch so I don&#39;t
-have to get into <code>async</code> (that&#39;s a <a href="https://www.youtube.com/watch?v=zeLToGnjIUM">whole other
+have to get into <code>async</code> (that&#39;s a <a href="https://www.youtube.com/watch?v=zeLToGnjIUM" target="_blank" rel="noopener">whole other
 potato</a>!), so I end up here:</p>
 <pre><code class="hljs language-zig"><span class="hljs-keyword">return</span> os.write(self.handle, bytes);
 </code></pre><p>I am calling into an os specific library function that accepts a place to write
@@ -505,7 +503,7 @@ Zig compiler&#39;s job, just like any compiler, is to take <em>source code</em> 
 into something else. Zig is highly portable; using llvm as a backend means
 it can target basically anything that llvm targets, with the caveat that not
 all library functions will have the same amount of support on all platforms
-(see the <a href="https://ziglang.org/download/0.6.0/release-notes.html#Tier-System">support
+(see the <a href="https://ziglang.org/download/0.6.0/release-notes.html#Tier-System" target="_blank" rel="noopener">support
 table</a>) for
 more detail on that).</p>
 <p>So, there are many possible targets, and so there are many possible &quot;something
@@ -515,16 +513,16 @@ case: building an executable that targets my current running system.</p>
 <code>intermediate representation(s)</code> -&gt; <code>target</code>, where <code>intermediate representations</code> could be many things and include many steps. Zig has its own
 IR, as a matter of fact, on which it runs its own static analysis processes
 before transforming it to LLVM IR and passing it along where is could be
-processed through <a href="http://llvm.org/docs/Passes.html">many possible optimazation and compilation/assemblage
+processed through <a href="http://llvm.org/docs/Passes.html" target="_blank" rel="noopener">many possible optimazation and compilation/assemblage
 steps</a> (LLVM calls these &quot;passes&quot;).
 <code>target</code>, for me, is x86_64 machine code, but the last stop <em>before</em> that,
 conceptually as well as most probably actually, is assembly itself.</p>
 <p>Because clang is a full compiler toolchain built on llvm, and Zig can be used
-as a <a href="https://andrewkelley.me/post/zig-cc-powerful-drop-in-replacement-gcc-clang.html">drop in replacement for
+as a <a href="https://andrewkelley.me/post/zig-cc-powerful-drop-in-replacement-gcc-clang.html" target="_blank" rel="noopener">drop in replacement for
 clang</a>,
 we should be able to use <code>zig cc</code> to compile assembly code directly into machine code.
 This step is actually called <em>assembling</em>, not compiling, and is done by an
-&quot;assembler,&quot; instead of a compiler, but tbqh and imho these are <a href="http://decomposition.al/blog/2017/07/30/what-do-people-mean-when-they-say-transpiler/">distinctions
+&quot;assembler,&quot; instead of a compiler, but tbqh and imho these are <a href="http://decomposition.al/blog/2017/07/30/what-do-people-mean-when-they-say-transpiler/" target="_blank" rel="noopener">distinctions
 without much of a
 difference</a>.</p>
 <p>What is the advantage of using <code>zig cc</code>? Primarily that you are able to
@@ -553,7 +551,7 @@ default weren&#39;t used for anything, which isn&#39;t much of a surprise since 
 was nothing to compile! (Strictly speaking, this is a bug in the zig compiler,
 but for our purposes it has no effect) There is a <em>real</em> error here, too.</p>
 <pre><code>lld: error: undefined symbol: main
-</code></pre><p><code>lld</code> is the <a href="https://lld.llvm.org/"><em>linker</em></a> bundled with llvm bundled with
+</code></pre><p><code>lld</code> is the <a href="https://lld.llvm.org/" target="_blank" rel="noopener"><em>linker</em></a> bundled with llvm bundled with
 clang, and so bundled with zig, and it is complaining that this program (which
 is empty) that we&#39;re trying to turn into an executable doesn&#39;t have an entry
 point. How would you run it? Where would you start? A reasonable complaint, this one.</p>
@@ -566,16 +564,16 @@ simply being forwarded to clang along with the compiler flags set by zig as defa
 <pre><code>$ zig cc -c hello.s
 </code></pre><p>This throws all the same warnings as before, but it succeeds, and produces
 <code>hello.o</code>, an object file.</p>
-<p>Running <a href="https://en.wikipedia.org/wiki/File_%28command%29"><code>file</code></a> on this
+<p>Running <a href="https://en.wikipedia.org/wiki/File_%28command%29" target="_blank" rel="noopener"><code>file</code></a> on this
 output</p>
 <pre><code>$ file hello.o
 </code></pre><p>Will tell us what we&#39;ve got.</p>
 <pre><code>hello.o: ELF 64-bit LSB relocatable, x86-64, version 1 (SYSV), not stripped
 </code></pre><p>This is essentially a bundle of machine code that would be suitable for linking
-into other programs during their <a href="https://stackoverflow.com/questions/24655839/what-is-the-difference-between-executable-and-relocatable-in-elf-format">own linking
+into other programs during their <a href="https://stackoverflow.com/questions/24655839/what-is-the-difference-between-executable-and-relocatable-in-elf-format" target="_blank" rel="noopener">own linking
 phase</a>,
 if there was actually any code in there at all to be used. As it stands,
-there&#39;s just the <a href="https://lwn.net/Articles/631631/">ELF header</a> to identify the
+there&#39;s just the <a href="https://lwn.net/Articles/631631/" target="_blank" rel="noopener">ELF header</a> to identify the
 file type and what I assume to be a bit of metadata and some padding.</p>
 <p>But we wanted to actually make an executable, so we need an entry point! What
 does an entry point look like?</p>
@@ -596,7 +594,7 @@ is responsible for doing memory setup and generally getting everything tidy for
 you before your <code>main</code> function runs. Remember, here we&#39;re just using <code>zig cc</code>
 as a pass through for clang, and so the <em>real</em> definition of <code>_start</code> resides
 in libc, and looks like
-<a href="https://github.com/jfo/zig/blob/master/lib/libc/glibc/sysdeps/x86_64/start.S">this</a>.</p>
+<a href="https://github.com/jfo/zig/blob/master/lib/libc/glibc/sysdeps/x86_64/start.S" target="_blank" rel="noopener">this</a>.</p>
 <p>There are two ways I can solve this now. First, I can just make an assembly
 file with <code>main:</code> instead... let&#39;s try that.</p>
 <pre><code class="hljs language-asm">main:
@@ -649,7 +647,7 @@ _start:
   syscall
 </code></pre><blockquote>
 <p>I am using intel syntax here, the first line tells the assembler that.  An
-interesting note here, is that llvm <a href="https://github.com/llvm-mirror/llvm/blob/2c4ca6832fa6b306ee6a7010bfb80a3f2596f824/lib/Target/X86/AsmParser/X86AsmParser.cpp#L3563-L3584">doesn&#39;t need you to explicitly say <code>noprefix</code></a>
+interesting note here, is that llvm <a href="https://github.com/llvm-mirror/llvm/blob/2c4ca6832fa6b306ee6a7010bfb80a3f2596f824/lib/Target/X86/AsmParser/X86AsmParser.cpp#L3563-L3584" target="_blank" rel="noopener">doesn&#39;t need you to explicitly say <code>noprefix</code></a>
 but <code>gcc</code> <em>does</em>, so it makes sense to always use it.</p>
 </blockquote>
 <p>What&#39;s happening here? I&#39;m just putting a static value: <code>60</code>, into the <code>rax</code>
@@ -657,7 +655,7 @@ register, and then making a <code>syscall</code>. The syscall looks at the <code
 and does what the value inside of it corresponds to, which is <code>sys_exit</code>, so
 the program exits. That&#39;s it.</p>
 <p>When I compile and run this program, nothing happens, but
-<a href="https://jvns.ca/blog/2015/04/14/strace-zine/"><code>strace</code></a> tells me that it&#39;s
+<a href="https://jvns.ca/blog/2015/04/14/strace-zine/" target="_blank" rel="noopener"><code>strace</code></a> tells me that it&#39;s
 doing exactly what I expected:</p>
 <pre><code>zig cc -nostdlib empty.s &amp;&amp; strace ./a.out
 </code></pre><pre><code>execve(&quot;./a.out&quot;, [&quot;./a.out&quot;], 0x7ffd47b269c0 /* 104 vars */) = 0
@@ -680,23 +678,23 @@ exit(64206)                             = ?
 <p>You&#39;ll notice, that even though I loaded a 16 bit value into the register
 (<code>0xface</code>, which is equivalent to <code>64206</code>), and <code>r</code> prefixed registers are 64
 bits wide, it only looked at the bottom 8 bits (<code>0xce</code> or <code>206</code>). This leads me
-to believe that error codes must be between 1 and 255. <a href="http://mazack.org/unix/errno.php">It seems as though</a> there are only 131 actual specified
+to believe that error codes must be between 1 and 255. <a href="http://mazack.org/unix/errno.php" target="_blank" rel="noopener">It seems as though</a> there are only 131 actual specified
 standard errors, so I am sure this is some ancient magick that limits the
 enumerated error types to 8 bits from the kernel&#39;s perspective.</p>
 </blockquote>
 <p>Running this without strace, nothing happens, which surprised me, actually. I
 thought that <code>0</code> was a success code and anything else was an error code. This
-is <a href="https://github.com/jfo/zig/blob/7381aaf70e0cad92fc52b79f3aa2a0abb7c3ee04/lib/libc/include/generic-glibc/stdlib.h#L91-L92">conventionally the
+is <a href="https://github.com/jfo/zig/blob/7381aaf70e0cad92fc52b79f3aa2a0abb7c3ee04/lib/libc/include/generic-glibc/stdlib.h#L91-L92" target="_blank" rel="noopener">conventionally the
 case</a>!
 But it&#39;s up to the <em>caller</em> to interpret that code and respond to it. For my
 little program, there is no error handling that reports back to the user what&#39;s
 going on, it just dutifully exits with the value I gave it and that&#39;s that.</p>
-<p>Though the origins of the hello world are well known (it was the very <a href="https://en.wikipedia.org/wiki/%22Hello,_World!%22_program">first
+<p>Though the origins of the hello world are well known (it was the very <a href="https://en.wikipedia.org/wiki/%22Hello,_World!%22_program" target="_blank" rel="noopener">first
 example</a> in the
 hugely influential K&amp;R C book), the definition of a hello world has grown over
 the years. Though the canonical example is still &quot;output the literal text
 &#39;Hello World!&#39;&quot;, lots of paradigms and systems have their own version of it- my
-favorite is the arduino <a href="https://www.arduino.cc/en/Tutorial/Blink">blink</a>; it&#39;s
+favorite is the arduino <a href="https://www.arduino.cc/en/Tutorial/Blink" target="_blank" rel="noopener">blink</a>; it&#39;s
 the simplest thing you can do with it that proves it&#39;s working as intended.
 I&#39;ve written about this quality <a href="/fizzbuzz-is-a-jazz-standard/">previously</a>.</p>
 <p>By that measure, the above code is <em>already</em> an assembly &quot;Hello World!&quot; in that
@@ -740,7 +738,7 @@ hello.s:10: Error: too many memory references for `xor&#39;
   lea     rsi, msg
   mov     rdx, 14
   syscall
-</code></pre><p>Looking at <a href="https://blog.rchapman.org/posts/Linux_System_Call_Table_for_x86_64/">this chart of linux
+</code></pre><p>Looking at <a href="https://blog.rchapman.org/posts/Linux_System_Call_Table_for_x86_64/" target="_blank" rel="noopener">this chart of linux
 syscalls</a>,
 I can see that what is going to be in <code>rax</code> when I reach <code>syscall</code> is <code>1</code>,
 which corresponds to the <code>SYSWRITE</code> system call. Its &quot;arguments&quot; live in the
@@ -755,10 +753,10 @@ the buffer from which we want to write</em> and <code>count</code> is the <em>nu
 want to write</em>.</p>
 <p>What are we putting into those registers, then?</p>
 <p>In <code>rax</code>, we insert the syscall number for <code>sys_write</code>: <code>1</code></p>
-<p><code>rdi</code>: The file descriptor for <code>stdout</code>, <a href="https://en.wikipedia.org/wiki/Standard_streams#Standard_output_(stdout)">defined by
+<p><code>rdi</code>: The file descriptor for <code>stdout</code>, <a href="https://en.wikipedia.org/wiki/Standard_streams#Standard_output_(stdout)" target="_blank" rel="noopener">defined by
 POSIX</a>
 to be <code>1</code></p>
-<p><code>rsi</code>: a pointer to the buffer we write from. Here, we see the <a href="https://stackoverflow.com/a/57796189/2727670"><code>lea</code>
+<p><code>rsi</code>: a pointer to the buffer we write from. Here, we see the <a href="https://stackoverflow.com/a/57796189/2727670" target="_blank" rel="noopener"><code>lea</code>
 instruction</a> for &quot;load effective
 address&quot;, and the right hand value is a label <code>msg</code> that is defined at the bottom of the file:</p>
 <pre><code>msg:

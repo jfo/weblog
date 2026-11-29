@@ -22,10 +22,8 @@
   <body>
     <div id="content">
       <header class="site-header">
-        <h5>jfo</h5> &mdash;
-        <a href="https://blog.jfo.click">archive</a> &mdash;
-        <a href="https://blog.jfo.click/feed.xml">feed</a> &mdash;
-        <a href="mailto:jfo@jfo.click">contact</a>
+        <h5><a href="https://blog.jfo.click">jfo</a></h5> &mdash;
+        <a href="https://blog.jfo.click/about">about</a>
       </header>
 
       <article>
@@ -56,7 +54,7 @@ app I can. How do I do this???</p>
 dev log that I wrote <em>while</em> I was learning about React, so I wouldn&#39;t take
 this as the source of truth or anything. In fact, I would encourage readers
 who know better to let me know if there is anything strange in here! I do
-provide ample links to resources that I found helpful, though, so <a href="https://www.youtube.com/watch?v=JjuzxiuIbjs">you don&#39;t
+provide ample links to resources that I found helpful, though, so <a href="https://www.youtube.com/watch?v=JjuzxiuIbjs" target="_blank" rel="noopener">you don&#39;t
 have to take my word for it</a>.</p>
 <p>This post got kind of long, so here&#39;s a</p>
 <div id="toc"></div>
@@ -81,7 +79,7 @@ have to take my word for it</a>.</p>
 </ul>
 <p>Anyway, let&#39;s start! This project will be called &quot;boxes&quot;, and it will start
 from <code>mkdir</code>. The repo of all the code is
-<a href="https://github.com/urthbound/boxes">here</a>. You can follow along with it if you want to!</p>
+<a href="https://github.com/urthbound/boxes" target="_blank" rel="noopener">here</a>. You can follow along with it if you want to!</p>
 <div id="mkdir"></div>
 
 <h1>mkdir</h1>
@@ -117,12 +115,12 @@ There are one billion ways to do this, and I am sure countless best practices
 that I don&#39;t care about yet because I haven&#39;t been bitten by awful dependency
 hell, or something. I want to know the <em>absolute simplest</em> way to get this into
 my page. This is almost definitely not the best way to do this.</p>
-<p><a href="https://facebook.github.io/react/downloads.html">Looks like I can <em>download it directly from a CDN</em></a>. </p>
+<p><a href="https://facebook.github.io/react/downloads.html" target="_blank" rel="noopener">Looks like I can <em>download it directly from a CDN</em></a>. </p>
 <p>Ok!</p>
 <p>I&#39;ll dump those two script tags into my <code>index.html</code>&#39;s <code>&lt;head&gt;</code>, like it&#39;s
 2003, and also console.log the two objects I get back. I know these are the
 objects I get back from those calls because
-<a href="https://facebook.github.io/react/docs/package-management.html">this</a>.</p>
+<a href="https://facebook.github.io/react/docs/package-management.html" target="_blank" rel="noopener">this</a>.</p>
 <pre><code class="hljs language-html"><span class="hljs-tag">&lt;<span class="hljs-name">script</span> <span class="hljs-attr">src</span>=<span class="hljs-string">&quot;https://unpkg.com/react@15.3.1/dist/react.js&quot;</span>&gt;</span><span class="hljs-tag">&lt;/<span class="hljs-name">script</span>&gt;</span>
 <span class="hljs-tag">&lt;<span class="hljs-name">script</span> <span class="hljs-attr">src</span>=<span class="hljs-string">&quot;https://unpkg.com/react-dom@15.3.1/dist/react-dom.js&quot;</span>&gt;</span><span class="hljs-tag">&lt;/<span class="hljs-name">script</span>&gt;</span>
 <span class="hljs-tag">&lt;<span class="hljs-name">script</span>&gt;</span><span class="language-javascript">
@@ -132,7 +130,7 @@ objects I get back from those calls because
 </code></pre><p>...which yields in the console:</p>
 <pre><code class="hljs language-js">&gt; <span class="hljs-title class_">Object</span> {<span class="hljs-attr">__SECRET_DOM_DO_NOT_USE_OR_YOU_WILL_BE_FIRED</span>: <span class="hljs-title class_">Object</span>, <span class="hljs-attr">__SECRET_DOM_SERVER_DO_NOT_USE_OR_YOU_WILL_BE_FIRED</span>: <span class="hljs-title class_">Object</span>, <span class="hljs-title class_">Children</span>: <span class="hljs-title class_">Object</span>, <span class="hljs-title class_">PropTypes</span>: <span class="hljs-title class_">Obj</span>... <span class="hljs-comment">// etc</span>
 &gt; <span class="hljs-title class_">Object</span> {<span class="hljs-attr">version</span>: <span class="hljs-string">&quot;15.3.1&quot;</span>}
-</code></pre><p><a href="https://www.reddit.com/r/javascript/comments/3m6wyu/found_this_line_in_the_react_codebase_made_me/cvcyo4a">Lol.</a></p>
+</code></pre><p><a href="https://www.reddit.com/r/javascript/comments/3m6wyu/found_this_line_in_the_react_codebase_made_me/cvcyo4a" target="_blank" rel="noopener">Lol.</a></p>
 <p><sub><a href='#toc'>toc</a></sub></p>
 <div id="singleel"></div>
 
@@ -163,7 +161,7 @@ I&#39;m doing it the &quot;easy&quot; way.</p>
 <p>Anyway it&#39;s more best practicy these days to put your script tags at the end of
 the <code>body</code> tag, so that the dom is fully formed and jarvascrapt can access it
 without wrapping everything in
-<a href="http://stackoverflow.com/questions/9899372/pure-javascript-equivalent-to-jquerys-ready-how-to-call-a-function-when-the/9899701#9899701"><code>$(document).ready()</code></a>.</p>
+<a href="http://stackoverflow.com/questions/9899372/pure-javascript-equivalent-to-jquerys-ready-how-to-call-a-function-when-the/9899701#9899701" target="_blank" rel="noopener"><code>$(document).ready()</code></a>.</p>
 <p>Also it lets the browser go ahead and render a lot of the visible dom before
 loading all the javascript dependencies in random script tags (react is ~20,000
 lines, after all!)</p>
@@ -187,7 +185,7 @@ lines, after all!)</p>
 </code></pre><p>Which is a DOM object that you can open up and mess with in the console which
 is what I wanted hooray.</p>
 <p>This so far is loosely coupled with
-<a href="https://facebook.github.io/react/docs/getting-started.html">this</a>:</p>
+<a href="https://facebook.github.io/react/docs/getting-started.html" target="_blank" rel="noopener">this</a>:</p>
 <p>So let&#39;s try dropping in that React code directly. This should work, right? I
 know that I have access to the ReactDOM object there, after all.</p>
 <pre><code class="hljs language-html"><span class="hljs-meta">&lt;!DOCTYPE <span class="hljs-keyword">html</span>&gt;</span>
@@ -215,10 +213,10 @@ know that I have access to the ReactDOM object there, after all.</p>
 <pre><code>index.html:13 Uncaught SyntaxError: Unexpected token &lt;
 </code></pre><p>Astute readers will notice that I did not include <code>babel</code> like in the facebook example:</p>
 <pre><code class="hljs language-html"><span class="hljs-tag">&lt;<span class="hljs-name">script</span> <span class="hljs-attr">src</span>=<span class="hljs-string">&quot;https://unpkg.com/babel-core@5.8.38/browser.min.js&quot;</span>&gt;</span><span class="hljs-tag">&lt;/<span class="hljs-name">script</span>&gt;</span>
-</code></pre><p>Wtf is <a href="https://babeljs.io/">babel</a>? Do I want to use it? Eventually, yes I do.
+</code></pre><p>Wtf is <a href="https://babeljs.io/" target="_blank" rel="noopener">babel</a>? Do I want to use it? Eventually, yes I do.
 In this case, it&#39;s turning <code>&lt;h1&gt;Hello, world!&lt;/h1&gt;,</code> from inlined <code>JSX</code> into
 vanilla javascript.</p>
-<p><a href="https://facebook.github.io/react/docs/jsx-in-depth.html">More on JSX here!</a>.
+<p><a href="https://facebook.github.io/react/docs/jsx-in-depth.html" target="_blank" rel="noopener">More on JSX here!</a>.
 I&#39;ll come back to it in a minute.</p>
 <p>Maybe I can just pass in a string of html, then?</p>
 <pre><code class="hljs language-js"><span class="hljs-title class_">ReactDOM</span>.<span class="hljs-title function_">render</span>(
@@ -230,7 +228,7 @@ I&#39;ll come back to it in a minute.</p>
 component element. Instead of passing a string like &#39;div&#39;, pass
 React.createElement(&#39;div&#39;) or &lt;div /&gt;.
 </code></pre><p>I can&#39;t pass <code>&lt;div /&gt;</code> yet, because that&#39;s JSX and I&#39;m not transpiling yet. (To
-see what that would get turned into, try this <a href="https://babeljs.io/repl/#?babili=false&evaluate=true&lineWrap=false&presets=es2015%2Creact%2Cstage-2&code=%3Cdiv%20%2F%3E%0A"> REPL
+see what that would get turned into, try this <a href="https://babeljs.io/repl/#?babili=false&evaluate=true&lineWrap=false&presets=es2015%2Creact%2Cstage-2&code=%3Cdiv%20%2F%3E%0A" target="_blank" rel="noopener"> REPL
 </a>).</p>
 <p>But I can pass the other one!</p>
 <pre><code class="hljs language-js"><span class="hljs-title class_">ReactDOM</span>.<span class="hljs-title function_">render</span>(
@@ -245,7 +243,7 @@ DOM now you&#39;ll see something new added to it:</p>
 </code></pre><p>That <code>data-reactroot</code> div is the element I created! Interesting to note, but
 you can pass any string into that <code>createElement()</code> and you will get a tag of
 that name. What the rendering browser does with that is up to it, but the React
-function doesn&#39;t heel you to a particular set of elements. <a href="http://stackoverflow.com/questions/3593726/whats-stopping-me-from-using-arbitrary-tags-in-html">Here&#39;s a pedantic
+function doesn&#39;t heel you to a particular set of elements. <a href="http://stackoverflow.com/questions/3593726/whats-stopping-me-from-using-arbitrary-tags-in-html" target="_blank" rel="noopener">Here&#39;s a pedantic
 Stack Overflow thread about
 arbitrary tags</a>.</p>
 <pre><code class="hljs language-js"><span class="hljs-title class_">ReactDOM</span>.<span class="hljs-title function_">render</span>(
@@ -304,7 +302,7 @@ of the source, including the argument list:</p>
 
 <h1>Element props</h1>
 <p>The function takes three arguments: <code>type</code>, <code>props</code>, and <code>children</code>. We know
-what &#39;type&#39; is, how about &#39;props&#39;? I would expect that to map to <a href="http://www.w3schools.com/html/html_attributes.asp">html
+what &#39;type&#39; is, how about &#39;props&#39;? I would expect that to map to <a href="http://www.w3schools.com/html/html_attributes.asp" target="_blank" rel="noopener">html
 attributes</a>. Perhaps a
 string?</p>
 <pre><code class="hljs language-js"><span class="hljs-title class_">ReactDOM</span>.<span class="hljs-title function_">render</span>(
@@ -348,7 +346,7 @@ it, something we&#39;re likely to do all the time.</p>
 <pre><code>Warning: Unknown DOM property class. Did you mean className?
 </code></pre><p>Lol! This actually makes sense though... since &quot;class&quot; is a reserved word in
 javascript and can muck up the chains if you throw it around! The same is true
-for <code>for</code>, which mapes to <code>htmlFor</code> in react land. <a href="https://www.quora.com/Why-do-I-have-to-use-className-instead-of-class-in-ReactJs-components-done-in-JSX">Here&#39;s an explanation of
+for <code>for</code>, which mapes to <code>htmlFor</code> in react land. <a href="https://www.quora.com/Why-do-I-have-to-use-className-instead-of-class-in-ReactJs-components-done-in-JSX" target="_blank" rel="noopener">Here&#39;s an explanation of
     this from a react core team
     human.</a></p>
 <pre><code>ReactDOM.render(
@@ -387,7 +385,7 @@ Elements. Also, I haven&#39;t passed in an array of things, I&#39;ve just passed
 arbitrary number of args. Funny story about <code>children</code>... it&#39;s never even
 accessed in the function body! it&#39;s simply a semantic placeholder, and the
 entire argument list is passed through into the sub call as an array (accessed
-by the <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/arguments">arguments</a> keyword). You can see this in the function body above!</p>
+by the <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/arguments" target="_blank" rel="noopener">arguments</a> keyword). You can see this in the function body above!</p>
 <p>Ok back to safety:</p>
 <pre><code class="hljs language-js"><span class="hljs-title class_">ReactDOM</span>.<span class="hljs-title function_">render</span>(
     <span class="hljs-title class_">React</span>.<span class="hljs-title function_">createElement</span>(<span class="hljs-string">&quot;h1&quot;</span>, {}, <span class="hljs-string">&quot;Hello, &quot;</span>, <span class="hljs-string">&quot;World!&quot;</span>),
@@ -615,7 +613,7 @@ longer have to litter every code path with jQuery selectors that may or may not
 represent the same nodes at the same or different times. I think
 this is a really Good idea, and in fact it&#39;s the thing that made me really
 want to actually learn React in the first place!</p>
-<p><a href="http://stackoverflow.com/a/23995928">Check out this great stack overflow answer about this from one of the
+<p><a href="http://stackoverflow.com/a/23995928" target="_blank" rel="noopener">Check out this great stack overflow answer about this from one of the
 authors.</a></p>
 <blockquote>
 <p>A silly thing I noticed about this is that the color change seems a little
@@ -626,10 +624,10 @@ that&#39;s what makes it seems like that. Better to just produce a random hexcod
 That would reduce the repeating chance from 20% to 0.00000596%.</p>
 </blockquote>
 <blockquote>
-<p><a href="http://www.paulirish.com/2009/random-hex-color-code-snippets/">I found this rad page with lots of little solutions to how to make a hexcode
+<p><a href="http://www.paulirish.com/2009/random-hex-color-code-snippets/" target="_blank" rel="noopener">I found this rad page with lots of little solutions to how to make a hexcode
 form nothing and stole
 one!</a> Thanks,
-the internet. (<a href="http://i.imgur.com/SZPjHwz.jpg">me rn</a>)</p>
+the internet. (<a href="http://i.imgur.com/SZPjHwz.jpg" target="_blank" rel="noopener">me rn</a>)</p>
 </blockquote>
 <h2>Components</h2>
 <p>I was confused about components for a while, thinking that they were somehow a
@@ -672,12 +670,12 @@ Object (the last two).</p>
         <span class="hljs-variable language_">document</span>.<span class="hljs-title function_">getElementById</span>(<span class="hljs-string">&#x27;example&#x27;</span>)
     );
 }, <span class="hljs-number">100</span>)
-</code></pre><p><a href="https://facebook.github.io/react/blog/2015/12/18/react-components-elements-and-instances.html">I found a good doc about this!!</a></p>
+</code></pre><p><a href="https://facebook.github.io/react/blog/2015/12/18/react-components-elements-and-instances.html" target="_blank" rel="noopener">I found a good doc about this!!</a></p>
 <blockquote>
 <p>also it includes this gem:</p>
 </blockquote>
 <blockquote>
-<p><a href="https://youtu.be/4u2ZsoYWwJA?t=7m37s">&quot;React is like a child asking “what is Y” for every “X is Y” you explain to them
+<p><a href="https://youtu.be/4u2ZsoYWwJA?t=7m37s" target="_blank" rel="noopener">&quot;React is like a child asking “what is Y” for every “X is Y” you explain to them
 until they figure out every little thing in the world.&quot;</a></p>
 </blockquote>
 <p>The difference in using an object (or class with the es6 syntax) is that
@@ -731,7 +729,7 @@ itself instead of in an external style sheet... but this is the react way. Self
 contained composable units!</p>
 <blockquote>
 <p>Since I&#39;m using es6, I&#39;m going to go ahead and change those <code>var</code> declarations
-to <code>let</code> and <code>const</code> declarations. <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/let">Here&#39;s a little more about
+to <code>let</code> and <code>const</code> declarations. <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/let" target="_blank" rel="noopener">Here&#39;s a little more about
 that.</a></p>
 </blockquote>
 <p><sub><a href='#toc'>toc</a></sub></p>
@@ -892,7 +890,7 @@ rendered as if I had written them by hand as before.</p>
 &quot;key&quot; prop. Check the render method of `Grid`. See
 https://fb.me/react-warning-keys for more information.  in Row (created by
 Grid) in Grid
-</code></pre><p><a href="https://fb.me/react-warning-keys">https://fb.me/react-warning-keys</a>.</p>
+</code></pre><p><a href="https://fb.me/react-warning-keys" target="_blank" rel="noopener">https://fb.me/react-warning-keys</a>.</p>
 <p>Duly noted, I need to manually assign these keys when I create an array of
 elements, then, so that react knows how to keep track of them.</p>
 <p><sub><a href='#toc'>toc</a></sub></p>
@@ -1034,7 +1032,7 @@ limited understanding of the flux pattern is that it solves this problem by
 maintaining a global store singleton that acts as an event handler/dispatcher
 at the very top level of the application. But I don&#39;t know much about that yet.</p>
 <p>You can see a working examply of this &quot;final&quot; product
-<a href="http://codepen.io/urthbound/full/wzzGok/">here</a>. (It might not work quite
+<a href="http://codepen.io/urthbound/full/wzzGok/" target="_blank" rel="noopener">here</a>. (It might not work quite
 right on mobile, I&#39;m sure there is a way to fix that but it&#39;s beyond the scope
 of this post.)</p>
 <p><sub><a href='#toc'>toc</a></sub></p>
@@ -1054,7 +1052,7 @@ on that!</p>
 changes would be nice... do I have to write that myself, too, out of my
 somewhat misguided NIH syndrome? Hmm....</p>
 <p>In the meantime,
-<a href="https://github.com/facebookincubator/create-react-app">create-react-app</a> looks
+<a href="https://github.com/facebookincubator/create-react-app" target="_blank" rel="noopener">create-react-app</a> looks
 really interesting!</p>
 <p>A friend of mine told me I should put some keywords at the bottom of the post,
 so here&#39;s that part: javascript node node react javascript jquery horse-js npm

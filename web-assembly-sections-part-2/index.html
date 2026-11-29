@@ -22,10 +22,8 @@
   <body>
     <div id="content">
       <header class="site-header">
-        <h5>jfo</h5> &mdash;
-        <a href="https://blog.jfo.click">archive</a> &mdash;
-        <a href="https://blog.jfo.click/feed.xml">feed</a> &mdash;
-        <a href="mailto:jfo@jfo.click">contact</a>
+        <h5><a href="https://blog.jfo.click">jfo</a></h5> &mdash;
+        <a href="https://blog.jfo.click/about">about</a>
       </header>
 
       <article>
@@ -41,14 +39,14 @@ that does some useless stuff but uses all of the possible sections that can
 appear in a webassembly program. Of course, I won&#39;t be exhaustively listing all the
 instructions or every single thing that can go in any place in the file, as you
 are free to pore over the
-<a href="https://webassembly.github.io/spec/core/index.html">ur-docs</a> for
+<a href="https://webassembly.github.io/spec/core/index.html" target="_blank" rel="noopener">ur-docs</a> for
 that, as I have attempted to do in part here.  Hopefully by the end, we&#39;ll both
 have a better idea of how a wasm module is or can be structured, and why.</p>
 <p>Doing useful things with that comes later, but stick with me; maybe we&#39;ll
 get there.</p>
 <p>Like in the last post, I&#39;ll just be compiling these examples with <code>wat2wasm</code>,
 which is part of the web assembly binary toolkit (wabt), which you can get
-<a href="https://github.com/WebAssembly/wabt">here</a>. There is apparently a <a href="https://www.npmjs.com/package/wabt">node module
+<a href="https://github.com/WebAssembly/wabt" target="_blank" rel="noopener">here</a>. There is apparently a <a href="https://www.npmjs.com/package/wabt" target="_blank" rel="noopener">node module
 port</a> of these tools, that might work too.</p>
 <p>A little test script might look something like this:</p>
 <pre><code class="hljs language-js"><span class="hljs-keyword">const</span> { execSync } = <span class="hljs-built_in">require</span>(<span class="hljs-string">&#x27;child_process&#x27;</span>);

@@ -22,10 +22,8 @@
   <body>
     <div id="content">
       <header class="site-header">
-        <h5>jfo</h5> &mdash;
-        <a href="https://blog.jfo.click">archive</a> &mdash;
-        <a href="https://blog.jfo.click/feed.xml">feed</a> &mdash;
-        <a href="mailto:jfo@jfo.click">contact</a>
+        <h5><a href="https://blog.jfo.click">jfo</a></h5> &mdash;
+        <a href="https://blog.jfo.click/about">about</a>
       </header>
 
       <article>
@@ -33,7 +31,7 @@
         <h1 class="post-title">Structs and Unions</h1>
         <sub>May 30, 2016</sub>
         <p></p>
-        <div><p>C has a variety of <a href="https://en.wikipedia.org/wiki/C_data_types">built in data
+        <div><p>C has a variety of <a href="https://en.wikipedia.org/wiki/C_data_types" target="_blank" rel="noopener">built in data
 types</a>. But let&#39;s pick just two to
 mess around with: a <code>long long int</code> and a <code>char</code>.</p>
 <p>A <code>long long int</code> (or just <code>long long</code>) is specified to be at <em>least</em> 64 bits
@@ -49,10 +47,10 @@ bytes, since 8 * 8 = 64.</p>
 </code></pre><p>Sure enough, this outputs:</p>
 <pre><code>8
 </code></pre><p>A <code>char</code> is, by its name, one &#39;character&#39;... but this is a bit misleading. In
-ye olden days, a character was never more than one byte long, since the <a href="http://www.asciitable.com/">ascii
+ye olden days, a character was never more than one byte long, since the <a href="http://www.asciitable.com/" target="_blank" rel="noopener">ascii
 standard</a> specified only a very small set of
 symbols, and they could all be accomodated in a single byte. Nowadays, a more standard
-encoding is <a href="https://www.youtube.com/watch?v=MijmeoH9LT4">Unicode</a>, in which
+encoding is <a href="https://www.youtube.com/watch?v=MijmeoH9LT4" target="_blank" rel="noopener">Unicode</a>, in which
 many thousands of symbols can be represented by strings of bytes of somewhat
 arbitrary length. It is no longer accurate, then, to say that a <code>char</code>, in the
 sense of &quot;character&quot;, is only one byte long, but the naming convention persists
@@ -173,9 +171,9 @@ byte) plus a <code>long long</code> (8 bytes), so 9 bytes.</p>
 <code>long long</code> is 8 bytes long, the <code>char</code> member must be offset by the same
 distance for optimizations! The &#39;true size&#39; of the <code>letter</code> member is still
 just one byte, but the space the member must take up in memory is now 8 bytes.
-I do not fully understand this yet, but it looks like <a href="http://c-faq.com/struct/align.esr.html">this
+I do not fully understand this yet, but it looks like <a href="http://c-faq.com/struct/align.esr.html" target="_blank" rel="noopener">this
 document</a> explains the historical
-context and reasoning. Interesting! There appears to be some <a href="http://stackoverflow.com/questions/14332633/attribute-packed-v-s-gcc-attribute-alignedx">black
+context and reasoning. Interesting! There appears to be some <a href="http://stackoverflow.com/questions/14332633/attribute-packed-v-s-gcc-attribute-alignedx" target="_blank" rel="noopener">black
 magic</a>
 that will force the compiler to do that without padding, but in the
 absence of a very good reason, this seems unneccesary.</p>

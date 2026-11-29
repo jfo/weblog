@@ -22,10 +22,8 @@
   <body>
     <div id="content">
       <header class="site-header">
-        <h5>jfo</h5> &mdash;
-        <a href="https://blog.jfo.click">archive</a> &mdash;
-        <a href="https://blog.jfo.click/feed.xml">feed</a> &mdash;
-        <a href="mailto:jfo@jfo.click">contact</a>
+        <h5><a href="https://blog.jfo.click">jfo</a></h5> &mdash;
+        <a href="https://blog.jfo.click/about">about</a>
       </header>
 
       <article>
@@ -34,15 +32,15 @@
         <sub>Sep 29, 2017</sub>
         <p></p>
         <div><p>I&#39;ve been writing this blog for a while now, and put it through several different
-blogging engines and style changes.  <a href="https://wordpress.org/">Wordpress</a>,
-<a href="https://middlemanapp.com/">Middleman</a>, <a href="https://jekyllrb.com/">Jekyll</a>...  and
-finally to <a href="https://gohugo.io/">Hugo</a>, which I&#39;m using currently. I feel it
+blogging engines and style changes.  <a href="https://wordpress.org/" target="_blank" rel="noopener">Wordpress</a>,
+<a href="https://middlemanapp.com/" target="_blank" rel="noopener">Middleman</a>, <a href="https://jekyllrb.com/" target="_blank" rel="noopener">Jekyll</a>...  and
+finally to <a href="https://gohugo.io/" target="_blank" rel="noopener">Hugo</a>, which I&#39;m using currently. I feel it
 should be <em>really easy</em> to switch platforms (where &quot;really easy&quot; means like, a
 week or two of fiddly work), and I fully expect to do so again when it becomes
 worth the trouble to do it, whenever and whyever that may be.</p>
-<p>I was hosting my Middleman version on <a href="https://pages.github.com/">github
+<p>I was hosting my Middleman version on <a href="https://pages.github.com/" target="_blank" rel="noopener">github
 pages</a>, but Jekyll was attractive with the built in
-<a href="https://help.github.com/articles/about-github-pages-and-jekyll/">build
+<a href="https://help.github.com/articles/about-github-pages-and-jekyll/" target="_blank" rel="noopener">build
 support</a>, so I
 switched to that when Middleman made some breaking changes.  It was great in
 every way except that it was simply <em>way</em> too slow! I have around
@@ -64,32 +62,32 @@ my posts with custom images, but I don&#39;t want to commit images to my git
 repo - both to avoid bloat and because, properly speaking, image files are
 data, not source code. I know this is fairly arbitrary, but I feel oddly
 strongly about maintaining that separation.</p>
-<p>For The Mandelwat set, I uploaded small photos to <a href="https://imgur.com/">imgur</a>.
+<p>For The Mandelwat set, I uploaded small photos to <a href="https://imgur.com/" target="_blank" rel="noopener">imgur</a>.
 This works great, but it&#39;s very time consuming, and results in ugly URL&#39;s like
-<a href="https://i.imgur.com/Yq0SFWn.jpg">https://i.imgur.com/Yq0SFWn.jpg</a>. Not to mention, and most importantly for
+<a href="https://i.imgur.com/Yq0SFWn.jpg" target="_blank" rel="noopener">https://i.imgur.com/Yq0SFWn.jpg</a>. Not to mention, and most importantly for
 posterity&#39;s sake, it&#39;s all dependant on their naming scheme and continued
 existence. I want this site to be as self contained as possible and where not,
 relatively reproducible. If Hugo disappeared tomorrow, I know that I could
 switch to another static site generator (albeit with some effort). If they all
 disappeared, I know that I could write my own static site generator (albeit
 with much more effort). If html is disappeared and some new weird markup format
-comes out, I know I could get <em>this</em> markdown into that format <em>somehow</em> (probably with <a href="http://pandoc.org/">pandoc</a>).</p>
+comes out, I know I could get <em>this</em> markdown into that format <em>somehow</em> (probably with <a href="http://pandoc.org/" target="_blank" rel="noopener">pandoc</a>).</p>
 <p>The point is not that I expect this site to necessarily last for that long, the
 point is that I&#39;d like to operate with the assumption that it <em>could</em>.  Bitrot
 is real! Great swaths of the foundational internet has withered into the ether!
-Remember <a href="https://news.ycombinator.com/item?id=4136682">Geocities</a>?</p>
+Remember <a href="https://news.ycombinator.com/item?id=4136682" target="_blank" rel="noopener">Geocities</a>?</p>
 <p>Anyway, I want a place to host images that&#39;s not in my source tree and is easy
 to manage.</p>
-<p>I went to an <a href="https://aws.amazon.com/events/awsomeday-nordics-2017/">AWS conference last
+<p>I went to an <a href="https://aws.amazon.com/events/awsomeday-nordics-2017/" target="_blank" rel="noopener">AWS conference last
 week</a>, and guess what
-will solve my problem? <a href="https://aws.amazon.com/s3/">S3</a>!</p>
+will solve my problem? <a href="https://aws.amazon.com/s3/" target="_blank" rel="noopener">S3</a>!</p>
 <h2>Here&#39;s how I set it up.</h2>
 <p>I started with a <code>.gitignore</code>d folder in the root of my blog&#39;s directory: <code>s3</code>.</p>
-<p>I installed and authenticated the <a href="https://aws.amazon.com/cli/">command line interface
+<p>I installed and authenticated the <a href="https://aws.amazon.com/cli/" target="_blank" rel="noopener">command line interface
 <code>awscli</code></a> with homebrew:</p>
 <pre><code>$ brew install awscli
 </code></pre><p>... and
-<a href="http://docs.aws.amazon.com/cli/latest/userguide/cli-chap-getting-started.html#cli-quick-configuration">configured</a>
+<a href="http://docs.aws.amazon.com/cli/latest/userguide/cli-chap-getting-started.html#cli-quick-configuration" target="_blank" rel="noopener">configured</a>
 it with</p>
 <pre><code>$ aws configure
 </code></pre><p>I created a bucket on <code>s3</code> just for this purpose called <code>blog.jfo.click</code>, and I
@@ -108,7 +106,7 @@ make it easier to deploy my whole site with a single command.</p>
     hugo
 </code></pre><p><code>build</code> simply issues the <code>hugo</code> command to build the site. <code>push</code> now <code>cd</code>&#39;s
 into the built directory, adds and commits everything indiscriminantly, and
-pushes it to <em>its</em> remote, which is a <a href="https://gohugo.io/hosting-and-deployment/hosting-on-github://gohugo.io/hosting-and-deployment/hosting-on-github/">git
+pushes it to <em>its</em> remote, which is a <a href="https://gohugo.io/hosting-and-deployment/hosting-on-github://gohugo.io/hosting-and-deployment/hosting-on-github/" target="_blank" rel="noopener">git
 subtree</a></p>
 <p>Finally,</p>
 <pre><code class="hljs language-make"><span class="hljs-section">deploy: syncs3 push</span>
@@ -123,7 +121,7 @@ CDN&#39;d. But it also results in ugly URLs like this:</p>
 place I post a photo, certainly, but more importantly I want to be able to
 replicate my full image folder in an arbitrary place and switch every reference
 across my site to it without editing every file. Let&#39;s say that tomorrow,
-Amazon goes out of business. I know, lol right? But <a href="https://www.theatlantic.com/business/archive/2017/09/sears-predicts-amazon/540888/">who knows what will happen
+Amazon goes out of business. I know, lol right? But <a href="https://www.theatlantic.com/business/archive/2017/09/sears-predicts-amazon/540888/" target="_blank" rel="noopener">who knows what will happen
 in the future</a>.
 Perhaps more realistically in the short term, they could render s3 unusable
 because of price or breaking API changes... or they could deprecate it. Who
@@ -131,7 +129,7 @@ knows! I would like to know that if I have to or want to for any reason, I
 could host my photos and other static assets anywhere else at a moment&#39;s
 notice.</p>
 <p>Hugo has a great feature I can use for this,
-<a href="https://gohugo.io/content-management/shortcodes/">shortcodes</a>!</p>
+<a href="https://gohugo.io/content-management/shortcodes/" target="_blank" rel="noopener">shortcodes</a>!</p>
 <p>I make a template for my simple little shortcode here:</p>
 <pre><code>/themes/jfo/shortcodes/img.html
 </code></pre><p>That consists of a single, simple line:</p>
@@ -145,7 +143,7 @@ a string of something I&#39;ve stored in that I&#39;ve stored in the synced <cod
 <pre>{&#8205;{< img "redefine.jpg" >}}</pre>
 
 <blockquote>
-<p>Hey also fun fact, I had to use a hidden <a href="https://en.wikipedia.org/wiki/Zero-width_joiner">zero width
+<p>Hey also fun fact, I had to use a hidden <a href="https://en.wikipedia.org/wiki/Zero-width_joiner" target="_blank" rel="noopener">zero width
 joiner</a> in my markup to
 actually type that and not have it be preprocessed. Looks like:</p>
 <pre><code>{&amp;#8205;{&lt; img &quot;redefine.jpg&quot; &gt;}}

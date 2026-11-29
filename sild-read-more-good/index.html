@@ -22,10 +22,8 @@
   <body>
     <div id="content">
       <header class="site-header">
-        <h5>jfo</h5> &mdash;
-        <a href="https://blog.jfo.click">archive</a> &mdash;
-        <a href="https://blog.jfo.click/feed.xml">feed</a> &mdash;
-        <a href="mailto:jfo@jfo.click">contact</a>
+        <h5><a href="https://blog.jfo.click">jfo</a></h5> &mdash;
+        <a href="https://blog.jfo.click/about">about</a>
       </header>
 
       <article>
@@ -39,7 +37,7 @@ order to read them in. How many times am I iterating over them now?</p>
 <p>To find out, I&#39;ll add an <code>inner_reads</code> global var and initialize it
 to 0. As a reminder, you can see this code in its working form in the repo,
 right about
-<a href="https://github.com/urthbound/sild/commit/1c9d7a9d14ddf5f7cedca0f749ddc51f4e9624be">here</a>.</p>
+<a href="https://github.com/urthbound/sild/commit/1c9d7a9d14ddf5f7cedca0f749ddc51f4e9624be" target="_blank" rel="noopener">here</a>.</p>
 <pre><code class="hljs language-c"><span class="hljs-type">int</span> inner_reads = <span class="hljs-number">0</span>;
 </code></pre><p>I&#39;ll add an increment to that variable each place where a char is
 being accessed: Once in:</p>

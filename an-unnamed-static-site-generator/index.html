@@ -22,10 +22,8 @@
   <body>
     <div id="content">
       <header class="site-header">
-        <h5>jfo</h5> &mdash;
-        <a href="https://blog.jfo.click">archive</a> &mdash;
-        <a href="https://blog.jfo.click/feed.xml">feed</a> &mdash;
-        <a href="mailto:jfo@jfo.click">contact</a>
+        <h5><a href="https://blog.jfo.click">jfo</a></h5> &mdash;
+        <a href="https://blog.jfo.click/about">about</a>
       </header>
 
       <article>
@@ -63,7 +61,7 @@ much more pomp and circumstance and more infrequently than package updates.</p>
 <p>A static site generator is <em>basically</em> a compiler, right? We take an input (the
 source) transform it somehow and output it in some other form. This is a loose
 usage of &quot;compile&quot; but I&#39;ll stand by the general idea. Usually this is markdown -&gt; html.</p>
-<p>I love markdown, <a href="https://blog.codinghorror.com/standard-markdown-is-now-common-markdown/">in spite of its troubled
+<p>I love markdown, <a href="https://blog.codinghorror.com/standard-markdown-is-now-common-markdown/" target="_blank" rel="noopener">in spite of its troubled
 past</a>.
 It&#39;s easy to read and write in its raw form, and as long as you don&#39;t expect it
 to do everything html can do seamlessly and can live with the occasional
@@ -76,7 +74,7 @@ already a lot of work.  I don&#39;t want to be farting around with mysteriously
 unclosed <code>div</code>s.</p>
 </li>
 <li><p><strong>It&#39;s not flexible.</strong> Markdown is a type of (semi)-standardized source, and
-it can thus be <a href="https://pandoc.org/MANUAL.html">turned into differently formatted
+it can thus be <a href="https://pandoc.org/MANUAL.html" target="_blank" rel="noopener">turned into differently formatted
 targets</a>.  Sure, so can html, but we&#39;ve
 established that writing in html sucks, so why not use markdown?</p>
 </li>
@@ -86,7 +84,7 @@ established that writing in html sucks, so why not use markdown?</p>
 <p>So start with this: I want a program that takes <em>as input</em> some markdown and
 <em>outputs</em> some html.</p>
 <p>What am I going to write it in? I&#39;ve been wanting to try Deno out for a few
-years, so <a href="https://deno.land/">I&#39;m going to try something new.</a></p>
+years, so <a href="https://deno.land/" target="_blank" rel="noopener">I&#39;m going to try something new.</a></p>
 <pre><code class="hljs language-javascript"><span class="hljs-keyword">import</span> { <span class="hljs-title class_">Marked</span> } <span class="hljs-keyword">from</span> <span class="hljs-string">&quot;https://deno.land/x/markdown@v2.0.0/mod.ts&quot;</span>;
 
 <span class="hljs-keyword">const</span> sourcetext = <span class="hljs-string">&quot;This is a string of markdown.&quot;</span>;
@@ -121,7 +119,7 @@ This is a string of markdown.
 <span class="hljs-comment">// }</span>
 </code></pre><p>Frontmatter is at this point a pretty standard method for getting metadata
 attached to source markdown files in a static generator, all the way back to at
-least <a href="https://jekyllrb.com/">Jekyll</a>. This obviates any need to keep some kind
+least <a href="https://jekyllrb.com/" target="_blank" rel="noopener">Jekyll</a>. This obviates any need to keep some kind
 of index or central database of that metadata, and since it&#39;s completely
 arbitrary what I put in there, this will offer a lot of flexibility when it comes
 time to add f.ex tagging or syndication etc.</p>
@@ -142,7 +140,7 @@ const input = Deno.readTextFileSync(&quot;./sourcetext.md&quot;);
     at Object.opSync (deno:core/01_core.js:140:12)
     at openSync (deno:runtime/js/40_files.js:37:22)
     at Object.readTextFileSync (deno:runtime/js/40_read_file.js:30:18)
-</code></pre><p>Deno is <a href="https://deno.land/manual/getting_started/permissions">&quot;secure by default&quot;</a>. It takes a
+</code></pre><p>Deno is <a href="https://deno.land/manual/getting_started/permissions" target="_blank" rel="noopener">&quot;secure by default&quot;</a>. It takes a
 sandbox model of security in the same way that browser runtimes do, so if you
 want to give it access to your filesystem, you have to do so explicitly.</p>
 <pre><code>deno run --allow-read filename.js
@@ -226,7 +224,7 @@ basically fits the bill. Pretty neat! Let me add one more thing.</p>
       }),
   );
 }
-</code></pre><p>I&#39;m introducing a <a href="http://mustache.github.io/">mustache</a> rendering pass here,
+</code></pre><p>I&#39;m introducing a <a href="http://mustache.github.io/" target="_blank" rel="noopener">mustache</a> rendering pass here,
 where <code>./templates/post.mustache</code> maybe looks, oversimplified, something like:</p>
 <pre><code class="hljs language-html"><span class="hljs-meta">&lt;!DOCTYPE <span class="hljs-keyword">html</span>&gt;</span>
 <span class="hljs-tag">&lt;<span class="hljs-name">html</span>&gt;</span>
@@ -255,7 +253,7 @@ to interpolate in the yaml frontmatter. I can also do neat things like the
 <p>This is basically all it does. The code I&#39;ve ended up with has a couple more steps
 that flow straightforwardly from what I&#39;ve already shown above... I render an archive
 page, and an RSS feed, and shuffle the logic around a bit to be more modular
-and also have a set of options that can be passed in. <a href="https://github.com/jfo/ssgd/blob/b293b737c308ebe5c5e7c75625ce063171adb17b/lib/index.js">You can see the current
+and also have a set of options that can be passed in. <a href="https://github.com/jfo/ssgd/blob/b293b737c308ebe5c5e7c75625ce063171adb17b/lib/index.js" target="_blank" rel="noopener">You can see the current
 source
 here.</a></p>
 <h1>Why was this so easy?</h1>
@@ -266,7 +264,7 @@ stroke of luck.</p>
 <p>Deno is <em>much more</em> &quot;batteries included&quot; than node ever was. <code>ensureDirSync</code>
 and <code>expandGlobSync</code> are just part of the standard library in deno. In node,
 the former requires a tiny bit of ceremony, but the latter necessitates a
-<a href="https://www.npmjs.com/package/recursive-readdir">whole-ass library</a>. Classic
+<a href="https://www.npmjs.com/package/recursive-readdir" target="_blank" rel="noopener">whole-ass library</a>. Classic
 node. I am not 100 sold on Deno but it&#39;s quite pleasant to work with on such a
 low stakes project.</p>
 <p>I may add more features to this generator and/or write more about it in the

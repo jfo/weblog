@@ -22,10 +22,8 @@
   <body>
     <div id="content">
       <header class="site-header">
-        <h5>jfo</h5> &mdash;
-        <a href="https://blog.jfo.click">archive</a> &mdash;
-        <a href="https://blog.jfo.click/feed.xml">feed</a> &mdash;
-        <a href="mailto:jfo@jfo.click">contact</a>
+        <h5><a href="https://blog.jfo.click">jfo</a></h5> &mdash;
+        <a href="https://blog.jfo.click/about">about</a>
       </header>
 
       <article>
@@ -242,9 +240,9 @@ environment that <code>myconser</code> was <em>defined</em> in so that when I tr
 the procedure I am trying to apply contains a <em>danging pointer</em> to the
 environment that it was defined in, because that environment was <code>free</code>&#39;d right
 after evaluation. That&#39;s why the program crashes; it encounters a
-<a href="https://en.wikipedia.org/wiki/Segmentation_fault">segfault</a>.</p>
+<a href="https://en.wikipedia.org/wiki/Segmentation_fault" target="_blank" rel="noopener">segfault</a>.</p>
 <p>This is a
-<a href="https://simple.wikipedia.org/wiki/Closure_(computer_science)"><em>closure</em></a>, that
+<a href="https://simple.wikipedia.org/wiki/Closure_(computer_science)" target="_blank" rel="noopener"><em>closure</em></a>, that
 enclosing environment, and maintaining them correctly is <em>difficult</em>, and non
 trivial.</p>
 <p>For now, simply removing that line will achieve what I want.</p>
@@ -267,7 +265,7 @@ will eventually fill up all the memory available, and the program will die.</p>
 <p>To <em>really</em> solve this problem, I would have to implement a garbage collector
 inside the language! I only really want to hang onto frame environments that
 are referenced somewhere... if they are not referenced anywhere then I could
-safely free them. This is a big project all on it&#39;s own and there are <a href="https://spin.atomicobject.com/2014/09/03/visualizing-garbage-collection-algorithms/">many ways</a>
+safely free them. This is a big project all on it&#39;s own and there are <a href="https://spin.atomicobject.com/2014/09/03/visualizing-garbage-collection-algorithms/" target="_blank" rel="noopener">many ways</a>
 to implement GC. If Sild were to ever be a real, useful language, it would need
 to be garbage collected, somehow! (It would also need a standard library of
 some sort, or at the very least, you know, numbers...)</p>

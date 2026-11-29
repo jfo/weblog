@@ -22,10 +22,8 @@
   <body>
     <div id="content">
       <header class="site-header">
-        <h5>jfo</h5> &mdash;
-        <a href="https://blog.jfo.click">archive</a> &mdash;
-        <a href="https://blog.jfo.click/feed.xml">feed</a> &mdash;
-        <a href="mailto:jfo@jfo.click">contact</a>
+        <h5><a href="https://blog.jfo.click">jfo</a></h5> &mdash;
+        <a href="https://blog.jfo.click/about">about</a>
       </header>
 
       <article>
@@ -47,12 +45,12 @@ framework tooling to allow for faster iteration building SPAs (single page
 applications), but of course it&#39;s even more straightforward to implement this
 pattern from whole cloth if all we are dealing with is a static page.</p>
 <p>Normally, a client will simply make a request to a server for a resource
-defined by a <a href="https://stackoverflow.com/a/1984225">URL or URI</a> and, assuming
+defined by a <a href="https://stackoverflow.com/a/1984225" target="_blank" rel="noopener">URL or URI</a> and, assuming
 the request is accepted and successful, will do something with the response. In
 the most common case, that means rendering some text or html to the viewport.
-Let&#39;s start with that. I&#39;ll be using <a href="https://expressjs.com/">express</a>.</p>
+Let&#39;s start with that. I&#39;ll be using <a href="https://expressjs.com/" target="_blank" rel="noopener">express</a>.</p>
 <p>As always, I&#39;m starting from nothing, just assuming you have
-<a href="https://nodejs.org">node</a> installed.</p>
+<a href="https://nodejs.org" target="_blank" rel="noopener">node</a> installed.</p>
 <p>Make a folder...</p>
 <pre><code class="hljs language-bash"><span class="hljs-built_in">mkdir</span> hott
 <span class="hljs-built_in">cd</span> hott
@@ -75,7 +73,7 @@ elaborate on in a moment.</p>
 <span class="hljs-punctuation">}</span>
 </code></pre><p>Usually, <code>npm</code> is assuming we&#39;re initializing a package in order to publish it
 on the
-<a href="https://docs.npmjs.com/packages-and-modules/contributing-packages-to-the-registry">registry</a>.
+<a href="https://docs.npmjs.com/packages-and-modules/contributing-packages-to-the-registry" target="_blank" rel="noopener">registry</a>.
 This is all well and good, but I don&#39;t care about most of these fields until I
 actually decide I want to do that, or publish or distribute it somewhere else
 through some other means. So, let&#39;s delete them!</p>
@@ -175,7 +173,7 @@ app.<span class="hljs-title function_">listen</span>(port, <span class="hljs-fun
 it along.</p>
 <p>If you write this and navigate to it, you&#39;ll notice that the browser tries to
 let you download an octet stream. This is not what we want, we need to set the
-<a href="https://stackoverflow.com/questions/23714383/what-are-all-the-possible-values-for-http-content-type-header"><code>Content-Type</code> header on the
+<a href="https://stackoverflow.com/questions/23714383/what-are-all-the-possible-values-for-http-content-type-header" target="_blank" rel="noopener"><code>Content-Type</code> header on the
 response</a>
 so that the browser knows what I am sending to it.</p>
 <pre><code class="hljs language-js">app.<span class="hljs-title function_">get</span>(<span class="hljs-string">&#x27;/&#x27;</span>, <span class="hljs-function">(<span class="hljs-params">req, res</span>) =&gt;</span> {
@@ -202,7 +200,7 @@ home, <code>localhost:8765</code>!) But the client has no way of knowing when th
 the <em>server</em> know, even? And second of all, how does the server <em>tell</em> the
 client that the file has changed? The client already got what they came there
 for, they&#39;re long gone.</p>
-<p>Well, first bit. <a href="https://thisdavej.com/how-to-watch-for-files-changes-in-node-js/">File watchers</a>.</p>
+<p>Well, first bit. <a href="https://thisdavej.com/how-to-watch-for-files-changes-in-node-js/" target="_blank" rel="noopener">File watchers</a>.</p>
 <p>In a vacuum, this is <em>also</em> relatively straightforward. <code>fs.watch</code> takes a file
 path, and it takes a callback to run every time something happens to the file.
 Try this for example, just in another scratch file <code>scratch.js</code>:</p>
@@ -217,28 +215,28 @@ to it. Save it. In the other window, where the script is running, observe:</p>
 changed.</p>
 <p>But again, how does that propagate to the client?</p>
 <h2>Websockets</h2>
-<p>Http is not the only protocol game in town! The <a href="https://duckduckgo.com/?q=websocket+protocaol&t=ffab&ia=web">websocket
+<p>Http is not the only protocol game in town! The <a href="https://duckduckgo.com/?q=websocket+protocaol&t=ffab&ia=web" target="_blank" rel="noopener">websocket
 protocol</a> defines
 a system of two-way communication between entities. This is exactly what we
 need!</p>
 <p>Express does not support this protocol out of the box. But there is a very
-robust package that does, <a href="https://www.npmjs.com/package/ws">here</a>.</p>
+robust package that does, <a href="https://www.npmjs.com/package/ws" target="_blank" rel="noopener">here</a>.</p>
 <p>It is possible to use this package
-<a href="https://dzone.com/articles/static-content-rest-endpoints-and-websockets-with">directly</a>.
-It is also possible to use this <a href="https://www.npmjs.com/package/express-ws">smol wrapper
+<a href="https://dzone.com/articles/static-content-rest-endpoints-and-websockets-with" target="_blank" rel="noopener">directly</a>.
+It is also possible to use this <a href="https://www.npmjs.com/package/express-ws" target="_blank" rel="noopener">smol wrapper
 package</a> that let&#39;s us simply add
 websocket support to the express app itself. That&#39;s what I&#39;m going to do, but with a caveat!</p>
 <p>Evaluating when to use packages and which ones to use is a really hard and
 subtle skill. When you add a dependency to your project, the word doesn&#39;t mean
 nothing. This project is <em>dependent</em> on the code in that dependency. Is it
 robust and well written? Is it easy to understand, if you had to reimplement it
-yourself or dive into the source to debug an issue, could you? <a href="https://www.reddit.com/r/programming/comments/886zji/why_has_there_been_nearly_3_million_installs_of/">Is it incredibly
+yourself or dive into the source to debug an issue, could you? <a href="https://www.reddit.com/r/programming/comments/886zji/why_has_there_been_nearly_3_million_installs_of/" target="_blank" rel="noopener">Is it incredibly
 teensy?</a>.
-Is it <a href="https://iamakulov.com/notes/npm-malicious-packages/">malicious</a></p>
+Is it <a href="https://iamakulov.com/notes/npm-malicious-packages/" target="_blank" rel="noopener">malicious</a></p>
 <p>There are some <em>really good situations</em> in which to use packages. You can build
 your own server with node&#39;s standard libraries, but express is easier to use, battle
 tested, ergonomic, and trusted. <code>ws</code> is very obviously one too... it&#39;s under
-active development, and <a href="http://websockets.github.io/ws/autobahn/servers/">provably
+active development, and <a href="http://websockets.github.io/ws/autobahn/servers/" target="_blank" rel="noopener">provably
 implements</a> a <em>really
 complicated protocol</em> to spec.</p>
 <p><code>ws-express</code>, on the other hand, is mightily on the fence. What does it give
@@ -379,12 +377,12 @@ done here) just dumping it all in the body tag directly, which is little better
 than reloading the whole page, if we&#39;re being honest. I can imagine a lot of
 ways this could be better, but I&#39;m reasonably sure that anything that
 implements hot reloading is going to look fundamentally the same.</p>
-<p><a href="https://github.com/jfo/hott">Here&#39;s</a> a repo with the final running code if you
+<p><a href="https://github.com/jfo/hott" target="_blank" rel="noopener">Here&#39;s</a> a repo with the final running code if you
 want to play with it.</p>
 <p>A note, websockets are a pretty standard way to enable <em>two way</em> communication,
 which is potentially overkill for this use case in its current form. You could
 also implement the same pattern using a long running HTTP connection using an
-<a href="https://developer.mozilla.org/en-US/docs/Web/API/EventSource">EventSource</a> on
+<a href="https://developer.mozilla.org/en-US/docs/Web/API/EventSource" target="_blank" rel="noopener">EventSource</a> on
 the client to receive messages sent unilaterally by the server.</p>
 <p>Thanks to Andreas Lind and Kamal Marhubi for reading drafts of this.</p>
 </div>

@@ -22,10 +22,8 @@
   <body>
     <div id="content">
       <header class="site-header">
-        <h5>jfo</h5> &mdash;
-        <a href="https://blog.jfo.click">archive</a> &mdash;
-        <a href="https://blog.jfo.click/feed.xml">feed</a> &mdash;
-        <a href="mailto:jfo@jfo.click">contact</a>
+        <h5><a href="https://blog.jfo.click">jfo</a></h5> &mdash;
+        <a href="https://blog.jfo.click/about">about</a>
       </header>
 
       <article>
@@ -33,7 +31,7 @@
         <h1 class="post-title">Advent of Learning About MD5 and OpenCL</h1>
         <sub>Dec 28, 2016</sub>
         <p></p>
-        <div><p>So Hi, hello. <a href="/adventure-of-advent-of-code">Last post</a> I was talking about <a href="http://adventofcode.com/">Advent of
+        <div><p>So Hi, hello. <a href="/adventure-of-advent-of-code">Last post</a> I was talking about <a href="http://adventofcode.com/" target="_blank" rel="noopener">Advent of
 Code</a> and how it can help you discover new things and
 ideas to learn about and also rabbit holes to go down. This post is about one
 of those rabbit holes! It&#39;s a really deep one, too. I got nerdsniped on day 5
@@ -61,7 +59,7 @@ took me for a ride. I hope it&#39;s interesting!</p>
 <div id="chess"></div>
 
 <h1>How about a nice game of chess?</h1>
-<p>Day 5 this year asks us to calculate an 8 digit code based on the <a href="https://en.wikipedia.org/wiki/MD5">md5
+<p>Day 5 this year asks us to calculate an 8 digit code based on the <a href="https://en.wikipedia.org/wiki/MD5" target="_blank" rel="noopener">md5
 digest</a> of a user-specific input
 concatenated with the string representations of incrementing numbers.</p>
 <p><img src="https://pbs.twimg.com/media/CzwETWbUsAALRtW.jpg" alt="img"></p>
@@ -74,7 +72,7 @@ source and the real source is
 and we live in a creative post scarcity society.
 <a href="https://media.giphy.com/media/Wgx6zPreg4aac/giphy.gif" ><img height=20 style="display:inline;" src="https://imgflip.com/s/meme/But-Thats-None-Of-My-Business.jpg" /></a>
 </sub></blockquote>
-<p><a href="http://adventofcode.com/2016/day/5">You should go read the question here!</a></p>
+<p><a href="http://adventofcode.com/2016/day/5" target="_blank" rel="noopener">You should go read the question here!</a></p>
 <blockquote>
 <p>Spoiler alert, etc, cause I&#39;m about to just explain how I did this one so if
 you want to solve it yourself you should go do that first.</p>
@@ -129,7 +127,7 @@ other, of course, but although MD5 hashes are guaranteed to be reproducible
 for any given input, they are decidedly <em>not</em> guaranteed to always be unique.
 When two different inputs result in the same hash, it&#39;s called a <em>hash
 collision</em>, and you can read a lot more about that
-<a href="http://www.mscs.dal.ca/~selinger/md5collision/">here</a>.</p>
+<a href="http://www.mscs.dal.ca/~selinger/md5collision/" target="_blank" rel="noopener">here</a>.</p>
 </blockquote>
 <p>From there, it&#39;s a pretty straightforward exercise to collect the hashes I need
 to compute the password. I need the first 8 hashes in this series that begin
@@ -185,7 +183,7 @@ much harder to brute force guess a password if all you have is a hash.</p>
 user	0m14.011s
 sys	0m0.096s
 </code></pre><blockquote>
-<p>This is the output of <code>time</code>. If you aren&#39;t familiar with that, <a href="http://stackoverflow.com/questions/556405/what-do-real-user-and-sys-mean-in-the-output-of-time1">read
+<p>This is the output of <code>time</code>. If you aren&#39;t familiar with that, <a href="http://stackoverflow.com/questions/556405/what-do-real-user-and-sys-mean-in-the-output-of-time1" target="_blank" rel="noopener">read
 this</a>.</p>
 </blockquote>
 <p>That&#39;s not terrible, that&#39;s not even really <em>bad</em>, considering all
@@ -205,16 +203,16 @@ limits.</p>
 <div id="hole"></div>
 
 <h1>Down the hole</h1>
-<p>I wonder if I can write a faster implementation of the <a href="https://en.wikipedia.org/wiki/MD5">md5 hashing
+<p>I wonder if I can write a faster implementation of the <a href="https://en.wikipedia.org/wiki/MD5" target="_blank" rel="noopener">md5 hashing
 algorithm</a> than the one that Ruby is using?
 I don&#39;t know if I can, maybe? First I would have to be able to write <em>any</em>
 implementation of the md5 hashing algorithm. How would I do that?</p>
-<p>To start with, I can read the <a href="https://en.wikipedia.org/wiki/MD5">wiki page</a>, which contains
+<p>To start with, I can read the <a href="https://en.wikipedia.org/wiki/MD5" target="_blank" rel="noopener">wiki page</a>, which contains
 some psuedocode, that&#39;s helpful.</p>
-<p>I can read the <a href="https://rosettacode.org/wiki/MD5">rosetta code</a> page for this
+<p>I can read the <a href="https://rosettacode.org/wiki/MD5" target="_blank" rel="noopener">rosetta code</a> page for this
 task, which contains working examples in many different languages, that is also
 helpful.</p>
-<p>And I also have access to the <a href="https://www.ietf.org/rfc/rfc1321.txt">original md5
+<p>And I also have access to the <a href="https://www.ietf.org/rfc/rfc1321.txt" target="_blank" rel="noopener">original md5
 specification</a> which contains both the
 canonical explanation of the algorithm and a reference implementation.</p>
 <p>So that&#39;s a good start. This is enough information to allow me to write my own
@@ -247,7 +245,7 @@ screen,</p>
 <pre><code class="hljs language-ruby">p <span class="hljs-string">&quot;λ&quot;</span>.bytes
 </code></pre><p>but its machine representation is in fact two bytes long:</p>
 <pre><code>[206, 187]
-</code></pre><p><a href="https://www.youtube.com/watch?v=MijmeoH9LT4">Unicode!</a></p>
+</code></pre><p><a href="https://www.youtube.com/watch?v=MijmeoH9LT4" target="_blank" rel="noopener">Unicode!</a></p>
 <p>Externally to the interpreter, I have no way of really knowing how ruby is
 storing these values. They could be signed 64 bit ints for all I know!
 And even if they are being stored as bytes- they get autopromoted just fine.</p>
@@ -426,7 +424,7 @@ length of the input is more than the maximum number you can encode in the 64
 bits of padding left over to hold the size, that you&#39;ll just take the 64 least
 significant bits and discard the rest. This is like, really really long.
 18446744073709551615 bits long, in fact, or 2305843009213693952 bytes. Which is
-2 <a href="https://en.wikipedia.org/wiki/Exbibyte">exbibytes</a>, which are actual things
+2 <a href="https://en.wikipedia.org/wiki/Exbibyte" target="_blank" rel="noopener">exbibytes</a>, which are actual things
 I didn&#39;t know existed until right now.</p>
 <blockquote>
 <p>Wait really? That&#39;s <em>really</em> a lot. I don&#39;t think we&#39;re going to be using md5s
@@ -446,7 +444,7 @@ for.</p>
     message = msg_to_byte_array(message)
 <span class="hljs-keyword">end</span>
 </code></pre><p>...and now it&#39;s time to <em>actually process the hash</em>. If you haven&#39;t already, jump back
-to the wiki for the <a href="https://en.wikipedia.org/wiki/MD5">md5 algorithm</a> and give
+to the wiki for the <a href="https://en.wikipedia.org/wiki/MD5" target="_blank" rel="noopener">md5 algorithm</a> and give
 it a once over. It&#39;s not really that it&#39;s complicated per se- all of the most
 complex operations are straightforwardly laid out for me there, but it is definitely
 really fiddly, and easy to mess up.</p>
@@ -675,7 +673,7 @@ function, so shouldn&#39;t my own version written in Ruby be comparable on the s
 <p>The answer to this is pretty simple. Ruby&#39;s built in function isn&#39;t written in
 Ruby at all, it&#39;s a compiled C extension! The business end of the
 <code>Digest::MD5.hexdigest()</code> is <em>all</em> C, and it turns out it&#39;s already <em>really
-fast</em>. <a href="https://github.com/ruby/ruby/blob/trunk/ext/digest/md5/md5.c">It lives here in the
+fast</em>. <a href="https://github.com/ruby/ruby/blob/trunk/ext/digest/md5/md5.c" target="_blank" rel="noopener">It lives here in the
 source</a>, and was
 first commited by Matz himself in 1998 as a migration commit from Subversion.</p>
 <pre><code>commit 3db12e8b236ac8f88db8eb4690d10e4a3b8dbcd4
@@ -809,7 +807,7 @@ constructed, and the size of the whole thing. I can&#39;t use <code>strlen()</co
 beginners up. For a while it was easiest for me to think about <code>char*</code> typed
 variables as &quot;strings&quot; which, they are of course, but <em>really</em> they&#39;re a pointer
 to the beginning of a contiguous memory array of indeterminate length, of which
-a null terminated string is a special case. <a href="http://queue.acm.org/detail.cfm?id=2010365">Here&#39;s a neat post about the
+a null terminated string is a special case. <a href="http://queue.acm.org/detail.cfm?id=2010365" target="_blank" rel="noopener">Here&#39;s a neat post about the
 history of null terminated
 strings.</a></p>
 </blockquote>
@@ -1001,16 +999,16 @@ name suggests, it it mostly used for graphics processing, which is a perfect
 use case for highly paralellized computations.</p>
 <p>It&#39;s often compared to its closed source sibling CUDA, which is nvidia&#39;s
 proprietary framework that does basically the same thing. Linux MDFL Linus
-Torvalds is a <a href="https://www.youtube.com/watch?v=55XVnJ_0qhg">big fan</a>.</p>
+Torvalds is a <a href="https://www.youtube.com/watch?v=55XVnJ_0qhg" target="_blank" rel="noopener">big fan</a>.</p>
 <hr>
 
 <p>I started by using
-<a href="https://www.fixstars.com/en/opencl/book/OpenCLProgrammingBook/first-opencl-program/">this</a>
+<a href="https://www.fixstars.com/en/opencl/book/OpenCLProgrammingBook/first-opencl-program/" target="_blank" rel="noopener">this</a>
 as a template. It&#39;s a LOT of boilerplate to get the environment set up! I am
 going to refrain from explaining that in detail for a couple of reasons. I
 don&#39;t <em>really</em> understand it well enough yet to provide a helpful perspective,
 it&#39;s a little bit not necessary to understand the broad strokes, and also that book
-does an <em>excellent</em> job of going through <a href="https://www.fixstars.com/en/opencl/book/OpenCLProgrammingBook/basic-program-flow/">line by
+does an <em>excellent</em> job of going through <a href="https://www.fixstars.com/en/opencl/book/OpenCLProgrammingBook/basic-program-flow/" target="_blank" rel="noopener">line by
 line</a>.</p>
 <p>I have to write <em>two different</em> programs here- one to run on the
 <em>host</em> side and another that runs on the <em>device</em> side. The device side code is
@@ -1043,10 +1041,10 @@ code and accessed after that task has been run from the host&#39;s code.</p>
 <pre><code class="hljs language-c"><span class="hljs-comment">/* Set OpenCL Kernel Parameters */</span>
 ret = clSetKernelArg(kernel, <span class="hljs-number">0</span>, <span class="hljs-keyword">sizeof</span>(cl_mem), (<span class="hljs-type">void</span> *)&amp;memobj);
 </code></pre><p>A few things! The return value of this function is an integer that is 0 on
-success and an <a href="https://streamcomputing.eu/blog/2013-04-28/opencl-error-codes/">error
+success and an <a href="https://streamcomputing.eu/blog/2013-04-28/opencl-error-codes/" target="_blank" rel="noopener">error
 code</a> on error.
 It&#39;s being assigned to <code>ret</code> to capture that in case it isn&#39;t successful. What
-are these arguments? <a href="https://www.khronos.org/registry/cl/sdk/1.0/docs/man/xhtml/clSetKernelArg.html">The docs can tell
+are these arguments? <a href="https://www.khronos.org/registry/cl/sdk/1.0/docs/man/xhtml/clSetKernelArg.html" target="_blank" rel="noopener">The docs can tell
 us!</a></p>
 <ul>
 <li><p><code>kernel</code> is the compiled kernel object that is being manipulated.</p>
@@ -1058,7 +1056,7 @@ there is only that one argument)</p>
 <li><p><code>sizeof(cl_mem)</code> is the size of what is being passed in</p>
 <ul>
 <li><code>cl_mem</code> is the return value of
-<a href="https://www.khronos.org/registry/cl/sdk/1.0/docs/man/xhtml/clCreateBuffer.html"><code>clCreateBuffer</code></a>, which I&#39;ll come back to in a sec</li>
+<a href="https://www.khronos.org/registry/cl/sdk/1.0/docs/man/xhtml/clCreateBuffer.html" target="_blank" rel="noopener"><code>clCreateBuffer</code></a>, which I&#39;ll come back to in a sec</li>
 </ul>
 </li>
 <li><p>and finally <code>(void *)&amp;memobj</code> is a pointer to the memory on the host that I
@@ -1071,23 +1069,23 @@ I guess? Seems legit.</p>
 <pre><code class="hljs language-c"><span class="hljs-comment">/* Create Memory Buffer */</span>
 memobj = clCreateBuffer(context, CL_MEM_READ_WRITE, MEM_SIZE * <span class="hljs-keyword">sizeof</span>(<span class="hljs-type">char</span>), <span class="hljs-literal">NULL</span>, &amp;ret);
 </code></pre><p>I won&#39;t enumerate these args, but basically this function creates a memory
-buffer suitable for copying into the device code. <a href="https://www.khronos.org/registry/cl/sdk/1.0/docs/man/xhtml/clCreateBuffer.html">More in the
+buffer suitable for copying into the device code. <a href="https://www.khronos.org/registry/cl/sdk/1.0/docs/man/xhtml/clCreateBuffer.html" target="_blank" rel="noopener">More in the
 docs!</a></p>
 <p>When the kernel is actually
-<a href="https://www.khronos.org/registry/cl/sdk/1.0/docs/man/xhtml/clEnqueueTask.html"><em>executed</em></a>
+<a href="https://www.khronos.org/registry/cl/sdk/1.0/docs/man/xhtml/clEnqueueTask.html" target="_blank" rel="noopener"><em>executed</em></a>
 in line 70:</p>
 <pre><code class="hljs language-c"><span class="hljs-comment">/* Execute OpenCL Kernel */</span>
 ret = clEnqueueTask(command_queue, kernel, <span class="hljs-number">0</span>, <span class="hljs-literal">NULL</span>,<span class="hljs-literal">NULL</span>);
 </code></pre><p>the kernel code from above is run and the memory object that was &quot;passed in&quot; is
 manipulated on the device side.</p>
-<p>Getting that memory back out of the device is <a href="https://www.khronos.org/registry/cl/sdk/1.0/docs/man/xhtml/clEnqueueReadBuffer.html">just as
+<p>Getting that memory back out of the device is <a href="https://www.khronos.org/registry/cl/sdk/1.0/docs/man/xhtml/clEnqueueReadBuffer.html" target="_blank" rel="noopener">just as
 convoluted</a>.</p>
 <pre><code class="hljs language-c"><span class="hljs-comment">/* Copy results from the memory buffer */</span>
 ret = clEnqueueReadBuffer(command_queue, memobj, CL_TRUE, <span class="hljs-number">0</span>,
 MEM_SIZE * <span class="hljs-keyword">sizeof</span>(<span class="hljs-type">char</span>),<span class="hljs-built_in">string</span>, <span class="hljs-number">0</span>, <span class="hljs-literal">NULL</span>, <span class="hljs-literal">NULL</span>);
 </code></pre><blockquote>
 <p>(Just as there is a <code>clEnqueueReadBuffer</code>, there is also a
-<a href="https://www.khronos.org/registry/cl/sdk/1.0/docs/man/xhtml/clEnqueueWriteBuffer.html"><code>clEnqueueWriteBuffer</code></a>
+<a href="https://www.khronos.org/registry/cl/sdk/1.0/docs/man/xhtml/clEnqueueWriteBuffer.html" target="_blank" rel="noopener"><code>clEnqueueWriteBuffer</code></a>
 to move data from host to device side)</p>
 </blockquote>
 <p>The memory object was read into <code>string</code> which is now just in the host side
@@ -1216,7 +1214,7 @@ things manually. The <em>real</em> magic happens here though!</p>
         input[intwo++] = med[in];
     }
 </code></pre><p>There is my input key. And then I use
-<a href="https://www.khronos.org/registry/cl/sdk/1.0/docs/man/xhtml/get_global_id.html"><code>get_global_id(0)</code></a>
+<a href="https://www.khronos.org/registry/cl/sdk/1.0/docs/man/xhtml/get_global_id.html" target="_blank" rel="noopener"><code>get_global_id(0)</code></a>
 to get a unique id number for that work item, turn that number into a string
 with that first while loop, and then concatenate it onto the end of my original
 input key.</p>
@@ -1230,11 +1228,11 @@ by calling <code>get_global_id</code> with <code>0</code> and <code>1</code> res
 dimensional vecotr of values representing what you&#39;re trying to transform, like a photo or a frame of a video,
 then address the vector by using those coordinates, and write back to an output
 vector. To see this in action, try playing with
-<a href="https://www.shadertoy.com/new">Shadertoy</a>, which is a really awesome little
-thing to play with <a href="https://www.khronos.org/webgl/">WebGL</a>!</p>
+<a href="https://www.shadertoy.com/new" target="_blank" rel="noopener">Shadertoy</a>, which is a really awesome little
+thing to play with <a href="https://www.khronos.org/webgl/" target="_blank" rel="noopener">WebGL</a>!</p>
 </blockquote>
 <p>Back in the host code, when I execute the kernel this time, I&#39;ll use
-<a href="https://www.khronos.org/registry/cl/sdk/1.0/docs/man/xhtml/clEnqueueNDRangeKernel.html">clEnqueueNDRangeKernel</a>,
+<a href="https://www.khronos.org/registry/cl/sdk/1.0/docs/man/xhtml/clEnqueueNDRangeKernel.html" target="_blank" rel="noopener">clEnqueueNDRangeKernel</a>,
 which allows the code to be run across many cores in parallel!</p>
 <pre><code class="hljs language-c">    <span class="hljs-comment">/* Execute OpenCL Kernel */</span>
     <span class="hljs-type">size_t</span> gws[<span class="hljs-number">1</span>] = { <span class="hljs-number">8000000</span> };
@@ -1302,7 +1300,7 @@ let it, almost every day can lead you down a rabbit hole like this! I just
 decided to follow this one, but I traded doing the rest of the problems after
 about day 9 for it. Now I have to go back and do those!</p>
 <p>This was a really long post. I hope it was interesting. I&#39;m glad it&#39;s done. Have a Happy New Year!</p>
-<p>Oh one more thing, <a href="https://github.com/jfo/md5">here is the source code for this,
+<p>Oh one more thing, <a href="https://github.com/jfo/md5" target="_blank" rel="noopener">here is the source code for this,
 basically</a>. No warranty.  It&#39;s really messy right
 now and I should really have cleaned it up but #yolo and I want to go to bed.
 Also if you read <em>this far</em> I hope the explanations above have been sufficient

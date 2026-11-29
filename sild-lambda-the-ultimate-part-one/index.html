@@ -22,10 +22,8 @@
   <body>
     <div id="content">
       <header class="site-header">
-        <h5>jfo</h5> &mdash;
-        <a href="https://blog.jfo.click">archive</a> &mdash;
-        <a href="https://blog.jfo.click/feed.xml">feed</a> &mdash;
-        <a href="mailto:jfo@jfo.click">contact</a>
+        <h5><a href="https://blog.jfo.click">jfo</a></h5> &mdash;
+        <a href="https://blog.jfo.click/about">about</a>
       </header>
 
       <article>
@@ -41,7 +39,7 @@ penultimate post in a long series that started
 <p>A lambda is an anonymous, unnamed function that can be applied to an arbitrary
 set of inputs. Usually it looks something like:</p>
 <pre><code class="hljs language-scheme">(<span class="hljs-name"><span class="hljs-built_in">lambda</span></span> (x) x)
-</code></pre><p>That&#39;s the <a href="https://en.wikipedia.org/wiki/Identity_function">identity
+</code></pre><p>That&#39;s the <a href="https://en.wikipedia.org/wiki/Identity_function" target="_blank" rel="noopener">identity
 function</a>. If we were to want
 to perhaps call it on something, it would look like this.</p>
 <pre><code class="hljs language-scheme">((<span class="hljs-name"><span class="hljs-built_in">lambda</span></span> (x) x) &#x27;(<span class="hljs-number">1</span> <span class="hljs-number">2</span> <span class="hljs-number">3</span>))
@@ -67,7 +65,7 @@ all.</p>
 
 <p>I&#39;m going to draw a distinction now. It took me a long time to figure this out,
 but once I did it made everything a lot simpler.</p>
-<p>A lambda is an anonymous function. A function is a procedure. The <a href="http://www.lispworks.com/documentation/HyperSpec/Body/03_ababa.htm"><em>special
+<p>A lambda is an anonymous function. A function is a procedure. The <a href="http://www.lispworks.com/documentation/HyperSpec/Body/03_ababa.htm" target="_blank" rel="noopener"><em>special
 form</em></a>
 &quot;lambda&quot; denotes an anonymous procedure. But from the implementation&#39;s point of
 view, <code>lambda</code> is a special form that <em>produces a procedure</em> that can <em>then</em> be

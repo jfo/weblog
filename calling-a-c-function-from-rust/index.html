@@ -22,10 +22,8 @@
   <body>
     <div id="content">
       <header class="site-header">
-        <h5>jfo</h5> &mdash;
-        <a href="https://blog.jfo.click">archive</a> &mdash;
-        <a href="https://blog.jfo.click/feed.xml">feed</a> &mdash;
-        <a href="mailto:jfo@jfo.click">contact</a>
+        <h5><a href="https://blog.jfo.click">jfo</a></h5> &mdash;
+        <a href="https://blog.jfo.click/about">about</a>
       </header>
 
       <article>
@@ -40,7 +38,7 @@ that was an equally little success, that is to say, a success that was :+1: but
 isn&#39;t that big of a thing. I&#39;m happy about it though.</p>
 <p>Let&#39;s say I want to call a C function from Rust. How do I do this? What does it
 <em>mean</em> to call a C function from Rust? Initial investigations lead me straight
-to <a href="https://doc.rust-lang.org/book/ffi.html">this</a>. I&#39;ve heard &quot;ffi&quot; before,
+to <a href="https://doc.rust-lang.org/book/ffi.html" target="_blank" rel="noopener">this</a>. I&#39;ve heard &quot;ffi&quot; before,
 ok.  Foreign Function Interface. Ok.</p>
 <p>So, first I make a C file that has a single, simple function declaration and a <code>main</code> that uses it, and nothing else.</p>
 <pre><code class="hljs language-c"><span class="hljs-comment">// main.c</span>
@@ -115,10 +113,10 @@ library&#39;). I am not sure of the distinction if any between these suffixes, b
 the basic idea is that the file contains machine code designated by symbols
 that can be linked into other programs.</p>
 <blockquote>
-<p>Update: good <a href="https://twitter.com/dev_console/status/841071717166534661">feedback on
+<p>Update: good <a href="https://twitter.com/dev_console/status/841071717166534661" target="_blank" rel="noopener">feedback on
 Twitter</a>
-elucidated this distinction some, and <a href="https://jvns.ca/">Julia</a> pointed me to
-a <a href="https://lwn.net/Articles/276782/">much more in depth resource</a></p>
+elucidated this distinction some, and <a href="https://jvns.ca/" target="_blank" rel="noopener">Julia</a> pointed me to
+a <a href="https://lwn.net/Articles/276782/" target="_blank" rel="noopener">much more in depth resource</a></p>
 </blockquote>
 <p>What does that <code>.o</code> file look like?</p>
 <pre><code>Ïúíþ^G^@^@^A^C^@^@^@^A^@^@^@^D^@^@^@°^A^@^@^@ ^@^@^@^@^@^@^Y^@^@^@8^A^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@x^@^@^@^@^@^@^@Ð^A^@^@^@^@^@^@x^@^@^@^@^@^@^@^G^@^@^@^G^@^@^@^C^@^@^@^@^@^@^@__text^@^@^@^@^@^@^@^@^@^@__TEXT^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^@^Q^@^@^@^@^@^@^@Ð^A^@^@^D^@^@^@^@^@^@^@^@^@^@^@^@^D^@&lt;80&gt;^@^@^@^@^@^@^@^@^@^@^@^@__compact_unwind__LD^@^@^@^@^@^@^@^@^@^@^@^@^X^@^@^@^@^@^@^@ ^@^@^@^@^@^@^@è^A^@^@^C^@^@^@H^B^@^@^A^@^@^@^@^@^@^B^@^@^@^@^@^@^@^@^@^@^@^@__eh_frame^@^@^@^@^@^@__TEXT^@^@^@^@^@^@^@^@^@^@8^@^@^@^@^@^@^@@^@^@^@^@^@^@^@^H^B^@^@^C^@^@^@^@^@^@^@^@^@^@^@^K^@^@h^@^@^@^@^@^@^@^@^@^@^@^@$^@^@^@^P^@^@^@^@^K
@@ -234,10 +232,10 @@ general, and was never intended to be a tutorial on best practices.</p>
 
 <p>This is a trivial example, yes! Also, I&#39;m pretty sure this is most definitely
 <em>not</em> the recommended way to do this.  Read
-<a href="https://doc.rust-lang.org/book/ffi.html">this</a>
-and <a href="https://doc.rust-lang.org/1.9.0/book/advanced-linking.html">this</a> for more
+<a href="https://doc.rust-lang.org/book/ffi.html" target="_blank" rel="noopener">this</a>
+and <a href="https://doc.rust-lang.org/1.9.0/book/advanced-linking.html" target="_blank" rel="noopener">this</a> for more
 thorough, idiomatic info. Afaict, the more normal way to do this kind of
-thing would be to link against installed libraries or use <a href="http://doc.crates.io/build-script.html">cargo and a
+thing would be to link against installed libraries or use <a href="http://doc.crates.io/build-script.html" target="_blank" rel="noopener">cargo and a
 build script</a> to codify how the
 external deps should be handled.  My sense is that the <code>link</code> attributes in the
 Rust ffi docs do something at the end of the pipe that isn&#39;t wholly different

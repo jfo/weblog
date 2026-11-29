@@ -12,6 +12,10 @@
   display: inline;
 }
 
+html {
+  scrollbar-gutter: stable;
+}
+
 body {
   font-family: Literata, serif;
   font-size: 1.1em;
@@ -381,4 +385,10 @@ tr > td {
 
 .hljs-strong {
   font-weight: bold;
+}
+
+.profile {
+  float: right;
+  width: 12em;
+  margin: 0 0 1em 1em;
 }

@@ -22,10 +22,8 @@
   <body>
     <div id="content">
       <header class="site-header">
-        <h5>jfo</h5> &mdash;
-        <a href="https://blog.jfo.click">archive</a> &mdash;
-        <a href="https://blog.jfo.click/feed.xml">feed</a> &mdash;
-        <a href="mailto:jfo@jfo.click">contact</a>
+        <h5><a href="https://blog.jfo.click">jfo</a></h5> &mdash;
+        <a href="https://blog.jfo.click/about">about</a>
       </header>
 
       <article>
@@ -37,7 +35,7 @@
 monads. Tradition dictates that I now have an obligation to write a blog
 post/tutorial/thing about them, wherein I attempt to gracefully share this
 nascent knowledge through the judicious use of carefully chosen metaphors and
-examples.  Legend has it that <a href="https://byorgey.wordpress.com/2009/01/12/abstraction-intuition-and-the-monad-tutorial-fallacy/">I will inevitably
+examples.  Legend has it that <a href="https://byorgey.wordpress.com/2009/01/12/abstraction-intuition-and-the-monad-tutorial-fallacy/" target="_blank" rel="noopener">I will inevitably
 fail</a>
 in this, and then be raked over the coals for my sins by both category
 theorists and Haskellers alike. This isn&#39;t very appealing to me, but who am I
@@ -56,14 +54,14 @@ intuition in a way that no single tutorial ever could, and though
 many posts like this start with something along the lines of &quot;I know the world
 doesn&#39;t need another monad tutorial,&quot; I beg to differ. The only thing so far
 that&#39;s made any of this click at all for me is the overlapping bits of all
-these different posts and tutorials and such. It&#39;s a little like <a href="http://www.moishelettvin.com/2015/12/16/lowering-the-bar/">mapping the
+these different posts and tutorials and such. It&#39;s a little like <a href="http://www.moishelettvin.com/2015/12/16/lowering-the-bar/" target="_blank" rel="noopener">mapping the
 potato!</a></p>
 <p>So here&#39;s a little bit of the potato!</p>
 <hr>
 
 <p>Monads have a reputation. Why?</p>
 <ol>
-<li><p>The term is <a href="https://en.wikipedia.org/wiki/Monad">imprecise</a> across
+<li><p>The term is <a href="https://en.wikipedia.org/wiki/Monad" target="_blank" rel="noopener">imprecise</a> across
 disciplines, and even many professed experts
 <a href="https://en.wikipedia.org/wiki/Talk:Monad">disagree</a>
 on what constitutes a reasonable approach to explaining them in a programming
@@ -73,7 +71,7 @@ context.</p>
 <a href="https://en.wikipedia.org/wiki/Monad_(category_theory)">category theory</a>, which is a
 fascinating but also particularly advanced and abstract branch of mathematics.</p>
 </li>
-<li><p>...and the term is <em>also</em> precise <a href="https://wiki.haskell.org/Monad">within
+<li><p>...and the term is <em>also</em> precise <a href="https://wiki.haskell.org/Monad" target="_blank" rel="noopener">within
 Haskell</a>, which is a <em>also</em> a fascinating
 but particularly advanced and abstract programming language.</p>
 </li>
@@ -87,8 +85,8 @@ theoretical underpinnings may very well be predicated on becoming intimate with
 category theory, I completely reject the assertion that a even a rudimentary and
 useful understanding of monads and their applications <em>must</em> be preceded by that
 study.</p>
-<p>I&#39;m not alone in this. <a href="https://en.wikipedia.org/wiki/Philip_Wadler">Philip
-Wadler</a>, in one of the <a href="https://page.mi.fu-berlin.de/scravy/realworldhaskell/materialien/the-essence-of-functional-programming.pdf"><em>very first
+<p>I&#39;m not alone in this. <a href="https://en.wikipedia.org/wiki/Philip_Wadler" target="_blank" rel="noopener">Philip
+Wadler</a>, in one of the <a href="https://page.mi.fu-berlin.de/scravy/realworldhaskell/materialien/the-essence-of-functional-programming.pdf" target="_blank" rel="noopener"><em>very first
 papers</em></a>
 ever written describing the practical uses of monads in functional programs,
 said as much:</p>
@@ -98,8 +96,8 @@ prior knowledge of such arcana. Rather, it is intended as a gentle introduction,
 with an emphasis on why abstruse theory may be of interest to computing
 scientists.</p>
 </blockquote>
-<p>Here&#39;s <a href="https://www.linkedin.com/in/brianbeckman/">Brian Beckman</a>
-fullthroatedly <a href="https://www.youtube.com/watch?v=ZhuHCtR3xq8&feature=youtu.be&t=26m20s">making a similar
+<p>Here&#39;s <a href="https://www.linkedin.com/in/brianbeckman/" target="_blank" rel="noopener">Brian Beckman</a>
+fullthroatedly <a href="https://www.youtube.com/watch?v=ZhuHCtR3xq8&feature=youtu.be&t=26m20s" target="_blank" rel="noopener">making a similar
 point.</a></p>
 <blockquote>
 <p>...and that&#39;s where we go into category theory... but you <em>don&#39;t need</em> to know
@@ -111,7 +109,7 @@ little</em> Haskell... but I still have a working understanding of monads. This 
 is as much a record of that understanding <em>at this time</em> as it is anything,
 and that understanding will likely change and grow richer and more nuanced if and
 when I <em>do</em> learn more about category theory and/or Haskell (as you might
-expect, this process has piqued my interest in learning <a href="https://bartoszmilewski.com/2014/10/28/category-theory-for-programmers-the-preface/">more category theory</a>
+expect, this process has piqued my interest in learning <a href="https://bartoszmilewski.com/2014/10/28/category-theory-for-programmers-the-preface/" target="_blank" rel="noopener">more category theory</a>
 and/or Haskell!)</p>
 <p>I&#39;m not making an indictment of either of those in this post, either. I&#39;m just
 saying it&#39;s not a <em>prerequisite</em> to developing an understanding and intuition
@@ -152,7 +150,7 @@ object that has a <code>value</code> property.</p>
 <h2><code>bind()</code></h2>
 <p><em>This is not javascript&#39;s bind function.</em></p>
 <p>Vanilla javascript doesn&#39;t have any typing to help here. I&#39;m going to use a
-little <a href="https://www.typescriptlang.org/">Typescript</a> instead. You can just think
+little <a href="https://www.typescriptlang.org/" target="_blank" rel="noopener">Typescript</a> instead. You can just think
 at it as javascript with type annotations!</p>
 <p>Here is a function that takes a number and adds one to it and return a number!</p>
 <pre><code class="hljs language-js"><span class="hljs-keyword">const</span> addOne = <span class="hljs-keyword">function</span>(<span class="hljs-params">x: number</span>) : number {
@@ -279,7 +277,7 @@ together. <code>compose(g, f)</code> then, returns a function that takes an inpu
 </code></pre><p>They are! they both return</p>
 <pre><code>{ value: 4 }
 </code></pre><blockquote>
-<p><a href="http://lambda-the-ultimate.org/node/2448">I briefly confused associativity with commutativity.</a></p>
+<p><a href="http://lambda-the-ultimate.org/node/2448" target="_blank" rel="noopener">I briefly confused associativity with commutativity.</a></p>
 </blockquote>
 <h2>but... <em>why</em></h2>
 <p>The usefulness of this construct is probably not readily apparent, but in
@@ -426,7 +424,7 @@ ID::<span class="hljs-title function_ invoke__">unit</span>(<span class="hljs-nu
 There&#39;s no mutation happening to the original object, it&#39;s a completely new
 <code>ID</code>, each and every time. I&#39;m not going to say that&#39;s the most efficient
 pattern in terms of memory use, but languages designed for purely functional
-calculations employ techniques to mitigate and <a href="http://okasaki.blogspot.dk/2008/02/ten-years-of-purely-functional-data.html">abstract this
+calculations employ techniques to mitigate and <a href="http://okasaki.blogspot.dk/2008/02/ten-years-of-purely-functional-data.html" target="_blank" rel="noopener">abstract this
 away</a></p>
 <h2>Back to Sild and something actually useful...</h2>
 <p>How can I keep track of all the functions I&#39;ve run on an object? In a stateful
@@ -461,7 +459,7 @@ puts x.history.join(<span class="hljs-string">&quot;, &quot;</span>) <span class
 wanted to debug <em>everything</em> run on <em>everything</em>.</p>
 <p>But, how could I <em>possibly</em> do this in a pure language, with no mutability or
 global state, and no side effects? It can be done!</p>
-<p>I&#39;m going to implement a <a href="http://adit.io/posts/2013-06-10-three-useful-monads.html#the-writer-monad">writer
+<p>I&#39;m going to implement a <a href="http://adit.io/posts/2013-06-10-three-useful-monads.html#the-writer-monad" target="_blank" rel="noopener">writer
 monad</a>
 that will let me keep a log of all the functions I&#39;ve run, in Sild.</p>
 <p>First, I&#39;ll define some aliases I like to use:</p>
@@ -480,7 +478,7 @@ redefine basic language keywords, which is nice.</p>
         acc)))
 (<span class="hljs-name">def</span> reverse (<span class="hljs-name">λ</span> (<span class="hljs-name">l</span>) (<span class="hljs-name">revinner</span> l &#x27;())))
 </code></pre><p><code>unshift</code> will &quot;push&quot; something on to the <em>end</em> of a list. It&#39;s the opposite of
-<code>cons</code> and <code>push</code>.  <a href="http://www.perlmonks.org/?node_id=613124">Here read this!</a></p>
+<code>cons</code> and <code>push</code>.  <a href="http://www.perlmonks.org/?node_id=613124" target="_blank" rel="noopener">Here read this!</a></p>
 <pre><code class="hljs language-scheme">(<span class="hljs-name">def</span> unshift
   (<span class="hljs-name">λ</span> (<span class="hljs-name">el</span> l)
     (<span class="hljs-name"><span class="hljs-built_in">reverse</span></span> (<span class="hljs-name"><span class="hljs-built_in">cons</span></span> el (<span class="hljs-name"><span class="hljs-built_in">reverse</span></span> l)))))
@@ -595,37 +593,37 @@ where a lot of the complexity is both implemented and hidden away.</p>
 order. I&#39;d recommend reading as many things as you can get your hands on to get
 different perspectives and facets presented in as many ways as possible.</p>
 <ul>
-<li><a href="https://wiki.haskell.org/Typeclassopedia">Typeclassopedia</a></li>
-<li><a href="https://curiosity-driven.org/monads-in-javascript">Monads in JavaScript</a></li>
-<li><a href="http://homepages.inf.ed.ac.uk/wadler/topics/monads.html">Monads, Arrows, and Idioms</a>, a collection of papers by Philip Wadler</li>
-<li><a href="http://blog.sigfpe.com/2006/08/you-could-have-invented-monads-and.html">You Could Have Invented Monads! (And Maybe You Already Have.)</a> by Dan Piponi</li>
-<li><a href="https://byorgey.wordpress.com/2009/01/12/abstraction-intuition-and-the-monad-tutorial-fallacy/">Abstraction, intuition, and the “monad tutorial fallacy”</a> by Brent Yorgey</li>
-<li><a href="https://two-wrongs.com/the-what-are-monads-fallacy">The &quot;What Are Monads?&quot; Fallacy</a></li>
-<li><a href="https://www.youtube.com/watch?v=ZhuHCtR3xq8">Don&#39;t fear the Monad</a> by Brian Beckman</li>
-<li><a href="http://vaibhavsagar.com/blog/2016/10/12/monad-anti-tutorial/">Monad Anti-tutorial</a> by Vaibhav Sagar</li>
-<li><a href="http://goodmath.scientopia.org/2012/08/19/monads-and-programming/">Monads and Programming</a> by Mark Chu-Carroll</li>
-<li><a href="https://miklos-martin.github.io/learn/fp/2016/03/10/monad-laws-for-regular-developers.html">Monad laws for regular developers</a> by Miklos Martin</li>
-<li><a href="http://lambda-the-ultimate.org/node/2448">Question about the Monad associativity laws</a></li>
-<li><a href="https://web.archive.org/web/20050204001716/http://www.nomaware.com/monads/html/index.html">All About Monads</a></li>
-<li><a href="http://www.ccs.neu.edu/home/dherman/browse/shared/notes/monads/monads-for-schemers.txt">A Schemer&#39;s Introduction to Monads</a> by Dave Herman</li>
-<li><a href="http://learnyouahaskell.com/making-our-own-types-and-typeclasses#the-functor-typeclass">The Functor Typeclass</a> from LYAHFGG</li>
-<li><a href="http://learnyouahaskell.com/functors-applicative-functors-and-monoids">Functors, Applicative Functors and Monoids</a> from LYAHFGG</li>
-<li><a href="https://wiki.haskell.org/Monad_laws">Monad Laws</a> from the Haskell wiki</li>
-<li><a href="http://adit.io/posts/2013-04-17-functors,_applicatives,_and_monads_in_pictures.html">Functors, Applicatives, And Monads In Pictures</a> by Aditya Bhargava</li>
-<li><a href="http://adit.io/posts/2013-06-10-three-useful-monads.html">Three Useful Monads</a> by Aditya Bhargava</li>
-<li><a href="https://stackoverflow.com/questions/3433608/explanation-of-monad-laws">Explanation of Monad laws</a> from SO</li>
-<li><a href="https://medium.com/@dtinth/what-is-a-functor-dcf510b098b6">What is a functor?</a> by Thai Pangsakulyanont</li>
-<li><a href="http://learnyouahaskell.com/a-fistful-of-monads">A Fistful of Monads</a> from LYAHFGG</li>
-<li><a href="https://medium.com/@tzehsiang/javascript-functor-applicative-monads-in-pictures-b567c6415221">Javascript Functor, Applicative, Monads in pictures</a> &#39;by&#39; Tze-Hsiang Lin</li>
-<li><a href="http://slides.com/julientournay/a-monad-is-just-a-monoid-in-the-category-of-endofunctors-what-s-the-problem/#/">A monad is just a monoid in the category of endofunctors. what&#39;s the problem?</a> by Julien Tournay</li>
-<li><a href="https://ericlippert.com/2013/02/21/monads-part-one/#more-461">Monads, part one</a> by Eric Lippert (this whole series is excellent)</li>
-<li><a href="http://etymon.blogspot.dk/2006/09/monad-laws.html">The Monad Laws</a> by Andrae Muys</li>
-<li><a href="http://blog.ssanj.net/posts/2017-06-07-composing-monadic-functions-with-kleisli-arrows.html">Composing Monadic Functions with Kleisli Arrows</a></li>
-<li><a href="https://jrsinclair.com/articles/2016/marvellously-mysterious-javascript-maybe-monad/">The Marvellously Mysterious Javascript Maybe Monad</a> by James Sinclair</li>
-<li><a href="http://blog.klipse.tech/javascript/2016/08/31/monads-javascript.html">Functional programming: Monads made clear - in javascript</a> by Yehonathan Sharvit</li>
-<li><a href="https://blog.jcoglan.com/2011/03/05/translation-from-haskell-to-javascript-of-selected-portions-of-the-best-introduction-to-monads-ive-ever-read/">Translation from Haskell to JavaScript of selected portions of the best introduction to monads I’ve ever read</a> by James Coglan</li>
-<li><a href="http://www.lispcast.com/monads-and-objects">Monads and Objects</a> on LispCast</li>
-<li><a href="https://karma-engineering.com/lab/wiki/Monads2">A grumpy rant that makes some good points</a></li>
+<li><a href="https://wiki.haskell.org/Typeclassopedia" target="_blank" rel="noopener">Typeclassopedia</a></li>
+<li><a href="https://curiosity-driven.org/monads-in-javascript" target="_blank" rel="noopener">Monads in JavaScript</a></li>
+<li><a href="http://homepages.inf.ed.ac.uk/wadler/topics/monads.html" target="_blank" rel="noopener">Monads, Arrows, and Idioms</a>, a collection of papers by Philip Wadler</li>
+<li><a href="http://blog.sigfpe.com/2006/08/you-could-have-invented-monads-and.html" target="_blank" rel="noopener">You Could Have Invented Monads! (And Maybe You Already Have.)</a> by Dan Piponi</li>
+<li><a href="https://byorgey.wordpress.com/2009/01/12/abstraction-intuition-and-the-monad-tutorial-fallacy/" target="_blank" rel="noopener">Abstraction, intuition, and the “monad tutorial fallacy”</a> by Brent Yorgey</li>
+<li><a href="https://two-wrongs.com/the-what-are-monads-fallacy" target="_blank" rel="noopener">The &quot;What Are Monads?&quot; Fallacy</a></li>
+<li><a href="https://www.youtube.com/watch?v=ZhuHCtR3xq8" target="_blank" rel="noopener">Don&#39;t fear the Monad</a> by Brian Beckman</li>
+<li><a href="http://vaibhavsagar.com/blog/2016/10/12/monad-anti-tutorial/" target="_blank" rel="noopener">Monad Anti-tutorial</a> by Vaibhav Sagar</li>
+<li><a href="http://goodmath.scientopia.org/2012/08/19/monads-and-programming/" target="_blank" rel="noopener">Monads and Programming</a> by Mark Chu-Carroll</li>
+<li><a href="https://miklos-martin.github.io/learn/fp/2016/03/10/monad-laws-for-regular-developers.html" target="_blank" rel="noopener">Monad laws for regular developers</a> by Miklos Martin</li>
+<li><a href="http://lambda-the-ultimate.org/node/2448" target="_blank" rel="noopener">Question about the Monad associativity laws</a></li>
+<li><a href="https://web.archive.org/web/20050204001716/http://www.nomaware.com/monads/html/index.html" target="_blank" rel="noopener">All About Monads</a></li>
+<li><a href="http://www.ccs.neu.edu/home/dherman/browse/shared/notes/monads/monads-for-schemers.txt" target="_blank" rel="noopener">A Schemer&#39;s Introduction to Monads</a> by Dave Herman</li>
+<li><a href="http://learnyouahaskell.com/making-our-own-types-and-typeclasses#the-functor-typeclass" target="_blank" rel="noopener">The Functor Typeclass</a> from LYAHFGG</li>
+<li><a href="http://learnyouahaskell.com/functors-applicative-functors-and-monoids" target="_blank" rel="noopener">Functors, Applicative Functors and Monoids</a> from LYAHFGG</li>
+<li><a href="https://wiki.haskell.org/Monad_laws" target="_blank" rel="noopener">Monad Laws</a> from the Haskell wiki</li>
+<li><a href="http://adit.io/posts/2013-04-17-functors,_applicatives,_and_monads_in_pictures.html" target="_blank" rel="noopener">Functors, Applicatives, And Monads In Pictures</a> by Aditya Bhargava</li>
+<li><a href="http://adit.io/posts/2013-06-10-three-useful-monads.html" target="_blank" rel="noopener">Three Useful Monads</a> by Aditya Bhargava</li>
+<li><a href="https://stackoverflow.com/questions/3433608/explanation-of-monad-laws" target="_blank" rel="noopener">Explanation of Monad laws</a> from SO</li>
+<li><a href="https://medium.com/@dtinth/what-is-a-functor-dcf510b098b6" target="_blank" rel="noopener">What is a functor?</a> by Thai Pangsakulyanont</li>
+<li><a href="http://learnyouahaskell.com/a-fistful-of-monads" target="_blank" rel="noopener">A Fistful of Monads</a> from LYAHFGG</li>
+<li><a href="https://medium.com/@tzehsiang/javascript-functor-applicative-monads-in-pictures-b567c6415221" target="_blank" rel="noopener">Javascript Functor, Applicative, Monads in pictures</a> &#39;by&#39; Tze-Hsiang Lin</li>
+<li><a href="http://slides.com/julientournay/a-monad-is-just-a-monoid-in-the-category-of-endofunctors-what-s-the-problem/#/" target="_blank" rel="noopener">A monad is just a monoid in the category of endofunctors. what&#39;s the problem?</a> by Julien Tournay</li>
+<li><a href="https://ericlippert.com/2013/02/21/monads-part-one/#more-461" target="_blank" rel="noopener">Monads, part one</a> by Eric Lippert (this whole series is excellent)</li>
+<li><a href="http://etymon.blogspot.dk/2006/09/monad-laws.html" target="_blank" rel="noopener">The Monad Laws</a> by Andrae Muys</li>
+<li><a href="http://blog.ssanj.net/posts/2017-06-07-composing-monadic-functions-with-kleisli-arrows.html" target="_blank" rel="noopener">Composing Monadic Functions with Kleisli Arrows</a></li>
+<li><a href="https://jrsinclair.com/articles/2016/marvellously-mysterious-javascript-maybe-monad/" target="_blank" rel="noopener">The Marvellously Mysterious Javascript Maybe Monad</a> by James Sinclair</li>
+<li><a href="http://blog.klipse.tech/javascript/2016/08/31/monads-javascript.html" target="_blank" rel="noopener">Functional programming: Monads made clear - in javascript</a> by Yehonathan Sharvit</li>
+<li><a href="https://blog.jcoglan.com/2011/03/05/translation-from-haskell-to-javascript-of-selected-portions-of-the-best-introduction-to-monads-ive-ever-read/" target="_blank" rel="noopener">Translation from Haskell to JavaScript of selected portions of the best introduction to monads I’ve ever read</a> by James Coglan</li>
+<li><a href="http://www.lispcast.com/monads-and-objects" target="_blank" rel="noopener">Monads and Objects</a> on LispCast</li>
+<li><a href="https://karma-engineering.com/lab/wiki/Monads2" target="_blank" rel="noopener">A grumpy rant that makes some good points</a></li>
 </ul>
 </div>
       </article>

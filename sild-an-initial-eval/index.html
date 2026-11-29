@@ -22,10 +22,8 @@
   <body>
     <div id="content">
       <header class="site-header">
-        <h5>jfo</h5> &mdash;
-        <a href="https://blog.jfo.click">archive</a> &mdash;
-        <a href="https://blog.jfo.click/feed.xml">feed</a> &mdash;
-        <a href="mailto:jfo@jfo.click">contact</a>
+        <h5><a href="https://blog.jfo.click">jfo</a></h5> &mdash;
+        <a href="https://blog.jfo.click/about">about</a>
       </header>
 
       <article>
@@ -67,7 +65,7 @@ of cells differently.</p>
 now, I get back exactly what I put in. The only interesting thing is that I&#39;m
 necessarily evaluating all the elements that are linked to the cell I&#39;m passing
 in. To see that this is actually working, I&#39;ll change all the <code>LABEL</code>s to
-&quot;<a href="https://youtu.be/yL_-1d9OSdk?t=37://youtu.be/yL_-1d9OSdk?t=37s">chicken</a>&quot;.</p>
+&quot;<a href="https://youtu.be/yL_-1d9OSdk?t=37://youtu.be/yL_-1d9OSdk?t=37s" target="_blank" rel="noopener">chicken</a>&quot;.</p>
 <pre><code class="hljs language-c">C *<span class="hljs-title function_">eval</span><span class="hljs-params">(C* c)</span> {
     <span class="hljs-keyword">switch</span> (c-&gt;type) {
         <span class="hljs-keyword">case</span> LABEL:

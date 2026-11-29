@@ -22,10 +22,8 @@
   <body>
     <div id="content">
       <header class="site-header">
-        <h5>jfo</h5> &mdash;
-        <a href="https://blog.jfo.click">archive</a> &mdash;
-        <a href="https://blog.jfo.click/feed.xml">feed</a> &mdash;
-        <a href="mailto:jfo@jfo.click">contact</a>
+        <h5><a href="https://blog.jfo.click">jfo</a></h5> &mdash;
+        <a href="https://blog.jfo.click/about">about</a>
       </header>
 
       <article>
@@ -33,10 +31,10 @@
         <h1 class="post-title">Adventure of Advent of Code</h1>
         <sub>Dec 04, 2016</sub>
         <p></p>
-        <div><p>So there is this thing that <a href="http://was.tl/">Eric Wastl</a> puts together
-once a year called the &quot;<a href="http://adventofcode.com/">Advent of Code</a>.&quot; Every day
+        <div><p>So there is this thing that <a href="http://was.tl/" target="_blank" rel="noopener">Eric Wastl</a> puts together
+once a year called the &quot;<a href="http://adventofcode.com/" target="_blank" rel="noopener">Advent of Code</a>.&quot; Every day
 at 12 am EST a new puzzle is unlocked. It&#39;s fun, you should totally try it!
-This is its second year. You can read more about it <a href="http://adventofcode.com/2016/about">here</a>.</p>
+This is its second year. You can read more about it <a href="http://adventofcode.com/2016/about" target="_blank" rel="noopener">here</a>.</p>
 <p>The puzzles are all different from each other day to day- and in fact the
 puzzle <em>inputs</em> are different from user to user. You could copy someone&#39;s
 solution, but you&#39;d still have to run it on your own input data.</p>
@@ -48,7 +46,7 @@ year, I&#39;m doing it a little differently, here&#39;s how.</p>
 <li>new problem solving techniques and algorithms</li>
 <li>practice ingesting different input data into usable structures and models in different ways</li>
 <li>trying out new programming languages and paradigms</li>
-<li>seeing how <em>other people solve the same problems</em> in <a href="https://www.reddit.com/r/adventofcode/comments/5g80ck/2016_day_3_solutions/daq7nqd/">creative and clever ways</a>!</li>
+<li>seeing how <em>other people solve the same problems</em> in <a href="https://www.reddit.com/r/adventofcode/comments/5g80ck/2016_day_3_solutions/daq7nqd/" target="_blank" rel="noopener">creative and clever ways</a>!</li>
 <li>competing with the world or your friends or also yourself for solving the problems &quot;best&quot; or &quot;fastest&quot;</li>
 </ul>
 <p>Last year, I sort of felt like if I couldn&#39;t compete and keep up to get on the
@@ -94,7 +92,7 @@ too much interest in polishing it up once I&#39;ve finished it.</p>
 <p>Because I have told myself that the first iteration doesn&#39;t have to look nice,
 or be efficient, or really anything at all, I&#39;ve been able to just jump right
 in with writing dumpster fire procedural code that still spits out the answer I
-want! Look at this hot garbage from <a href="http://adventofcode.com/2016/day/2">day 2 part 2</a>:</p>
+want! Look at this hot garbage from <a href="http://adventofcode.com/2016/day/2" target="_blank" rel="noopener">day 2 part 2</a>:</p>
 <pre><code class="hljs language-ruby"><span class="hljs-variable">@input</span> = <span class="hljs-title class_">File</span>.open(<span class="hljs-string">&#x27;./inputs/2.txt&#x27;</span>, <span class="hljs-string">&quot;r&quot;</span>).readlines.each {|<span class="hljs-params">l</span>| l.chomp!}.collect! {|<span class="hljs-params">e</span>| e.split(<span class="hljs-string">&#x27;&#x27;</span>)}
 <span class="hljs-variable">@keypadtwo</span> = [[<span class="hljs-number">2</span>,<span class="hljs-number">3</span>,<span class="hljs-number">4</span>], [<span class="hljs-number">6</span>,<span class="hljs-number">7</span>,<span class="hljs-number">8</span>], [<span class="hljs-string">&quot;A&quot;</span>,<span class="hljs-string">&quot;B&quot;</span>,<span class="hljs-string">&quot;C&quot;</span>]]
 <span class="hljs-keyword">def</span> <span class="hljs-title function_">two</span>
@@ -186,7 +184,7 @@ kind of code I would have written a few years ago- it fulfills the task,
 but boy howdy is it ugly, and has a ton of nooks and crannies in it where a
 simple typo could make everything bad in really funny ways.</p>
 <p>But! <em>Why</em> it looks like that is what I&#39;m interested in. It&#39;s like a rough
-sketch- it&#39;s me thinking about the problem as &quot;<a href="https://www.infoq.com/presentations/Simple-Made-Easy">easily</a>&quot; as I can.
+sketch- it&#39;s me thinking about the problem as &quot;<a href="https://www.infoq.com/presentations/Simple-Made-Easy" target="_blank" rel="noopener">easily</a>&quot; as I can.
 That code might look (and be) &quot;bad&quot; code, but it&#39;s as clear a procedural
 representation of the problem as I could come up with in only a couple of
 minutes. Once I&#39;ve solved the problem I can be confident that I really do understand
@@ -271,7 +269,7 @@ p (<span class="hljs-number">0</span>..<span class="hljs-number">2</span>).map{|
 .count
 </code></pre><p>It&#39;s functional af! The whole thing is just one chain of methods that spits out
 the answer! It reminds me of the
-<a href="https://github.com/twitter/scalding">scalding</a> code I&#39;ve written at work to
+<a href="https://github.com/twitter/scalding" target="_blank" rel="noopener">scalding</a> code I&#39;ve written at work to
 produce big data jobs. It also looks like (shocker) the Rust code I wrote the
 day before. This is a very clear cross pollination of the different things I&#39;m
 looking at right now, and that&#39;s really exciting!</p>
@@ -281,7 +279,7 @@ AoC provides a <em>ton</em> of opportunities for learning new things, and that i
 you&#39;re interested in that, and puzzles, and or programming, then you should
 totally give it a try! And you shouldn&#39;t feel bad about what you use or how you
 use it, and just have fun solving the puzzles you can solve! And THEN, search
-the <a href="https://www.reddit.com/r/adventofcode/">subreddit</a> or talk to other people
+the <a href="https://www.reddit.com/r/adventofcode/" target="_blank" rel="noopener">subreddit</a> or talk to other people
 doing the challenges and see what they did! It&#39;s really amazing how many
 different ways people find to solve these problems!</p>
 </div>

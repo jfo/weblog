@@ -22,10 +22,8 @@
   <body>
     <div id="content">
       <header class="site-header">
-        <h5>jfo</h5> &mdash;
-        <a href="https://blog.jfo.click">archive</a> &mdash;
-        <a href="https://blog.jfo.click/feed.xml">feed</a> &mdash;
-        <a href="mailto:jfo@jfo.click">contact</a>
+        <h5><a href="https://blog.jfo.click">jfo</a></h5> &mdash;
+        <a href="https://blog.jfo.click/about">about</a>
       </header>
 
       <article>
@@ -35,34 +33,34 @@
         <p></p>
         <div><blockquote>
 <p>1/13/19 Update: This post was written using Zig 0.2.0, and some of the code is
-out of date. The <a href="https://github.com/jfo/zigf">repository</a> has been updated to
-work with 0.3.0, inculding (for the moment) trunk. Refer to that to see a <a href="https://github.com/jfo/zigf/commit/7b1c563a9bd20e084243bfa0c7435e3cb468ccf2">simplified use of stdout</a>.</p>
+out of date. The <a href="https://github.com/jfo/zigf" target="_blank" rel="noopener">repository</a> has been updated to
+work with 0.3.0, inculding (for the moment) trunk. Refer to that to see a <a href="https://github.com/jfo/zigf/commit/7b1c563a9bd20e084243bfa0c7435e3cb468ccf2" target="_blank" rel="noopener">simplified use of stdout</a>.</p>
 </blockquote>
 <p>Hello and good morning or whatever! Let&#39;s write a brainfuck interpreter. &quot;Why
 are you doing this?&quot; you might say, but you won&#39;t find that answer here.</p>
-<p>I&#39;m going to make it in <a href="http://ziglang.org/">Zig</a>.</p>
+<p>I&#39;m going to make it in <a href="http://ziglang.org/" target="_blank" rel="noopener">Zig</a>.</p>
 <h2>Zig is....</h2>
 <p>...a new programming language. It is still very much in beta, and moving quickly. If you&#39;ve seen any Zig
 previously, the code in this post might look quite different. It is different!
-Zig 0.2.0 has just been released, coinciding with the release of <a href="http://releases.llvm.org/6.0.0/docs/ReleaseNotes.html">LLVM
+Zig 0.2.0 has just been released, coinciding with the release of <a href="http://releases.llvm.org/6.0.0/docs/ReleaseNotes.html" target="_blank" rel="noopener">LLVM
 6</a> a few weeks ago,
 and includes a lot of changes to the syntax and general improvements to the
 language. Most notably, many of the sigils have been replaced by keywords. See
-<a href="https://ziglang.org/download/0.2.0/release-notes.html">here</a> for a more in depth explanations of all the changes!</p>
-<p>Zig is <a href="http://andrewkelley.me/post/zig-already-more-knowable-than-c.html">designed to be
+<a href="https://ziglang.org/download/0.2.0/release-notes.html" target="_blank" rel="noopener">here</a> for a more in depth explanations of all the changes!</p>
+<p>Zig is <a href="http://andrewkelley.me/post/zig-already-more-knowable-than-c.html" target="_blank" rel="noopener">designed to be
 readable</a>,
 and as such it&#39;s relatively intuitive if you are familiar with similarly
 compiled, (~)typed languages like C, C++, and in some cases Rust.</p>
 <p>This code was all compiled and tested with Zig 0.2.0, which is available
-right now, <a href="https://ziglang.org/download/">via different channels</a>, including
+right now, <a href="https://ziglang.org/download/" target="_blank" rel="noopener">via different channels</a>, including
 homebrew if you&#39;re on a OSX with <code>brew install zig</code>.</p>
 <h2>Ok go</h2>
 <p>For info about how brainfuck works, <a href="/how-brainfuck-works/">look
 here</a>. There&#39;s almost nothing to
-it, but it <em>is</em> <a href="https://en.wikipedia.org/wiki/Turing_completeness">turing
+it, but it <em>is</em> <a href="https://en.wikipedia.org/wiki/Turing_completeness" target="_blank" rel="noopener">turing
 complete</a>, which means you
 can use it to <a href="/fizzbuzz-in-brainfuck-part-one/">write anything</a>.</p>
-<p>I&#39;ve <a href="https://github.com/jfo/zigf">committed this code here</a> if you want to see
+<p>I&#39;ve <a href="https://github.com/jfo/zigf" target="_blank" rel="noopener">committed this code here</a> if you want to see
 the finished product or dig into earlier commits.</p>
 <p>Zig is a compiled language. When you compile a program, the resulting binary
 (if you are building an executable binary, as opposed to a library) needs a
@@ -134,7 +132,7 @@ literals, they look like this:</p>
 that! At the top of <code>main.zig</code>, I can import some functionality from the
 standard library like so:</p>
 <pre><code class="hljs language-zig"><span class="hljs-keyword">const</span> warn = <span class="hljs-meta">@import</span>(<span class="hljs-string">&quot;std&quot;</span>).debug.warn;
-</code></pre><p><code>@import</code>, and in fact anything that begins with an <code>@</code> sign, is a <a href="https://ziglang.org/documentation/master/#Builtin-Functions"><em>compiler
+</code></pre><p><code>@import</code>, and in fact anything that begins with an <code>@</code> sign, is a <a href="https://ziglang.org/documentation/master/#Builtin-Functions" target="_blank" rel="noopener"><em>compiler
 builtin
 function</em></a>. These
 functions are always available globally. Imports here actually feel quite a lot
@@ -157,7 +155,7 @@ import the <code>std</code> namespace directly and then you may call <code>std.d
   }
 }
 </code></pre><p>During debugging and initial development and testing, I just want to print
-something to the screen. Zig is <a href="http://ziglang.org/documentation/master/#Hello-World">fastidious about error
+something to the screen. Zig is <a href="http://ziglang.org/documentation/master/#Hello-World" target="_blank" rel="noopener">fastidious about error
 handling</a> and stdout is
 error prone. I don&#39;t want to mess around with that right now, so I can print
 straight to stderr with <code>warn</code>, above imported from the standard library.</p>
@@ -185,7 +183,7 @@ the <code>for</code> to <code>switch</code> on the character.</p>
 </code></pre><p>Of course, I can&#39;t assign a new value to a variable that&#39;s been declared
 <code>const</code>ant! <code>mem</code> needs to be <code>var</code>...</p>
 <pre><code class="hljs language-zig"><span class="hljs-keyword">var</span> mem = []<span class="hljs-type">u8</span>{<span class="hljs-number">0</span>} ** <span class="hljs-number">30000</span>;
-</code></pre><p>as for the other error, my <a href="http://ziglang.org/documentation/master/#switch"><code>switch</code>
+</code></pre><p>as for the other error, my <a href="http://ziglang.org/documentation/master/#switch" target="_blank" rel="noopener"><code>switch</code>
 statement</a> needs to know what
 to do for everything that&#39;s not a <code>+</code>, even if it&#39;s nothing. In my case, that&#39;s
 exactly what I want. I&#39;ll fulfill that case with an empty block:</p>
@@ -212,7 +210,7 @@ exactly what I want. I&#39;ll fulfill that case with an empty block:</p>
   warn(<span class="hljs-string">&quot;{}&quot;</span>, mem[<span class="hljs-number">0</span>]);
 }
 </code></pre><p>I get <code>5</code> printed to
-<a href="https://en.wikipedia.org/wiki/Standard_streams#Standard_error_(stderr)">stderr</a>,
+<a href="https://en.wikipedia.org/wiki/Standard_streams#Standard_error_(stderr)" target="_blank" rel="noopener">stderr</a>,
 like I would expect.</p>
 <h2>From here...</h2>
 <p>It becomes straightforward to support <code>-</code>.</p>
@@ -228,7 +226,7 @@ into the memory I&#39;ve allocated for brainfuck&#39;s &quot;user space&quot;.</
 index the entire 30,000 byte address space.</p>
 <blockquote>
 <p>Actually, all I <em>really</em> need is an unsigned <em>15 bit</em> number, which would be
-enough for 32,767. Zig allows for fairly <a href="http://ziglang.org/documentation/master/#Primitive-Types">arbitrarily wide
+enough for 32,767. Zig allows for fairly <a href="http://ziglang.org/documentation/master/#Primitive-Types" target="_blank" rel="noopener">arbitrarily wide
 types</a>, but not a
 u15 just yet.</p>
 </blockquote>
@@ -240,7 +238,7 @@ u15 just yet.</p>
 <pre><code class="hljs language-zig"><span class="hljs-keyword">const</span> <span class="hljs-type">u15</span> = <span class="hljs-meta">@IntType</span>(<span class="hljs-literal">false</span>, <span class="hljs-number">15</span>):
 </code></pre><blockquote>
 <blockquote>
-<p>it&#39;s <a href="https://github.com/zig-lang/zig/issues/745">proposed to allow any [iu]\d+  type to be an integer
+<p>it&#39;s <a href="https://github.com/zig-lang/zig/issues/745" target="_blank" rel="noopener">proposed to allow any [iu]\d+  type to be an integer
 type</a>
 (I guess it wasn&#39;t, so I just made the above sentence be true)&quot;</p>
 </blockquote>
@@ -296,7 +294,7 @@ Test <span class="hljs-number">2</span>/<span class="hljs-number">2</span> <span
 
 Tests failed. Use the following command to reproduce the failure:
 ./zig-cache/<span class="hljs-keyword">test</span>
-</code></pre><p><a href="https://github.com/zig-lang/zig/pull/780">Stack traces on Mac are currently a WIP.</a></p>
+</code></pre><p><a href="https://github.com/zig-lang/zig/pull/780" target="_blank" rel="noopener">Stack traces on Mac are currently a WIP.</a></p>
 <p>In order to test this effectively, I need to break it up. Let&#39;s start with
 this;</p>
 <pre><code class="hljs language-zig"><span class="hljs-function"><span class="hljs-keyword">fn</span> <span class="hljs-title">bf</span></span>(src: []<span class="hljs-keyword">const</span> <span class="hljs-type">u8</span>, mem: [<span class="hljs-number">30000</span>]<span class="hljs-type">u8</span>) <span class="hljs-built_in">void</span> {
@@ -321,7 +319,7 @@ this;</p>
 <p>and yet...</p>
 <pre><code class="hljs language-zig">/main.zig:<span class="hljs-number">1</span>:<span class="hljs-number">29</span>: <span class="hljs-keyword">error</span>: <span class="hljs-built_in">type</span> &#x27;[<span class="hljs-number">30000</span>]<span class="hljs-type">u8</span>&#x27; is not copyable; cannot pass by value
 </code></pre><blockquote>
-<p>this is addressed by <a href="https://github.com/zig-lang/zig/issues/733">https://github.com/zig-lang/zig/issues/733</a></p>
+<p>this is addressed by <a href="https://github.com/zig-lang/zig/issues/733" target="_blank" rel="noopener">https://github.com/zig-lang/zig/issues/733</a></p>
 </blockquote>
 <p>Zig is very strict about this. Complex types, basically anything that can
 possibly be variable in size, can&#39;t be passed by value. This makes stack
@@ -331,7 +329,7 @@ free to implement them in user space using a custom allocation strategy, but
 the language itself is designed to discourage this under normal circumstances.</p>
 <p>The natural way to get around this would be to pass a pointer instead (passing
 by reference). Zig prefers a different strategy, though,
-<a href="http://ziglang.org/documentation/master/#Slices">slices</a>. A slice is sort of
+<a href="http://ziglang.org/documentation/master/#Slices" target="_blank" rel="noopener">slices</a>. A slice is sort of
 just a souped up pointer with bounds checking and a <code>len</code> property attached to
 it. The syntax looks like this in the function signiture:</p>
 <pre><code class="hljs language-zig"><span class="hljs-function"><span class="hljs-keyword">fn</span> <span class="hljs-title">bf</span></span>(src: []<span class="hljs-keyword">const</span> <span class="hljs-type">u8</span>, mem: []<span class="hljs-type">u8</span>) <span class="hljs-built_in">void</span> { ... }
@@ -364,12 +362,12 @@ happened. It did!</p>
 </code></pre><p><code>mem</code> is an array of <em>unsigned bytes</em>, so subtracting 1 from 0 overflows the
 type. Once again, Zig is forcing me to consider this possibility explicitly.
 In this case, it so happens that I don&#39;t care about this overflow- in fact I
-want it to default to dealing with it via <a href="https://en.wikipedia.org/wiki/Modular_arithmetic">modular
+want it to default to dealing with it via <a href="https://en.wikipedia.org/wiki/Modular_arithmetic" target="_blank" rel="noopener">modular
 arithmetic</a> as per the
-<a href="https://en.wikipedia.org/wiki/Brainfuck">brainfuck spec</a>, such as it is. This
+<a href="https://en.wikipedia.org/wiki/Brainfuck" target="_blank" rel="noopener">brainfuck spec</a>, such as it is. This
 means that decrementing a cell at <code>0</code> will give me <code>255</code>, and incrementing a
 value of <code>255</code> will give me <code>0</code>.</p>
-<p>Zig has a set of auxiliary arithmetic operators that offer <a href="http://ziglang.org/documentation/master/#Wrapping-Operations">&quot;guaranteed wrap
+<p>Zig has a set of auxiliary arithmetic operators that offer <a href="http://ziglang.org/documentation/master/#Wrapping-Operations" target="_blank" rel="noopener">&quot;guaranteed wrap
 around
 semantics&quot;</a></p>
 <pre><code class="hljs language-zig">&#x27;+&#x27; =&gt; mem[memptr] +%= <span class="hljs-number">1</span>,
@@ -653,7 +651,7 @@ function with try and annotating the correct return values all the way up. It
 has to be dealt with eventually, <em>even if it&#39;s being ignored</em>!</p>
 <blockquote>
 <p>This new <code>try</code>/<code>catch</code> syntax also gets rid of a lot of <code>%%</code> and <code>%</code> sigils, which people
-<a href="https://github.com/zig-lang/zig/issues/632#issue-277801769">really didn&#39;t like much</a>.</p>
+<a href="https://github.com/zig-lang/zig/issues/632#issue-277801769" target="_blank" rel="noopener">really didn&#39;t like much</a>.</p>
 </blockquote>
 <p>I&#39;ve now implemented 7 of the 8 symbols in brainfuck, all the ones I need
 to run &quot;meaningful&quot; programs.</p>
@@ -671,7 +669,7 @@ to run &quot;meaningful&quot; programs.</p>
 </code></pre><blockquote>
 <p>I have this memory that always comes back to me when I think about the
 fibonacci sequence... I learned it from PBS in the 80&#39;s, and I&#39;ve always
-remembered that. I thought it was lost to time but <a href="https://youtu.be/bv8O456bNa8?t=3m46s">Youtube is amazing.</a></p>
+remembered that. I thought it was lost to time but <a href="https://youtu.be/bv8O456bNa8?t=3m46s" target="_blank" rel="noopener">Youtube is amazing.</a></p>
 </blockquote>
 <h2>How can I improve this?</h2>
 <p>I&#39;ve already alluded to a few <code>TODO</code>s. I shouldn&#39;t be using stderr for output,
@@ -790,7 +788,7 @@ want to.</p>
 }
 </code></pre><p>This is still not <em>proper</em> error handling, stricly speaking, but I just wanted
 to demonstrate how clever Zig is about reporting possible error cases to the
-callsite! And when you encounter an error, you&#39;ll get an <a href="https://ziglang.org/download/0.2.0/release-notes.html#errorreturntraces"><em>error return
+callsite! And when you encounter an error, you&#39;ll get an <a href="https://ziglang.org/download/0.2.0/release-notes.html#errorreturntraces" target="_blank" rel="noopener"><em>error return
 trace</em></a>
 instead of just a stack trace! Cool stuff!</p>
 <h2>Todo</h2>
@@ -819,9 +817,9 @@ also worth noting that Zig has wildly diverging compile modes that optimize for
 different things... all of the compilations I&#39;ve done here have been in debug
 mode, which optimizes for safety checks and fast compile times to make
 iterating easy! There are also currently <code>--release-fast</code> mode, and
-<code>--release-safe</code> mode, and there could potentially be <a href="https://github.com/zig-lang/zig/issues/531">more in the
+<code>--release-safe</code> mode, and there could potentially be <a href="https://github.com/zig-lang/zig/issues/531" target="_blank" rel="noopener">more in the
 future</a> For more about these
-differences and the original rationale behind them, <a href="http://andrewkelley.me/post/intro-to-zig.html#debug-release">see
+differences and the original rationale behind them, <a href="http://andrewkelley.me/post/intro-to-zig.html#debug-release" target="_blank" rel="noopener">see
 here</a>.</p>
 <p>I have been continuously impressed with the velocity and direction of Zig&#39;s
 development! It&#39;s very much in flux, and will be so until 1.0.0, so if you opt

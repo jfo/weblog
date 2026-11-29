@@ -22,10 +22,8 @@
   <body>
     <div id="content">
       <header class="site-header">
-        <h5>jfo</h5> &mdash;
-        <a href="https://blog.jfo.click">archive</a> &mdash;
-        <a href="https://blog.jfo.click/feed.xml">feed</a> &mdash;
-        <a href="mailto:jfo@jfo.click">contact</a>
+        <h5><a href="https://blog.jfo.click">jfo</a></h5> &mdash;
+        <a href="https://blog.jfo.click/about">about</a>
       </header>
 
       <article>
@@ -115,7 +113,7 @@ Environment (whatever it turns out to be!) in all of these calls to <code>eval</
 all the builtin functions, I have to add an <code>Env</code> parameter to <em>every single
 function signature</em> and pass it through to every single call to eval.  I&#39;m not
 going to show that, but you can see it
-<a href="https://github.com/urthbound/sildpost/commit/38483fea3045683f5ddd0525f24bdb4d444cdca9">here</a></p>
+<a href="https://github.com/urthbound/sildpost/commit/38483fea3045683f5ddd0525f24bdb4d444cdca9" target="_blank" rel="noopener">here</a></p>
 <p>One operative part is creating a NULL <code>Env</code> in <code>evalfile</code> and passing it
 through into <code>eval</code>:</p>
 <pre><code class="hljs language-c">    Env * env = <span class="hljs-literal">NULL</span>;

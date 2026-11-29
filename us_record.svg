@@ -1,0 +1,677 @@
+<svg width="650" height="493" viewBox="6 8 488 370" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1">
+<title>TEMP_0kncgsd0aucmpk1ffrxjc1j08ajn</title>
+<desc>Rendered by Tableau</desc>
+<defs>
+<clipPath id="clipPath1">
+<path vector-effect="none" fill-rule="evenodd" d="M82,80 L247,80 L247,105 L82,105 L82,80"/>
+</clipPath>
+<clipPath id="clipPath2">
+<path vector-effect="none" fill-rule="evenodd" d="M82,80 L247,80 L247,105 L82,105 L82,80"/>
+</clipPath>
+<clipPath id="clipPath3">
+<path vector-effect="none" fill-rule="evenodd" d="M82,80 L246,80 L246,104 L82,104 L82,80"/>
+</clipPath>
+<clipPath id="clipPath4">
+<path vector-effect="none" fill-rule="evenodd" d="M82,80 L247,80 L247,105 L82,105 L82,80"/>
+</clipPath>
+<clipPath id="clipPath5">
+<path vector-effect="none" fill-rule="evenodd" d="M82,80 L247,80 L247,105 L82,105 L82,80"/>
+</clipPath>
+<clipPath id="clipPath6">
+<path vector-effect="none" fill-rule="evenodd" d="M82,80 L247,80 L247,105 L82,105 L82,80"/>
+</clipPath>
+<clipPath id="clipPath7">
+<path vector-effect="none" fill-rule="evenodd" d="M82,80 L247,80 L247,105 L82,105 L82,80"/>
+</clipPath>
+<clipPath id="clipPath8">
+<path vector-effect="none" fill-rule="evenodd" d="M82,80 L247,80 L247,105 L82,105 L82,80"/>
+</clipPath>
+<clipPath id="clipPath9">
+<path vector-effect="none" fill-rule="evenodd" d="M82,80 L246,80 L246,104 L82,104 L82,80"/>
+</clipPath>
+<clipPath id="clipPath10">
+<path vector-effect="none" fill-rule="evenodd" d="M82,80 L247,80 L247,105 L82,105 L82,80"/>
+</clipPath>
+<clipPath id="clipPath11">
+<path vector-effect="none" fill-rule="evenodd" d="M82,80 L246,80 L246,104 L82,104 L82,80"/>
+</clipPath>
+<clipPath id="clipPath12">
+<path vector-effect="none" fill-rule="evenodd" d="M82,80 L247,80 L247,105 L82,105 L82,80"/>
+</clipPath>
+<clipPath id="clipPath13">
+<path vector-effect="none" fill-rule="evenodd" d="M82,80 L247,80 L247,105 L82,105 L82,80"/>
+</clipPath>
+<clipPath id="clipPath14">
+<path vector-effect="none" fill-rule="evenodd" d="M82,80 L246,80 L246,104 L82,104 L82,80"/>
+</clipPath>
+<clipPath id="clipPath15">
+<path vector-effect="none" fill-rule="evenodd" d="M82,80 L247,80 L247,105 L82,105 L82,80"/>
+</clipPath>
+<clipPath id="clipPath16">
+<path vector-effect="none" fill-rule="evenodd" d="M82,80 L246,80 L246,104 L82,104 L82,80"/>
+</clipPath>
+<clipPath id="clipPath17">
+<path vector-effect="none" fill-rule="evenodd" d="M82,80 L247,80 L247,105 L82,105 L82,80"/>
+</clipPath>
+<clipPath id="clipPath18">
+<path vector-effect="none" fill-rule="evenodd" d="M82,80 L247,80 L247,105 L82,105 L82,80"/>
+</clipPath>
+<clipPath id="clipPath19">
+<path vector-effect="none" fill-rule="evenodd" d="M82,80 L246,80 L246,104 L82,104 L82,80"/>
+</clipPath>
+<clipPath id="clipPath20">
+<path vector-effect="none" fill-rule="evenodd" d="M82,80 L247,80 L247,105 L82,105 L82,80"/>
+</clipPath>
+<clipPath id="clipPath21">
+<path vector-effect="none" fill-rule="evenodd" d="M82,80 L246,80 L246,104 L82,104 L82,80"/>
+</clipPath>
+<clipPath id="clipPath22">
+<path vector-effect="none" fill-rule="evenodd" d="M82,80 L247,80 L247,105 L82,105 L82,80"/>
+</clipPath>
+<clipPath id="clipPath23">
+<path vector-effect="none" fill-rule="evenodd" d="M82,80 L247,80 L247,105 L82,105 L82,80"/>
+</clipPath>
+<clipPath id="clipPath24">
+<path vector-effect="none" fill-rule="evenodd" d="M82,80 L246,80 L246,104 L82,104 L82,80"/>
+</clipPath>
+<clipPath id="clipPath25">
+<path vector-effect="none" fill-rule="evenodd" d="M82,80 L247,80 L247,105 L82,105 L82,80"/>
+</clipPath>
+<clipPath id="clipPath26">
+<path vector-effect="none" fill-rule="evenodd" d="M82,80 L246,80 L246,104 L82,104 L82,80"/>
+</clipPath>
+<clipPath id="clipPath27">
+<path vector-effect="none" fill-rule="evenodd" d="M82,80 L247,80 L247,105 L82,105 L82,80"/>
+</clipPath>
+<clipPath id="clipPath28">
+<path vector-effect="none" fill-rule="evenodd" d="M82,80 L247,80 L247,105 L82,105 L82,80"/>
+</clipPath>
+<clipPath id="clipPath29">
+<path vector-effect="none" fill-rule="evenodd" d="M82,80 L246,80 L246,104 L82,104 L82,80"/>
+</clipPath>
+<clipPath id="clipPath30">
+<path vector-effect="none" fill-rule="evenodd" d="M82,80 L247,80 L247,105 L82,105 L82,80"/>
+</clipPath>
+<clipPath id="clipPath31">
+<path vector-effect="none" fill-rule="evenodd" d="M82,80 L246,80 L246,104 L82,104 L82,80"/>
+</clipPath>
+<clipPath id="clipPath32">
+<path vector-effect="none" fill-rule="evenodd" d="M82,80 L247,80 L247,105 L82,105 L82,80"/>
+</clipPath>
+<clipPath id="clipPath33">
+<path vector-effect="none" fill-rule="evenodd" d="M82,80 L247,80 L247,105 L82,105 L82,80"/>
+</clipPath>
+<clipPath id="clipPath34">
+<path vector-effect="none" fill-rule="evenodd" d="M82,80 L246,80 L246,104 L82,104 L82,80"/>
+</clipPath>
+<clipPath id="clipPath35">
+<path vector-effect="none" fill-rule="evenodd" d="M82,80 L247,80 L247,105 L82,105 L82,80"/>
+</clipPath>
+<clipPath id="clipPath36">
+<path vector-effect="none" fill-rule="evenodd" d="M82,80 L246,80 L246,104 L82,104 L82,80"/>
+</clipPath>
+<clipPath id="clipPath37">
+<path vector-effect="none" fill-rule="evenodd" d="M82,80 L247,80 L247,105 L82,105 L82,80"/>
+</clipPath>
+<clipPath id="clipPath38">
+<path vector-effect="none" fill-rule="evenodd" d="M254,80 L419,80 L419,105 L254,105 L254,80"/>
+</clipPath>
+<clipPath id="clipPath39">
+<path vector-effect="none" fill-rule="evenodd" d="M254,80 L419,80 L419,105 L254,105 L254,80"/>
+</clipPath>
+<clipPath id="clipPath40">
+<path vector-effect="none" fill-rule="evenodd" d="M254,80 L418,80 L418,104 L254,104 L254,80"/>
+</clipPath>
+<clipPath id="clipPath41">
+<path vector-effect="none" fill-rule="evenodd" d="M254,80 L419,80 L419,105 L254,105 L254,80"/>
+</clipPath>
+<clipPath id="clipPath42">
+<path vector-effect="none" fill-rule="evenodd" d="M254,80 L419,80 L419,105 L254,105 L254,80"/>
+</clipPath>
+<clipPath id="clipPath43">
+<path vector-effect="none" fill-rule="evenodd" d="M254,80 L419,80 L419,105 L254,105 L254,80"/>
+</clipPath>
+<clipPath id="clipPath44">
+<path vector-effect="none" fill-rule="evenodd" d="M254,80 L419,80 L419,105 L254,105 L254,80"/>
+</clipPath>
+<clipPath id="clipPath45">
+<path vector-effect="none" fill-rule="evenodd" d="M254,80 L419,80 L419,105 L254,105 L254,80"/>
+</clipPath>
+<clipPath id="clipPath46">
+<path vector-effect="none" fill-rule="evenodd" d="M254,80 L418,80 L418,104 L254,104 L254,80"/>
+</clipPath>
+<clipPath id="clipPath47">
+<path vector-effect="none" fill-rule="evenodd" d="M254,80 L419,80 L419,105 L254,105 L254,80"/>
+</clipPath>
+<clipPath id="clipPath48">
+<path vector-effect="none" fill-rule="evenodd" d="M254,80 L418,80 L418,104 L254,104 L254,80"/>
+</clipPath>
+<clipPath id="clipPath49">
+<path vector-effect="none" fill-rule="evenodd" d="M254,80 L419,80 L419,105 L254,105 L254,80"/>
+</clipPath>
+<clipPath id="clipPath50">
+<path vector-effect="none" fill-rule="evenodd" d="M254,80 L419,80 L419,105 L254,105 L254,80"/>
+</clipPath>
+<clipPath id="clipPath51">
+<path vector-effect="none" fill-rule="evenodd" d="M254,80 L418,80 L418,104 L254,104 L254,80"/>
+</clipPath>
+<clipPath id="clipPath52">
+<path vector-effect="none" fill-rule="evenodd" d="M254,80 L419,80 L419,105 L254,105 L254,80"/>
+</clipPath>
+<clipPath id="clipPath53">
+<path vector-effect="none" fill-rule="evenodd" d="M254,80 L418,80 L418,104 L254,104 L254,80"/>
+</clipPath>
+<clipPath id="clipPath54">
+<path vector-effect="none" fill-rule="evenodd" d="M254,80 L419,80 L419,105 L254,105 L254,80"/>
+</clipPath>
+<clipPath id="clipPath55">
+<path vector-effect="none" fill-rule="evenodd" d="M254,80 L419,80 L419,105 L254,105 L254,80"/>
+</clipPath>
+<clipPath id="clipPath56">
+<path vector-effect="none" fill-rule="evenodd" d="M254,80 L418,80 L418,104 L254,104 L254,80"/>
+</clipPath>
+<clipPath id="clipPath57">
+<path vector-effect="none" fill-rule="evenodd" d="M254,80 L419,80 L419,105 L254,105 L254,80"/>
+</clipPath>
+<clipPath id="clipPath58">
+<path vector-effect="none" fill-rule="evenodd" d="M254,80 L418,80 L418,104 L254,104 L254,80"/>
+</clipPath>
+<clipPath id="clipPath59">
+<path vector-effect="none" fill-rule="evenodd" d="M254,80 L419,80 L419,105 L254,105 L254,80"/>
+</clipPath>
+<clipPath id="clipPath60">
+<path vector-effect="none" fill-rule="evenodd" d="M254,80 L419,80 L419,105 L254,105 L254,80"/>
+</clipPath>
+<clipPath id="clipPath61">
+<path vector-effect="none" fill-rule="evenodd" d="M254,80 L418,80 L418,104 L254,104 L254,80"/>
+</clipPath>
+<clipPath id="clipPath62">
+<path vector-effect="none" fill-rule="evenodd" d="M254,80 L419,80 L419,105 L254,105 L254,80"/>
+</clipPath>
+<clipPath id="clipPath63">
+<path vector-effect="none" fill-rule="evenodd" d="M254,80 L418,80 L418,104 L254,104 L254,80"/>
+</clipPath>
+<clipPath id="clipPath64">
+<path vector-effect="none" fill-rule="evenodd" d="M254,80 L419,80 L419,105 L254,105 L254,80"/>
+</clipPath>
+<clipPath id="clipPath65">
+<path vector-effect="none" fill-rule="evenodd" d="M254,80 L419,80 L419,105 L254,105 L254,80"/>
+</clipPath>
+<clipPath id="clipPath66">
+<path vector-effect="none" fill-rule="evenodd" d="M254,80 L418,80 L418,104 L254,104 L254,80"/>
+</clipPath>
+<clipPath id="clipPath67">
+<path vector-effect="none" fill-rule="evenodd" d="M254,80 L419,80 L419,105 L254,105 L254,80"/>
+</clipPath>
+<clipPath id="clipPath68">
+<path vector-effect="none" fill-rule="evenodd" d="M254,80 L418,80 L418,104 L254,104 L254,80"/>
+</clipPath>
+<clipPath id="clipPath69">
+<path vector-effect="none" fill-rule="evenodd" d="M254,80 L419,80 L419,105 L254,105 L254,80"/>
+</clipPath>
+<clipPath id="clipPath70">
+<path vector-effect="none" fill-rule="evenodd" d="M254,80 L419,80 L419,105 L254,105 L254,80"/>
+</clipPath>
+<clipPath id="clipPath71">
+<path vector-effect="none" fill-rule="evenodd" d="M254,80 L418,80 L418,104 L254,104 L254,80"/>
+</clipPath>
+<clipPath id="clipPath72">
+<path vector-effect="none" fill-rule="evenodd" d="M254,80 L419,80 L419,105 L254,105 L254,80"/>
+</clipPath>
+<clipPath id="clipPath73">
+<path vector-effect="none" fill-rule="evenodd" d="M254,80 L418,80 L418,104 L254,104 L254,80"/>
+</clipPath>
+<clipPath id="clipPath74">
+<path vector-effect="none" fill-rule="evenodd" d="M254,80 L419,80 L419,105 L254,105 L254,80"/>
+</clipPath>
+<clipPath id="clipPath75">
+<path vector-effect="none" fill-rule="evenodd" d="M46,358 L489,358 L489,389 L46,389 L46,358"/>
+</clipPath>
+<clipPath id="clipPath76">
+<path vector-effect="none" fill-rule="evenodd" d="M11,111 L48,111 L48,360 L11,360 L11,111"/>
+</clipPath>
+<clipPath id="clipPath77">
+<path vector-effect="none" fill-rule="evenodd" d="M47,112 L489,112 L489,360 L47,360 L47,112"/>
+</clipPath>
+<clipPath id="clipPath78">
+<path vector-effect="none" fill-rule="evenodd" d="M47,112 L489,112 L489,360 L47,360 L47,112"/>
+</clipPath>
+<clipPath id="clipPath79">
+<path vector-effect="none" fill-rule="evenodd" d="M47,112 L489,112 L489,360 L47,360 L47,112"/>
+</clipPath>
+<clipPath id="clipPath80">
+<path vector-effect="none" fill-rule="evenodd" d="M47,112 L489,112 L489,360 L47,360 L47,112"/>
+</clipPath>
+<clipPath id="clipPath81">
+<path vector-effect="none" fill-rule="evenodd" d="M47,112 L489,112 L489,360 L47,360 L47,112"/>
+</clipPath>
+<clipPath id="clipPath82">
+<path vector-effect="none" fill-rule="evenodd" d="M47,112 L489,112 L489,360 L47,360 L47,112"/>
+</clipPath>
+<clipPath id="clipPath83">
+<path vector-effect="none" fill-rule="evenodd" d="M47,112 L489,112 L489,360 L47,360 L47,112"/>
+</clipPath>
+<clipPath id="clipPath84">
+<path vector-effect="none" fill-rule="evenodd" d="M47,112 L489,112 L489,360 L47,360 L47,112"/>
+</clipPath>
+<clipPath id="clipPath85">
+<path vector-effect="none" fill-rule="evenodd" d="M47,112 L488,112 L488,359 L47,359 L47,112"/>
+</clipPath>
+<clipPath id="clipPath86">
+<path vector-effect="none" fill-rule="evenodd" d="M47,112 L489,112 L489,360 L47,360 L47,112"/>
+</clipPath>
+<clipPath id="clipPath87">
+<path vector-effect="none" fill-rule="evenodd" d="M47,112 L489,112 L489,360 L47,360 L47,112"/>
+</clipPath>
+<clipPath id="clipPath88">
+<path vector-effect="none" fill-rule="evenodd" d="M47,112 L488,112 L488,359 L47,359 L47,112"/>
+</clipPath>
+<clipPath id="clipPath89">
+<path vector-effect="none" fill-rule="evenodd" d="M47,112 L489,112 L489,360 L47,360 L47,112"/>
+</clipPath>
+<clipPath id="clipPath90">
+<path vector-effect="none" fill-rule="evenodd" d="M47,112 L489,112 L489,360 L47,360 L47,112"/>
+</clipPath>
+<clipPath id="clipPath91">
+<path vector-effect="none" fill-rule="evenodd" d="M47,112 L488,112 L488,359 L47,359 L47,112"/>
+</clipPath>
+<clipPath id="clipPath92">
+<path vector-effect="none" fill-rule="evenodd" d="M47,112 L489,112 L489,360 L47,360 L47,112"/>
+</clipPath>
+<clipPath id="clipPath93">
+<path vector-effect="none" fill-rule="evenodd" d="M47,112 L489,112 L489,360 L47,360 L47,112"/>
+</clipPath>
+<clipPath id="clipPath94">
+<path vector-effect="none" fill-rule="evenodd" d="M47,112 L488,112 L488,359 L47,359 L47,112"/>
+</clipPath>
+<clipPath id="clipPath95">
+<path vector-effect="none" fill-rule="evenodd" d="M47,112 L489,112 L489,360 L47,360 L47,112"/>
+</clipPath>
+<clipPath id="clipPath96">
+<path vector-effect="none" fill-rule="evenodd" d="M47,112 L489,112 L489,360 L47,360 L47,112"/>
+</clipPath>
+<clipPath id="clipPath97">
+<path vector-effect="none" fill-rule="evenodd" d="M47,112 L488,112 L488,359 L47,359 L47,112"/>
+</clipPath>
+<clipPath id="clipPath98">
+<path vector-effect="none" fill-rule="evenodd" d="M47,112 L489,112 L489,360 L47,360 L47,112"/>
+</clipPath>
+<clipPath id="clipPath99">
+<path vector-effect="none" fill-rule="evenodd" d="M47,112 L489,112 L489,360 L47,360 L47,112"/>
+</clipPath>
+<clipPath id="clipPath100">
+<path vector-effect="none" fill-rule="evenodd" d="M47,112 L488,112 L488,359 L47,359 L47,112"/>
+</clipPath>
+<clipPath id="clipPath101">
+<path vector-effect="none" fill-rule="evenodd" d="M47,112 L489,112 L489,360 L47,360 L47,112"/>
+</clipPath>
+<clipPath id="clipPath102">
+<path vector-effect="none" fill-rule="evenodd" d="M47,112 L489,112 L489,360 L47,360 L47,112"/>
+</clipPath>
+<clipPath id="clipPath103">
+<path vector-effect="none" fill-rule="evenodd" d="M47,112 L489,112 L489,360 L47,360 L47,112"/>
+</clipPath>
+<clipPath id="clipPath104">
+<path vector-effect="none" fill-rule="evenodd" d="M47,112 L489,112 L489,360 L47,360 L47,112"/>
+</clipPath>
+</defs>
+<g fill="none" stroke="black" stroke-width="1" fill-rule="evenodd" stroke-linecap="square" stroke-linejoin="bevel">
+
+
+<g fill="#000000" fill-opacity="0" stroke="none" transform="matrix(1,0,0,1,12,12)" font-family="Sans Serif" font-size="12" font-weight="400" font-style="normal">
+<rect x="0" y="0" width="494" height="32"/>
+</g>
+
+<g fill="none" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,12,12)" font-family="Roboto" font-size="13" font-weight="700" font-style="normal">
+<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="4" y="19" font-family="Roboto" font-size="13" font-weight="700" font-style="normal">US Recorded Music Revenues 1973-2025 (Adjusted for Inflation)</text>
+</g>
+
+
+
+<g transform="translate(0,-60)">
+<g fill="#000000" fill-opacity="0" stroke="none" transform="matrix(1,0,0,1,12,112)" font-family="Roboto" font-size="11" font-weight="700" font-style="normal">
+<rect x="0" y="0" width="476" height="276"/>
+</g>
+
+<g clip-path="url(#clipPath75)"><g fill="none" stroke="#1b1b1b" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,47,359)" font-family="Roboto" font-size="11" font-weight="700" font-style="normal">
+</g>
+</g>
+
+<g clip-path="url(#clipPath75)"><g fill="none" stroke="#f5f5f5" stroke-opacity="1" stroke-width="1" stroke-linecap="butt" stroke-linejoin="bevel" transform="matrix(1,0,0,1,47,359)" font-family="Roboto" font-size="11" font-weight="700" font-style="normal">
+<polyline fill="none" vector-effect="none" points="0,0 0,5 "/>
+<polyline fill="none" vector-effect="none" points="76,0 76,5 "/>
+<polyline fill="none" vector-effect="none" points="152,0 152,5 "/>
+<polyline fill="none" vector-effect="none" points="228,0 228,5 "/>
+<polyline fill="none" vector-effect="none" points="304,0 304,5 "/>
+<polyline fill="none" vector-effect="none" points="380,0 380,5 "/>
+</g>
+</g>
+
+<g clip-path="url(#clipPath75)"><g fill="none" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,47,359)" font-family="Roboto" font-size="12" font-weight="400" font-style="normal">
+<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="1.51563" y="19" font-family="Roboto" font-size="12" font-weight="400" font-style="normal">1970</text>
+</g>
+</g>
+
+<g clip-path="url(#clipPath75)"><g fill="none" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,47,359)" font-family="Roboto" font-size="12" font-weight="400" font-style="normal">
+<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="62.5313" y="19" font-family="Roboto" font-size="12" font-weight="400" font-style="normal">1980</text>
+</g>
+</g>
+
+<g clip-path="url(#clipPath75)"><g fill="none" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,47,359)" font-family="Roboto" font-size="12" font-weight="400" font-style="normal">
+<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="138.531" y="19" font-family="Roboto" font-size="12" font-weight="400" font-style="normal">1990</text>
+</g>
+</g>
+
+<g clip-path="url(#clipPath75)"><g fill="none" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,47,359)" font-family="Roboto" font-size="12" font-weight="400" font-style="normal">
+<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="214.531" y="19" font-family="Roboto" font-size="12" font-weight="400" font-style="normal">2000</text>
+</g>
+</g>
+
+<g clip-path="url(#clipPath75)"><g fill="none" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,47,359)" font-family="Roboto" font-size="12" font-weight="400" font-style="normal">
+<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="290.531" y="19" font-family="Roboto" font-size="12" font-weight="400" font-style="normal">2010</text>
+</g>
+</g>
+
+<g clip-path="url(#clipPath75)"><g fill="none" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,47,359)" font-family="Roboto" font-size="12" font-weight="400" font-style="normal">
+<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="366.531" y="19" font-family="Roboto" font-size="12" font-weight="400" font-style="normal">2020</text>
+</g>
+</g>
+
+<g fill="none" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,47,359)" font-family="Roboto" font-size="12" font-weight="400" font-style="normal">
+</g>
+
+<g clip-path="url(#clipPath76)"><g fill="none" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,12,112)" font-family="Roboto" font-size="12" font-weight="400" font-style="normal">
+</g>
+</g>
+
+<g clip-path="url(#clipPath76)"><g fill="none" stroke="#f5f5f5" stroke-opacity="1" stroke-width="1" stroke-linecap="butt" stroke-linejoin="bevel" transform="matrix(1,0,0,1,12,112)" font-family="Roboto" font-size="12" font-weight="400" font-style="normal">
+<polyline fill="none" vector-effect="none" points="30,247 35,247 "/>
+<polyline fill="none" vector-effect="none" points="30,174 35,174 "/>
+<polyline fill="none" vector-effect="none" points="30,100 35,100 "/>
+<polyline fill="none" vector-effect="none" points="30,27 35,27 "/>
+</g>
+</g>
+
+<g clip-path="url(#clipPath76)"><g fill="none" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,12,112)" font-family="Roboto" font-size="12" font-weight="400" font-style="normal">
+<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="7.0625" y="244" font-family="Roboto" font-size="12" font-weight="400" font-style="normal">$0B</text>
+</g>
+</g>
+
+<g clip-path="url(#clipPath76)"><g fill="none" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,12,112)" font-family="Roboto" font-size="12" font-weight="400" font-style="normal">
+<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="7.0625" y="179" font-family="Roboto" font-size="12" font-weight="400" font-style="normal">$5B</text>
+</g>
+</g>
+
+<g clip-path="url(#clipPath76)"><g fill="none" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,12,112)" font-family="Roboto" font-size="12" font-weight="400" font-style="normal">
+<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="0.328125" y="105" font-family="Roboto" font-size="12" font-weight="400" font-style="normal">$10B</text>
+</g>
+</g>
+
+<g clip-path="url(#clipPath76)"><g fill="none" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,12,112)" font-family="Roboto" font-size="12" font-weight="400" font-style="normal">
+<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="0.328125" y="32" font-family="Roboto" font-size="12" font-weight="400" font-style="normal">$15B</text>
+</g>
+</g>
+
+<g fill="none" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,12,112)" font-family="Roboto" font-size="12" font-weight="400" font-style="normal">
+</g>
+
+<g clip-path="url(#clipPath76)"><g fill="none" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,47,112)" font-family="Roboto" font-size="12" font-weight="400" font-style="normal">
+</g>
+</g>
+
+<g clip-path="url(#clipPath77)"><g fill="none" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,47,112)" font-family="Roboto" font-size="12" font-weight="400" font-style="normal">
+</g>
+</g>
+
+<g clip-path="url(#clipPath78)"><g fill="none" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,47,112)" font-family="Roboto" font-size="12" font-weight="400" font-style="normal">
+</g>
+</g>
+
+<g clip-path="url(#clipPath78)"><g fill="#000000" fill-opacity="0" stroke="none" transform="matrix(1,0,0,1,47,112)" font-family="Roboto" font-size="12" font-weight="400" font-style="normal">
+<rect x="0" y="0" width="442" height="248"/>
+</g>
+</g>
+
+<g clip-path="url(#clipPath79)"><g fill="none" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,47,112)" font-family="Roboto" font-size="12" font-weight="400" font-style="normal">
+</g>
+</g>
+
+<g clip-path="url(#clipPath79)"><g fill="#000000" fill-opacity="0" stroke="none" transform="matrix(1,0,0,1,47,112)" font-family="Roboto" font-size="12" font-weight="400" font-style="normal">
+<rect x="0" y="0" width="442" height="248"/>
+</g>
+</g>
+
+<g clip-path="url(#clipPath80)"><g fill="none" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,47,112)" font-family="Roboto" font-size="12" font-weight="400" font-style="normal">
+</g>
+</g>
+
+<g clip-path="url(#clipPath81)"><g fill="none" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,47,112)" font-family="Roboto" font-size="12" font-weight="400" font-style="normal">
+</g>
+</g>
+
+<g clip-path="url(#clipPath82)"><g fill="none" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,47,112)" font-family="Roboto" font-size="12" font-weight="400" font-style="normal">
+</g>
+</g>
+
+<g clip-path="url(#clipPath83)"><g fill="none" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,47,112)" font-family="Roboto" font-size="12" font-weight="400" font-style="normal">
+</g>
+</g>
+
+<g clip-path="url(#clipPath83)"><g fill="#000000" fill-opacity="0" stroke="none" transform="matrix(1,0,0,1,47,112)" font-family="Roboto" font-size="12" font-weight="400" font-style="normal">
+<rect x="0" y="0" width="442" height="248"/>
+</g>
+</g>
+
+<g clip-path="url(#clipPath84)"><g fill="none" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,47,112)" font-family="Roboto" font-size="12" font-weight="400" font-style="normal">
+</g>
+</g>
+
+<g clip-path="url(#clipPath85)"><g fill="none" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,47,112)" font-family="Roboto" font-size="12" font-weight="400" font-style="normal">
+</g>
+</g>
+
+<g clip-path="url(#clipPath86)"><g fill="none" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,47,112)" font-family="Roboto" font-size="12" font-weight="400" font-style="normal">
+</g>
+</g>
+
+<g clip-path="url(#clipPath87)"><g fill="none" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,47,112)" font-family="Roboto" font-size="12" font-weight="400" font-style="normal">
+</g>
+</g>
+
+<g clip-path="url(#clipPath88)"><g fill="none" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,47,112)" font-family="Roboto" font-size="12" font-weight="400" font-style="normal">
+</g>
+</g>
+
+<g clip-path="url(#clipPath88)"><g fill="none" stroke="none" transform="matrix(1,0,0,1,47,112)" font-family="Roboto" font-size="12" font-weight="400" font-style="normal">
+<path vector-effect="none" fill-rule="evenodd" d=""/>
+<path vector-effect="none" fill-rule="evenodd" d=""/>
+</g>
+</g>
+
+<g clip-path="url(#clipPath88)"><g fill="#fa6ce2" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,47,112)" font-family="Roboto" font-size="12" font-weight="400" font-style="normal">
+<path vector-effect="none" fill-rule="evenodd" d="M23,247 L30,247 L30,247 L23,247 M30,247 L38,247 L38,247 L30,247 M38,247 L46,247 L46,247 L38,247 M46,247 L53,247 L53,247 L46,247 M53,247 L61,247 L61,247 L53,247 M61,247 L68,247 L68,247 L61,247 M68,247 L76,247 L76,247 L68,247 M76,247 L84,247 L84,247 L76,247 M84,247 L91,247 L91,247 L84,247 M91,247 L99,247 L99,247 L91,247 M99,247 L106,247 L106,247 L99,247 M106,247 L114,247 L114,247 L106,247 M114,247 L122,247 L122,247 L114,247 M122,247 L129,247 L129,247 L122,247 M129,247 L137,247 L137,247 L129,247 M137,247 L144,247 L144,247 L137,247 M144,247 L152,247 L152,247 L144,247 M152,247 L160,247 L160,247 L152,247 M160,247 L167,247 L167,247 L160,247 M167,247 L175,247 L175,247 L167,247 M175,247 L182,247 L182,247 L175,247 M182,247 L190,247 L190,247 L182,247 M190,247 L198,247 L198,247 L190,247 M198,247 L205,247 L205,247 L198,247 M205,247 L213,247 L213,247 L205,247 M213,247 L221,247 L221,247 L213,247 M221,247 L228,247 L228,247 L221,247 M228,247 L236,247 L236,247 L228,247 M236,247 L243,247 L243,247 L236,247 M243,247 L251,247 L251,247 L243,247 M251,247 L259,247 L259,247 L251,247 M259,247 L266,247 L266,247 L259,247 M266,247 L274,247 L274,247 L266,247 M274,247 L281,247 L281,247 L274,247 M281,247 L289,247 L289,247 L281,247 M289,247 L297,243 L297,247 L289,247 M297,243 L304,243 L304,247 L297,247 M304,243 L312,243 L312,247 L304,247 M312,243 L319,243 L319,247 L312,247 M319,243 L327,243 L327,247 L319,247 M327,243 L335,243 L335,247 L327,247 M335,243 L342,243 L342,247 L335,247 M342,243 L350,243 L350,247 L342,247 M350,243 L357,243 L357,247 L350,247 M357,243 L365,242 L365,247 L357,247 M365,242 L373,242 L373,247 L365,247 M373,242 L380,242 L380,247 L373,247 M380,242 L388,242 L388,247 L380,247 M388,242 L395,241 L395,247 L388,247 M395,241 L403,241 L403,247 L395,247 M403,241 L411,241 L411,247 L403,247 M411,241 L418,241 L418,247 L411,247"/>
+</g>
+</g>
+
+<g clip-path="url(#clipPath88)"><g fill="none" stroke="#fa6ce2" stroke-opacity="1" stroke-width="1" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" transform="matrix(1,0,0,1,47,112)" font-family="Roboto" font-size="12" font-weight="400" font-style="normal">
+<path vector-effect="none" fill-rule="evenodd" d="M23,247 L30,247 M23,247 L30,247 M30,247 L38,247 M30,247 L38,247 M38,247 L46,247 M38,247 L46,247 M46,247 L53,247 M46,247 L53,247 M53,247 L61,247 M53,247 L61,247 M61,247 L68,247 M61,247 L68,247 M68,247 L76,247 M68,247 L76,247 M76,247 L84,247 M76,247 L84,247 M84,247 L91,247 M84,247 L91,247 M91,247 L99,247 M91,247 L99,247 M99,247 L106,247 M99,247 L106,247 M106,247 L114,247 M106,247 L114,247 M114,247 L122,247 M114,247 L122,247 M122,247 L129,247 M122,247 L129,247 M129,247 L137,247 M129,247 L137,247 M137,247 L144,247 M137,247 L144,247 M144,247 L152,247 M144,247 L152,247 M152,247 L160,247 M152,247 L160,247 M160,247 L167,247 M160,247 L167,247 M167,247 L175,247 M167,247 L175,247 M175,247 L182,247 M175,247 L182,247 M182,247 L190,247 M182,247 L190,247 M190,247 L198,247 M190,247 L198,247 M198,247 L205,247 M198,247 L205,247 M205,247 L213,247 M205,247 L213,247 M213,247 L221,247 M213,247 L221,247 M221,247 L228,247 M221,247 L228,247 M228,247 L236,247 M228,247 L236,247 M236,247 L243,247 M236,247 L243,247 M243,247 L251,247 M243,247 L251,247 M251,247 L259,247 M251,247 L259,247 M259,247 L266,247 M259,247 L266,247 M266,247 L274,247 M266,247 L274,247 M274,247 L281,247 M274,247 L281,247 M281,247 L289,247 M281,247 L289,247 M289,247 L297,243 M289,247 L297,247 M297,243 L304,243 M297,247 L304,247 M304,243 L312,243 M304,247 L312,247 M312,243 L319,243 M312,247 L319,247 M319,243 L327,243 M319,247 L327,247 M327,243 L335,243 M327,247 L335,247 M335,243 L342,243 M335,247 L342,247 M342,243 L350,243 M342,247 L350,247 M350,243 L357,243 M350,247 L357,247 M357,243 L365,242 M357,247 L365,247 M365,242 L373,242 M365,247 L373,247 M373,242 L380,242 M373,247 L380,247 M380,242 L388,242 M380,247 L388,247 M388,242 L395,241 M388,247 L395,247 M395,241 L403,241 M395,247 L403,247 M403,241 L411,241 M403,247 L411,247 M411,241 L418,241 M411,247 L418,247 M418,241 L418,247"/>
+</g>
+</g>
+
+<g clip-path="url(#clipPath88)"><g fill="none" stroke="none" transform="matrix(1,0,0,1,47,112)" font-family="Roboto" font-size="12" font-weight="400" font-style="normal">
+<path vector-effect="none" fill-rule="evenodd" d=""/>
+<path vector-effect="none" fill-rule="evenodd" d=""/>
+</g>
+</g>
+
+<g clip-path="url(#clipPath88)"><g fill="#dcf357" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,47,112)" font-family="Roboto" font-size="12" font-weight="400" font-style="normal">
+<path vector-effect="none" fill-rule="evenodd" d="M23,247 L30,247 L30,247 L23,247 M30,247 L38,247 L38,247 L30,247 M38,247 L46,247 L46,247 L38,247 M46,247 L53,247 L53,247 L46,247 M53,247 L61,247 L61,247 L53,247 M61,247 L68,247 L68,247 L61,247 M68,247 L76,247 L76,247 L68,247 M76,247 L84,247 L84,247 L76,247 M84,247 L91,247 L91,247 L84,247 M91,247 L99,247 L99,247 L91,247 M99,247 L106,247 L106,247 L99,247 M106,247 L114,247 L114,247 L106,247 M114,247 L122,247 L122,247 L114,247 M122,247 L129,247 L129,247 L122,247 M129,247 L137,247 L137,247 L129,247 M137,247 L144,247 L144,247 L137,247 M144,247 L152,247 L152,247 L144,247 M152,247 L160,247 L160,247 L152,247 M160,247 L167,247 L167,247 L160,247 M167,247 L175,247 L175,247 L167,247 M175,247 L182,247 L182,247 L175,247 M182,247 L190,247 L190,247 L182,247 M190,247 L198,247 L198,247 L190,247 M198,247 L205,247 L205,247 L198,247 M205,247 L213,247 L213,247 L205,247 M213,247 L221,247 L221,247 L213,247 M221,247 L228,247 L228,247 L221,247 M228,247 L236,247 L236,247 L228,247 M236,247 L243,247 L243,247 L236,247 M243,247 L251,247 L251,247 L243,247 M251,247 L259,247 L259,247 L251,247 M259,247 L266,245 L266,247 L259,247 M266,245 L274,244 L274,247 L266,247 M274,244 L281,244 L281,247 L274,247 M281,244 L289,242 L289,247 L281,247 M289,242 L297,237 L297,243 L289,247 M297,237 L304,235 L304,243 L297,243 M304,235 L312,232 L312,243 L304,243 M312,232 L319,226 L319,243 L312,243 M319,226 L327,220 L327,243 L319,243 M327,220 L335,214 L335,243 L327,243 M335,214 L342,207 L342,243 L335,243 M342,207 L350,188 L350,243 L342,243 M350,188 L357,172 L357,243 L350,243 M357,172 L365,150 L365,242 L357,243 M365,150 L373,134 L373,242 L365,242 M373,134 L380,122 L380,242 L373,242 M380,122 L388,101 L388,242 L380,242 M388,101 L395,104 L395,241 L388,242 M395,104 L403,101 L403,241 L395,241 M403,101 L411,102 L411,241 L403,241 M411,102 L418,102 L418,241 L411,241"/>
+</g>
+</g>
+
+<g clip-path="url(#clipPath88)"><g fill="none" stroke="#dcf357" stroke-opacity="1" stroke-width="1" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" transform="matrix(1,0,0,1,47,112)" font-family="Roboto" font-size="12" font-weight="400" font-style="normal">
+<path vector-effect="none" fill-rule="evenodd" d="M23,247 L30,247 M23,247 L30,247 M30,247 L38,247 M30,247 L38,247 M38,247 L46,247 M38,247 L46,247 M46,247 L53,247 M46,247 L53,247 M53,247 L61,247 M53,247 L61,247 M61,247 L68,247 M61,247 L68,247 M68,247 L76,247 M68,247 L76,247 M76,247 L84,247 M76,247 L84,247 M84,247 L91,247 M84,247 L91,247 M91,247 L99,247 M91,247 L99,247 M99,247 L106,247 M99,247 L106,247 M106,247 L114,247 M106,247 L114,247 M114,247 L122,247 M114,247 L122,247 M122,247 L129,247 M122,247 L129,247 M129,247 L137,247 M129,247 L137,247 M137,247 L144,247 M137,247 L144,247 M144,247 L152,247 M144,247 L152,247 M152,247 L160,247 M152,247 L160,247 M160,247 L167,247 M160,247 L167,247 M167,247 L175,247 M167,247 L175,247 M175,247 L182,247 M175,247 L182,247 M182,247 L190,247 M182,247 L190,247 M190,247 L198,247 M190,247 L198,247 M198,247 L205,247 M198,247 L205,247 M205,247 L213,247 M205,247 L213,247 M213,247 L221,247 M213,247 L221,247 M221,247 L228,247 M221,247 L228,247 M228,247 L236,247 M228,247 L236,247 M236,247 L243,247 M236,247 L243,247 M243,247 L251,247 M243,247 L251,247 M251,247 L259,247 M251,247 L259,247 M259,247 L266,245 M259,247 L266,247 M266,245 L274,244 M266,247 L274,247 M274,244 L281,244 M274,247 L281,247 M281,244 L289,242 M281,247 L289,247 M289,242 L297,237 M289,247 L297,243 M297,237 L304,235 M297,243 L304,243 M304,235 L312,232 M304,243 L312,243 M312,232 L319,226 M312,243 L319,243 M319,226 L327,220 M319,243 L327,243 M327,220 L335,214 M327,243 L335,243 M335,214 L342,207 M335,243 L342,243 M342,207 L350,188 M342,243 L350,243 M350,188 L357,172 M350,243 L357,243 M357,172 L365,150 M357,243 L365,242 M365,150 L373,134 M365,242 L373,242 M373,134 L380,122 M373,242 L380,242 M380,122 L388,101 M380,242 L388,242 M388,101 L395,104 M388,242 L395,241 M395,104 L403,101 M395,241 L403,241 M403,101 L411,102 M403,241 L411,241 M411,102 L418,102 M411,241 L418,241 M418,102 L418,241"/>
+</g>
+</g>
+
+<g clip-path="url(#clipPath88)"><g fill="none" stroke="none" transform="matrix(1,0,0,1,47,112)" font-family="Roboto" font-size="12" font-weight="400" font-style="normal">
+<path vector-effect="none" fill-rule="evenodd" d=""/>
+<path vector-effect="none" fill-rule="evenodd" d=""/>
+</g>
+</g>
+
+<g clip-path="url(#clipPath88)"><g fill="#ff5a13" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,47,112)" font-family="Roboto" font-size="12" font-weight="400" font-style="normal">
+<path vector-effect="none" fill-rule="evenodd" d="M23,247 L30,247 L30,247 L23,247 M30,247 L38,247 L38,247 L30,247 M38,247 L46,247 L46,247 L38,247 M46,247 L53,247 L53,247 L46,247 M53,247 L61,247 L61,247 L53,247 M61,247 L68,247 L68,247 L61,247 M68,247 L76,247 L76,247 L68,247 M76,247 L84,247 L84,247 L76,247 M84,247 L91,247 L91,247 L84,247 M91,247 L99,247 L99,247 L91,247 M99,247 L106,247 L106,247 L99,247 M106,247 L114,247 L114,247 L106,247 M114,247 L122,247 L122,247 L114,247 M122,247 L129,247 L129,247 L122,247 M129,247 L137,247 L137,247 L129,247 M137,247 L144,247 L144,247 L137,247 M144,247 L152,247 L152,247 L144,247 M152,247 L160,247 L160,247 L152,247 M160,247 L167,247 L167,247 L160,247 M167,247 L175,247 L175,247 L167,247 M175,247 L182,247 L182,247 L175,247 M182,247 L190,247 L190,247 L182,247 M190,247 L198,247 L198,247 L190,247 M198,247 L205,247 L205,247 L198,247 M205,247 L213,247 L213,247 L205,247 M213,247 L221,247 L221,247 L213,247 M221,247 L228,247 L228,247 L221,247 M228,247 L236,247 L236,247 L228,247 M236,247 L243,247 L243,247 L236,247 M243,247 L251,247 L251,247 L243,247 M251,247 L259,243 L259,247 L251,247 M259,243 L266,231 L266,245 L259,247 M266,231 L274,220 L274,244 L266,245 M274,220 L281,209 L281,244 L274,244 M281,209 L289,204 L289,242 L281,244 M289,204 L297,198 L297,237 L289,242 M297,198 L304,195 L304,235 L297,237 M304,195 L312,189 L312,232 L304,235 M312,189 L319,182 L319,226 L312,232 M319,182 L327,177 L327,220 L319,226 M327,177 L335,177 L335,214 L327,220 M335,177 L342,174 L342,207 L335,214 M342,174 L350,162 L350,188 L342,207 M350,162 L357,153 L357,172 L350,188 M357,153 L365,136 L365,150 L357,172 M365,136 L373,124 L373,134 L365,150 M373,124 L380,113 L380,122 L373,134 M380,113 L388,93 L388,101 L380,122 M388,93 L395,98 L395,104 L388,101 M395,98 L403,96 L403,101 L395,104 M403,96 L411,98 L411,102 L403,101 M411,98 L418,98 L418,102 L411,102"/>
+</g>
+</g>
+
+<g clip-path="url(#clipPath88)"><g fill="none" stroke="#ff5a13" stroke-opacity="1" stroke-width="1" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" transform="matrix(1,0,0,1,47,112)" font-family="Roboto" font-size="12" font-weight="400" font-style="normal">
+<path vector-effect="none" fill-rule="evenodd" d="M23,247 L30,247 M23,247 L30,247 M30,247 L38,247 M30,247 L38,247 M38,247 L46,247 M38,247 L46,247 M46,247 L53,247 M46,247 L53,247 M53,247 L61,247 M53,247 L61,247 M61,247 L68,247 M61,247 L68,247 M68,247 L76,247 M68,247 L76,247 M76,247 L84,247 M76,247 L84,247 M84,247 L91,247 M84,247 L91,247 M91,247 L99,247 M91,247 L99,247 M99,247 L106,247 M99,247 L106,247 M106,247 L114,247 M106,247 L114,247 M114,247 L122,247 M114,247 L122,247 M122,247 L129,247 M122,247 L129,247 M129,247 L137,247 M129,247 L137,247 M137,247 L144,247 M137,247 L144,247 M144,247 L152,247 M144,247 L152,247 M152,247 L160,247 M152,247 L160,247 M160,247 L167,247 M160,247 L167,247 M167,247 L175,247 M167,247 L175,247 M175,247 L182,247 M175,247 L182,247 M182,247 L190,247 M182,247 L190,247 M190,247 L198,247 M190,247 L198,247 M198,247 L205,247 M198,247 L205,247 M205,247 L213,247 M205,247 L213,247 M213,247 L221,247 M213,247 L221,247 M221,247 L228,247 M221,247 L228,247 M228,247 L236,247 M228,247 L236,247 M236,247 L243,247 M236,247 L243,247 M243,247 L251,247 M243,247 L251,247 M251,247 L259,243 M251,247 L259,247 M259,243 L266,231 M259,247 L266,245 M266,231 L274,220 M266,245 L274,244 M274,220 L281,209 M274,244 L281,244 M281,209 L289,204 M281,244 L289,242 M289,204 L297,198 M289,242 L297,237 M297,198 L304,195 M297,237 L304,235 M304,195 L312,189 M304,235 L312,232 M312,189 L319,182 M312,232 L319,226 M319,182 L327,177 M319,226 L327,220 M327,177 L335,177 M327,220 L335,214 M335,177 L342,174 M335,214 L342,207 M342,174 L350,162 M342,207 L350,188 M350,162 L357,153 M350,188 L357,172 M357,153 L365,136 M357,172 L365,150 M365,136 L373,124 M365,150 L373,134 M373,124 L380,113 M373,134 L380,122 M380,113 L388,93 M380,122 L388,101 M388,93 L395,98 M388,101 L395,104 M395,98 L403,96 M395,104 L403,101 M403,96 L411,98 M403,101 L411,102 M411,98 L418,98 M411,102 L418,102 M418,98 L418,102"/>
+</g>
+</g>
+
+<g clip-path="url(#clipPath88)"><g fill="none" stroke="none" transform="matrix(1,0,0,1,47,112)" font-family="Roboto" font-size="12" font-weight="400" font-style="normal">
+<path vector-effect="none" fill-rule="evenodd" d=""/>
+<path vector-effect="none" fill-rule="evenodd" d=""/>
+</g>
+</g>
+
+<g clip-path="url(#clipPath88)"><g fill="#6f92e9" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,47,112)" font-family="Roboto" font-size="12" font-weight="400" font-style="normal">
+<path vector-effect="none" fill-rule="evenodd" d="M23,122 L30,124 L30,247 L23,247 M30,124 L38,125 L38,247 L30,247 M38,125 L46,115 L46,247 L38,247 M46,115 L53,88 L53,247 L46,247 M53,88 L61,73 L61,247 L53,247 M61,73 L68,108 L68,247 L61,247 M68,108 L76,124 L76,247 L68,247 M76,124 L84,127 L84,247 L76,247 M84,127 L91,144 L91,247 L84,247 M91,144 L99,144 L99,247 L91,247 M99,144 L106,135 L106,247 L99,247 M106,135 L114,139 L114,247 L106,247 M114,139 L122,134 L122,247 L114,247 M122,134 L129,117 L129,247 L122,247 M129,117 L137,107 L137,247 L129,247 M137,107 L144,107 L144,247 L137,247 M144,107 L152,94 L152,247 L144,247 M152,94 L160,94 L160,247 L152,247 M160,94 L167,76 L167,247 L160,247 M167,76 L175,62 L175,247 L167,247 M175,62 L182,30 L182,247 L175,247 M182,30 L190,31 L190,247 L182,247 M190,31 L198,33 L198,247 L190,247 M198,33 L205,43 L205,247 L198,247 M205,43 L213,21 L213,247 L205,247 M213,21 L221,12 L221,247 L213,247 M221,12 L228,23 L228,247 L221,247 M228,23 L236,38 L236,247 L228,247 M236,38 L243,58 L243,247 L236,247 M243,58 L251,73 L251,247 L243,247 M251,73 L259,69 L259,243 L251,247 M259,69 L266,76 L266,231 L259,243 M266,76 L274,87 L274,220 L266,231 M274,87 L281,105 L281,209 L274,220 M281,105 L289,132 L289,204 L281,209 M289,132 L297,140 L297,198 L289,204 M297,140 L304,149 L304,195 L297,198 M304,149 L312,148 L312,189 L304,195 M312,148 L319,149 L319,182 L312,189 M319,149 L327,148 L327,177 L319,182 M327,148 L335,152 L335,177 L327,177 M335,152 L342,152 L342,174 L335,177 M342,152 L350,145 L350,162 L342,174 M350,145 L357,137 L357,153 L350,162 M357,137 L365,124 L365,136 L357,153 M365,124 L373,111 L373,124 L365,136 M373,111 L380,100 L380,113 L373,124 M380,100 L388,75 L388,93 L380,113 M388,75 L395,81 L395,98 L388,93 M395,81 L403,76 L403,96 L395,98 M403,76 L411,78 L411,98 L403,96 M411,78 L418,78 L418,98 L411,98"/>
+</g>
+</g>
+
+<g clip-path="url(#clipPath88)"><g fill="none" stroke="#6f92e9" stroke-opacity="1" stroke-width="1" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" transform="matrix(1,0,0,1,47,112)" font-family="Roboto" font-size="12" font-weight="400" font-style="normal">
+<path vector-effect="none" fill-rule="evenodd" d="M23,122 L30,124 M23,247 L30,247 M23,122 L23,247 M30,124 L38,125 M30,247 L38,247 M38,125 L46,115 M38,247 L46,247 M46,115 L53,88 M46,247 L53,247 M53,88 L61,73 M53,247 L61,247 M61,73 L68,108 M61,247 L68,247 M68,108 L76,124 M68,247 L76,247 M76,124 L84,127 M76,247 L84,247 M84,127 L91,144 M84,247 L91,247 M91,144 L99,144 M91,247 L99,247 M99,144 L106,135 M99,247 L106,247 M106,135 L114,139 M106,247 L114,247 M114,139 L122,134 M114,247 L122,247 M122,134 L129,117 M122,247 L129,247 M129,117 L137,107 M129,247 L137,247 M137,107 L144,107 M137,247 L144,247 M144,107 L152,94 M144,247 L152,247 M152,94 L160,94 M152,247 L160,247 M160,94 L167,76 M160,247 L167,247 M167,76 L175,62 M167,247 L175,247 M175,62 L182,30 M175,247 L182,247 M182,30 L190,31 M182,247 L190,247 M190,31 L198,33 M190,247 L198,247 M198,33 L205,43 M198,247 L205,247 M205,43 L213,21 M205,247 L213,247 M213,21 L221,12 M213,247 L221,247 M221,12 L228,23 M221,247 L228,247 M228,23 L236,38 M228,247 L236,247 M236,38 L243,58 M236,247 L243,247 M243,58 L251,73 M243,247 L251,247 M251,73 L259,69 M251,247 L259,243 M259,69 L266,76 M259,243 L266,231 M266,76 L274,87 M266,231 L274,220 M274,87 L281,105 M274,220 L281,209 M281,105 L289,132 M281,209 L289,204 M289,132 L297,140 M289,204 L297,198 M297,140 L304,149 M297,198 L304,195 M304,149 L312,148 M304,195 L312,189 M312,148 L319,149 M312,189 L319,182 M319,149 L327,148 M319,182 L327,177 M327,148 L335,152 M327,177 L335,177 M335,152 L342,152 M335,177 L342,174 M342,152 L350,145 M342,174 L350,162 M350,145 L357,137 M350,162 L357,153 M357,137 L365,124 M357,153 L365,136 M365,124 L373,111 M365,136 L373,124 M373,111 L380,100 M373,124 L380,113 M380,100 L388,75 M380,113 L388,93 M388,75 L395,81 M388,93 L395,98 M395,81 L403,76 M395,98 L403,96 M403,76 L411,78 M403,96 L411,98 M411,78 L418,78 M411,98 L418,98 M418,78 L418,98"/>
+</g>
+</g>
+
+<g clip-path="url(#clipPath89)"><g fill="none" stroke="#6f92e9" stroke-opacity="1" stroke-width="1" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" transform="matrix(1,0,0,1,47,112)" font-family="Roboto" font-size="12" font-weight="400" font-style="normal">
+</g>
+</g>
+
+<g clip-path="url(#clipPath90)"><g fill="none" stroke="#6f92e9" stroke-opacity="1" stroke-width="1" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" transform="matrix(1,0,0,1,47,112)" font-family="Roboto" font-size="12" font-weight="400" font-style="normal">
+</g>
+</g>
+
+<g clip-path="url(#clipPath91)"><g fill="none" stroke="#6f92e9" stroke-opacity="1" stroke-width="1" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" transform="matrix(1,0,0,1,47,112)" font-family="Roboto" font-size="12" font-weight="400" font-style="normal">
+</g>
+</g>
+
+<g clip-path="url(#clipPath92)"><g fill="none" stroke="#6f92e9" stroke-opacity="1" stroke-width="1" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" transform="matrix(1,0,0,1,47,112)" font-family="Roboto" font-size="12" font-weight="400" font-style="normal">
+</g>
+</g>
+
+<g clip-path="url(#clipPath93)"><g fill="none" stroke="#6f92e9" stroke-opacity="1" stroke-width="1" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" transform="matrix(1,0,0,1,47,112)" font-family="Roboto" font-size="12" font-weight="400" font-style="normal">
+</g>
+</g>
+
+<g clip-path="url(#clipPath94)"><g fill="none" stroke="#6f92e9" stroke-opacity="1" stroke-width="1" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" transform="matrix(1,0,0,1,47,112)" font-family="Roboto" font-size="12" font-weight="400" font-style="normal">
+</g>
+</g>
+
+<g clip-path="url(#clipPath95)"><g fill="none" stroke="#6f92e9" stroke-opacity="1" stroke-width="1" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" transform="matrix(1,0,0,1,47,112)" font-family="Roboto" font-size="12" font-weight="400" font-style="normal">
+</g>
+</g>
+
+<g clip-path="url(#clipPath96)"><g fill="none" stroke="#6f92e9" stroke-opacity="1" stroke-width="1" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" transform="matrix(1,0,0,1,47,112)" font-family="Roboto" font-size="12" font-weight="400" font-style="normal">
+</g>
+</g>
+
+<g clip-path="url(#clipPath97)"><g fill="none" stroke="#6f92e9" stroke-opacity="1" stroke-width="1" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" transform="matrix(1,0,0,1,47,112)" font-family="Roboto" font-size="12" font-weight="400" font-style="normal">
+</g>
+</g>
+
+<g clip-path="url(#clipPath98)"><g fill="none" stroke="#6f92e9" stroke-opacity="1" stroke-width="1" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" transform="matrix(1,0,0,1,47,112)" font-family="Roboto" font-size="12" font-weight="400" font-style="normal">
+</g>
+</g>
+
+<g clip-path="url(#clipPath99)"><g fill="none" stroke="#6f92e9" stroke-opacity="1" stroke-width="1" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" transform="matrix(1,0,0,1,47,112)" font-family="Roboto" font-size="12" font-weight="400" font-style="normal">
+</g>
+</g>
+
+<g clip-path="url(#clipPath100)"><g fill="none" stroke="#6f92e9" stroke-opacity="1" stroke-width="1" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" transform="matrix(1,0,0,1,47,112)" font-family="Roboto" font-size="12" font-weight="400" font-style="normal">
+</g>
+</g>
+
+<g clip-path="url(#clipPath101)"><g fill="none" stroke="#6f92e9" stroke-opacity="1" stroke-width="1" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" transform="matrix(1,0,0,1,47,112)" font-family="Roboto" font-size="12" font-weight="400" font-style="normal">
+</g>
+</g>
+
+<g clip-path="url(#clipPath102)"><g fill="none" stroke="#6f92e9" stroke-opacity="1" stroke-width="1" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" transform="matrix(1,0,0,1,47,112)" font-family="Roboto" font-size="12" font-weight="400" font-style="normal">
+</g>
+</g>
+
+<g clip-path="url(#clipPath103)"><g fill="none" stroke="#6f92e9" stroke-opacity="1" stroke-width="1" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" transform="matrix(1,0,0,1,47,112)" font-family="Roboto" font-size="12" font-weight="400" font-style="normal">
+</g>
+</g>
+
+<g clip-path="url(#clipPath103)"><g fill="none" stroke="#c0c0c0" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,47,112)" font-family="Roboto" font-size="12" font-weight="400" font-style="normal">
+<polyline fill="none" vector-effect="none" points="0,247 441,247 "/>
+<polyline fill="none" vector-effect="none" points="0,0 0,247 "/>
+</g>
+</g>
+
+<g clip-path="url(#clipPath104)"><g fill="none" stroke="#c0c0c0" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,47,112)" font-family="Roboto" font-size="12" font-weight="400" font-style="normal">
+</g>
+</g>
+
+<g fill="none" stroke="#c0c0c0" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,47,112)" font-family="Roboto" font-size="12" font-weight="400" font-style="normal">
+</g>
+
+<g fill="none" stroke="#6f92e9" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,0,0)" font-family="Roboto" font-size="15" font-weight="400" font-style="normal">
+<text fill="#6f92e9" fill-opacity="1" stroke="none" xml:space="preserve" x="158.141" y="410" font-family="Roboto" font-size="15" font-weight="400" font-style="normal">■</text>
+</g>
+
+<g fill="none" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,0,0)" font-family="Roboto" font-size="15" font-weight="400" font-style="normal">
+<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="172.313" y="410" font-family="Roboto" font-size="15" font-weight="400" font-style="normal"> </text>
+</g>
+
+<g fill="none" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,0,0)" font-family="Roboto" font-size="12" font-weight="700" font-style="normal">
+<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="176.031" y="410" font-family="Roboto" font-size="12" font-weight="700" font-style="normal">Physical  </text>
+</g>
+
+<g fill="none" stroke="#f45612" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,0,0)" font-family="Roboto" font-size="15" font-weight="400" font-style="normal">
+<text fill="#f45612" fill-opacity="1" stroke="none" xml:space="preserve" x="227.656" y="410" font-family="Roboto" font-size="15" font-weight="400" font-style="normal">■</text>
+</g>
+
+<g fill="none" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,0,0)" font-family="Roboto" font-size="12" font-weight="700" font-style="normal">
+<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="241.828" y="410" font-family="Roboto" font-size="12" font-weight="700" font-style="normal"> Digital Downloads</text>
+</g>
+
+<g fill="none" stroke="#dcf357" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,0,0)" font-family="Roboto" font-size="15" font-weight="400" font-style="normal">
+<text fill="#dcf357" fill-opacity="1" stroke="none" xml:space="preserve" x="153.844" y="428" font-family="Roboto" font-size="15" font-weight="400" font-style="normal">■</text>
+</g>
+
+<g fill="none" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,0,0)" font-family="Roboto" font-size="12" font-weight="400" font-style="normal">
+<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="168.016" y="428" font-family="Roboto" font-size="12" font-weight="400" font-style="normal"> </text>
+</g>
+
+<g fill="none" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,0,0)" font-family="Roboto" font-size="12" font-weight="700" font-style="normal">
+<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="170.984" y="428" font-family="Roboto" font-size="12" font-weight="700" font-style="normal">Streaming</text>
+</g>
+
+<g fill="none" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,0,0)" font-family="Roboto" font-size="12" font-weight="400" font-style="normal">
+<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="226.797" y="428" font-family="Roboto" font-size="12" font-weight="400" font-style="normal">     </text>
+</g>
+
+<g fill="none" stroke="#fa6ce2" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,0,0)" font-family="Roboto" font-size="15" font-weight="400" font-style="normal">
+<text fill="#fa6ce2" fill-opacity="1" stroke="none" xml:space="preserve" x="241.641" y="428" font-family="Roboto" font-size="15" font-weight="400" font-style="normal">■</text>
+</g>
+
+<g fill="none" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,0,0)" font-family="Roboto" font-size="12" font-weight="400" font-style="normal">
+<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="255.813" y="428" font-family="Roboto" font-size="12" font-weight="400" font-style="normal"> </text>
+</g>
+
+<g fill="none" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,0,0)" font-family="Roboto" font-size="12" font-weight="700" font-style="normal">
+<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="258.781" y="428" font-family="Roboto" font-size="12" font-weight="700" font-style="normal">Synchronization</text>
+</g>
+
+
+
+
+
+
+</g>
+</g>
+</svg>
