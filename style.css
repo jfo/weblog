@@ -392,3 +392,22 @@ tr > td {
   width: 12em;
   margin: 0 0 1em 1em;
 }
+
+.newsletter {
+  margin: 3em 0 1em;
+  padding-top: 1em;
+  border-top: 1px dotted #002b36;
+}
+.newsletter label {
+  display: block;
+  margin-bottom: 0.5em;
+}
+.newsletter input,
+.newsletter button {
+  font: inherit;
+  padding: 0.25em 0.5em;
+}
+.newsletter input {
+  width: 16em;
+  max-width: 100%;
+}
