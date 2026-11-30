@@ -1,5 +1,14 @@
-User-agent: Twitterbot
-Disallow:
-
-User-agent: *
+# AI training / scraping crawlers
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: CCBot
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: meta-externalagent
+User-agent: Bytespider
+User-agent: PerplexityBot
 Disallow: /
+
+# everyone else, including search engines and link previews
+User-agent: *
+Disallow:
