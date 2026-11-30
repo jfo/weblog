@@ -9,7 +9,20 @@
       <link>https://blog.jfo.click</link>
       <url>https://blog.jfo.click/desk.jpg</url>
     </image>
-    <lastBuildDate>Mon Nov 30 2026 21:36:00 GMT+0100 (Central European Standard Time)</lastBuildDate>
+    <lastBuildDate>Mon Nov 30 2026 21:41:54 GMT+0100 (Central European Standard Time)</lastBuildDate>
+    <item>
+      <title>Some Notes About Artificial Intelligence</title>
+      <link>https://blog.jfo.click/some-notes-about-artificial-intelligence</link>
+      <description><![CDATA[<p>I have some throat clearing to get out of the way first, sorry.</p>
+<p>It&#39;s AI, of course. All day, everywhere, all of the time. I am exhausted from
+it. Most of us are exhausted from it, both from the technology and the
+discourse. I don&#39;t think there is any way to engage with this onslaught of
+world-shaking, shit-stirring, ground-shifting mess without completely tiring
+yourself out.</p>
+<p>I keep trying to gather all my thoughts in a b...]]></description>
+      <guid isPermaLink="true">https://blog.jfo.click/some-notes-about-artificial-intelligence</guid>
+      <pubDate>Nov 30, 2026</pubDate>
+    </item>
     <item>
       <title>Twelve years</title>
       <link>https://blog.jfo.click/twelve-years</link>
@@ -35,19 +48,6 @@ old as ...]]></description>
 hoop I needed to jump through...]]></description>
       <guid isPermaLink="true">https://blog.jfo.click/goodbye-2025</guid>
       <pubDate>Jan 11, 2026</pubDate>
-    </item>
-    <item>
-      <title>It&#39;s Just a Function</title>
-      <link>https://blog.jfo.click/it-s-just-a-function</link>
-      <description><![CDATA[<p><span style="color: red;">Bob</span>: yeah, it&#39;s simple, see? it&#39;s just a
-function.</p>
-<p><span style="color: blue;">Alice</span>: So this is a just a function, which is
-what... a type of generalized description of some arbitrary algorithmic
-procedure, and in this particular case a textual representation of same in a
-particular but likewise arbitrary programming language and syntax, and is in
-practice here interpreted by a <em>virtual...]]></description>
-      <guid isPermaLink="true">https://blog.jfo.click/it-s-just-a-function</guid>
-      <pubDate>Jan 08, 2023</pubDate>
     </item>
   </channel>
 </rss>
